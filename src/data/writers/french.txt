@@ -1,0 +1,543 @@
+# French
+
+== chretien
+name: Chrétien de Troyes
+native: Chrétien de Troyes
+span: ~1135 ~1190
+place: Troyes, France >
+nation: French
+era: medieval
+as: Poet
+school: Courtly romance
+intro: The poet who invented the Arthurian romance, Lancelot's love and the Holy Grail.
+bio: Chrétien worked at the court of Marie of Champagne. Almost nothing else is known of him. // His five verse romances turned Celtic legends of King Arthur into stories of love, adventure and inner conflict. He introduced Lancelot's affair with Guinevere and, in his unfinished last poem, the Grail.
+events: c.1170 Writes Erec and Enide | c.1177 Writes Lancelot and Yvain | c.1190 Leaves Perceval unfinished
+works: Lancelot, the Knight of the Cart (c. 1177) :: A knight shames himself for love of the queen | Yvain, the Knight of the Lion (c. 1177) :: A knight loses his wife and his wits | Perceval, the Story of the Grail (c. 1190) :: A naive boy sees the Grail and fails to ask
+start: Yvain, the Knight of the Lion :: His best constructed and most entertaining tale.
+themes: Love, Honour, Adventure, Quest
+style: Brisk rhyming couplets with wit and psychological insight.
+world: The courts of twelfth-century France, where courtly love was the fashion.
+legacy: The whole later legend of Arthur, from Malory to modern film, grows from him.
+after: ovid, virgil
+before: dante, cervantes, tolkien
+fact: Because he never finished Perceval, nobody knows what he meant the Grail to be.
+
+== rabelais
+name: François Rabelais
+native: François Rabelais
+span: ~1494 1553
+place: Near Chinon, France > Paris, France
+nation: French
+era: renaissance
+as: Novelist, physician
+school: Renaissance humanism
+intro: The monk turned doctor who wrote the huge, rude, learned comedy of two giants.
+bio: Rabelais was a Franciscan friar, then a Benedictine, then a physician who edited Greek medical texts. // His books about the giants Gargantua and Pantagruel mix dirty jokes, parodies of scholars and a serious plea for a new, free education. The Sorbonne condemned every volume.
+events: 1530 Leaves the monastery to study medicine | 1532 Publishes Pantagruel | 1534 Publishes Gargantua
+works: Gargantua (1534) :: A giant's birth, schooling and war | Pantagruel (1532) :: His son's studies and his rogue friend Panurge | The Third Book (1546) :: Should Panurge marry?
+start: Gargantua :: It includes the Abbey of Thélème, whose only rule is "Do what you will".
+themes: Freedom, Learning, The body, Laughter
+style: Overflowing lists, invented words and every register of French.
+world: France of the early Renaissance and the first religious quarrels.
+legacy: "Rabelaisian" and "gargantuan" both entered the dictionary.
+after: aristophanes
+before: cervantes, swift, joyce, balzac
+fact: He published under the anagram Alcofribas Nasier to hide his name.
+
+== montaigne
+name: Michel de Montaigne
+native: Michel de Montaigne
+span: 1533 1592
+place: Château de Montaigne, France > Château de Montaigne, France
+nation: French
+era: renaissance
+as: Essayist
+intro: The inventor of the essay, who took himself as his subject.
+bio: Montaigne was a magistrate in Bordeaux. At thirty-eight, after the death of his closest friend, he retired to the tower of his family château to read and think. // He began writing short "attempts", essais, on fear, friendship, cannibals, his kidney stones and his cat. In describing one man honestly, he described everyone.
+events: 1563 His friend Étienne de La Boétie dies | 1571 Retires to his tower | 1580 Publishes the first Essays | 1581 Elected mayor of Bordeaux
+works: Essays (1580) :: 107 essays on himself and everything else | On Cannibals (1580) :: Who is the real barbarian? | On Experience (1588) :: His last and wisest essay
+start: On Cannibals :: Short, sharp and surprisingly modern.
+themes: The self, Doubt, Friendship, Death
+style: Informal, wandering and candid.
+world: France torn by the Wars of Religion.
+legacy: Shakespeare read him, and every essayist since writes in his shadow.
+after: seneca, cicero, lucretius
+before: shakespeare, rousseau, nietzsche, woolf
+fact: He had about sixty quotations from Greek and Latin authors painted on the beams of his study.
+quote: What do I know? :: His personal motto
+
+== moliere
+name: Molière
+native: Molière
+span: 1622 1673
+place: Paris, France > Paris, France
+nation: French
+era: enlightenment
+as: Playwright, actor
+school: French classicism
+intro: The greatest writer of comedy in French, who died almost on stage.
+bio: Jean-Baptiste Poquelin gave up his father's trade as royal upholsterer for the theatre, took a stage name and toured the provinces for thirteen years. // Back in Paris he won the favour of Louis XIV. His comedies mock hypocrites, misers, snobs and doctors. Tartuffe was banned for five years.
+events: 1643 Founds a theatre company | 1658 Performs before Louis XIV | 1664 Tartuffe is banned | 1673 Collapses during a performance and dies hours later
+works: Tartuffe (1664) :: A religious fraud takes over a household | The Misanthrope (1666) :: A man who cannot stand insincerity | The Miser (1668) :: A father who loves only his cashbox | The Imaginary Invalid (1673) :: A hypochondriac and his doctors
+start: Tartuffe :: Fast, funny and still pointed.
+themes: Hypocrisy, Vanity, Obsession, Common sense
+style: Polished rhyming verse or quick prose, built for actors.
+world: The court of Louis XIV, the Sun King.
+legacy: French is often called "the language of Molière".
+after: lope-de-vega, boccaccio
+before: goldoni, voltaire
+fact: He was playing a man who only imagines he is ill when he was taken fatally ill.
+
+== racine
+name: Jean Racine
+native: Jean Racine
+span: 1639 1699
+place: La Ferté-Milon, France > Paris, France
+nation: French
+era: enlightenment
+as: Tragic playwright
+school: French classicism
+intro: The master of French tragedy, where passion destroys people in perfect verse.
+bio: Orphaned young, Racine was educated by the strict Jansenists of Port-Royal, who gave him Greek and a dark view of human nature. // In ten years he wrote a run of tragedies of terrible simplicity. After Phèdre he abandoned the theatre, married and became royal historian.
+events: 1667 Triumphs with Andromaque | 1677 Phèdre opens; he retires from the stage | 1689 Writes Esther for a girls' school
+works: Phèdre (1677) :: A queen in love with her stepson | Andromaque (1667) :: A chain of people each loving the wrong one | Britannicus (1669) :: The young Nero becomes a monster | Bérénice (1670) :: An emperor gives up the woman he loves
+start: Phèdre :: The summit of French classical theatre.
+themes: Passion, Guilt, Fate, Power
+style: A tiny vocabulary and strict alexandrine verse, used with great intensity.
+world: The court of Louis XIV at its most formal.
+legacy: The standard against which French verse is still measured.
+after: euripides, sophocles
+before: proust, beckett
+fact: His whole body of tragedy uses only about two thousand different words.
+
+== voltaire
+name: Voltaire
+native: Voltaire
+span: 1694 1778
+place: Paris, France > Paris, France
+nation: French
+era: enlightenment
+as: Philosopher, satirist, historian
+intro: The wit of the Enlightenment, scourge of fanaticism and champion of free speech.
+bio: François-Marie Arouet was twice locked in the Bastille for his pen and spent years in exile in England, which he admired. // He wrote plays, histories, poems and some twenty thousand letters, and campaigned for the victims of religious injustice. He settled on the Swiss border so he could escape either way.
+events: 1717 Jailed in the Bastille | 1726 Exiled to England | 1759 Publishes Candide and settles at Ferney | 1762 Takes up the case of Jean Calas
+works: Candide (1759) :: An innocent learns the world is not the best possible | Letters on England (1733) :: France criticised by praising its neighbour | Treatise on Tolerance (1763) :: Against religious persecution | Zadig (1747) :: A philosopher's tale of fate
+start: Candide :: A hundred pages of quick, deadly comedy.
+themes: Tolerance, Reason, Injustice, Optimism
+style: Fast, clear and sarcastic.
+world: France under an absolute king and a powerful Church.
+legacy: A symbol of the Enlightenment. His remains were moved to the Panthéon in 1791.
+after: swift, moliere
+before: pushkin, flaubert, diderot
+fact: The line "I disapprove of what you say, but I will defend to the death your right to say it" was written by a biographer, not by him.
+quote: We must cultivate our garden. :: Candide, last line
+
+== rousseau
+name: Jean-Jacques Rousseau
+native: Jean-Jacques Rousseau
+span: 1712 1778
+place: Geneva, Switzerland > Ermenonville, France
+nation: Genevan
+era: enlightenment
+as: Philosopher, novelist
+intro: The thinker who said civilisation corrupts us, and so opened the way to Romanticism.
+bio: The son of a Geneva watchmaker, Rousseau ran away at fifteen and drifted for years as a servant, music teacher and secretary. // He argued that people are born good and are spoiled by society. His books on politics, education and his own life were burned, and he fled from country to country.
+events: 1728 Runs away from Geneva | 1750 Wins a prize for an essay against the arts and sciences | 1762 The Social Contract and Emile are condemned
+works: The Social Contract (1762) :: What makes a government legitimate | Confessions (1782) :: His life, with nothing hidden | Emile (1762) :: How to raise a free child | Julie, or the New Heloise (1761) :: A novel of feeling that made readers weep
+start: Confessions :: The first modern autobiography.
+themes: Nature, Freedom, Inequality, Sincerity
+style: Passionate, eloquent and intensely personal.
+world: The France of the philosophes, heading toward revolution.
+legacy: He shaped both the French Revolution and the Romantic movement.
+after: montaigne, augustine, plato
+before: tolstoy, goethe, wordsworth, stendhal
+fact: He wrote a famous book on raising children after leaving all five of his own at an orphanage.
+quote: Man is born free, and everywhere he is in chains. :: The Social Contract
+
+== diderot
+name: Denis Diderot
+native: Denis Diderot
+span: 1713 1784
+place: Langres, France > Paris, France
+nation: French
+era: enlightenment
+as: Philosopher, encyclopedist, novelist
+intro: The editor of the great Encyclopédie and the most restless mind of the Enlightenment.
+bio: A cutler's son, Diderot lived by his pen in Paris and was jailed for his early writings. // For more than twenty years he edited the Encyclopédie, twenty-eight volumes meant to gather all knowledge and change how people think. His boldest works, playful novels and dialogues, stayed in a drawer until after his death.
+events: 1749 Imprisoned at Vincennes | 1751 The first volume of the Encyclopédie appears | 1773 Travels to Russia to visit Catherine the Great
+works: Jacques the Fatalist (1796) :: A servant and master talk on a journey that goes nowhere | Rameau's Nephew (1805) :: A dialogue with a brilliant parasite | The Nun (1796) :: A girl forced into a convent | Encyclopédie (1751) :: The great reference work of the Enlightenment
+start: Jacques the Fatalist :: A novel that keeps teasing the reader.
+themes: Knowledge, Freedom, Materialism, Chance
+style: Conversational, digressive and full of energy.
+world: Paris under censorship, in the decades before the Revolution.
+legacy: Jacques the Fatalist inspired Kundera and other modern experimenters.
+after: voltaire, montaigne
+before: goethe, stendhal, balzac
+fact: Catherine the Great bought his library to rescue him from debt, and paid him to remain its librarian.
+
+== stendhal
+name: Stendhal
+native: Stendhal
+span: 1783 1842
+place: Grenoble, France > Paris, France
+nation: French
+era: romanticism
+as: Novelist
+intro: The novelist of ambition and love, who said he would be understood around 1880.
+bio: Marie-Henri Beyle served in Napoleon's army, saw Moscow burn and never forgot the excitement. He spent much of his life in Italy, which he adored. // His two great novels follow young men trying to rise in a dull, hypocritical age. They sold poorly and were prized later for their psychological truth.
+events: 1800 Crosses the Alps with Napoleon's army | 1812 Takes part in the retreat from Moscow | 1830 Publishes The Red and the Black | 1839 Dictates The Charterhouse of Parma in 52 days
+works: The Red and the Black (1830) :: A carpenter's son climbs through seduction and hypocrisy | The Charterhouse of Parma (1839) :: Love and intrigue at a small Italian court | On Love (1822) :: An analysis of passion
+start: The Red and the Black :: Quick, ironic and surprisingly modern.
+themes: Ambition, Love, Hypocrisy, Energy
+style: Dry, rapid and analytical.
+world: France after Napoleon, under the restored kings.
+legacy: A founder of the psychological novel.
+after: rousseau, shakespeare, diderot
+before: tolstoy, balzac, proust, nietzsche
+fact: He used more than a hundred pseudonyms.
+
+== hugo
+name: Victor Hugo
+native: Victor Hugo
+span: 1802 1885
+place: Besançon, France > Paris, France
+nation: French
+era: romanticism
+as: Novelist, poet, playwright
+school: French Romanticism
+intro: The giant of French Romanticism, author of Les Misérables.
+bio: Hugo was a famous poet at twenty and led the Romantics to victory in the theatre. He entered politics and, when Louis-Napoleon seized power in 1851, went into exile. // For nineteen years he lived in the Channel Islands, where he finished Les Misérables. He returned a national hero. Two million people followed his funeral.
+events: 1830 The "battle of Hernani" in the theatre | 1843 His daughter Léopoldine drowns | 1851 Goes into exile | 1870 Returns to Paris
+works: Les Misérables (1862) :: An ex-convict's long struggle to be good | The Hunchback of Notre-Dame (1831) :: A bell-ringer, a dancer and a cathedral | Contemplations (1856) :: Poems of memory and grief | Ninety-Three (1874) :: The Revolution at its bloodiest
+start: The Hunchback of Notre-Dame :: Shorter and more tightly told than Les Misérables.
+themes: Justice, Mercy, The poor, Progress
+style: Vast, vivid and full of contrast.
+world: France through three revolutions.
+legacy: France's national writer. He is buried in the Panthéon.
+after: shakespeare, Walter Scott, chretien
+before: dostoevsky, zola, dario, baudelaire
+fact: Wanting to know how Les Misérables was selling, he is said to have sent his publisher a single "?" and received "!" in reply.
+
+== dumas
+name: Alexandre Dumas
+native: Alexandre Dumas
+span: 1802 1870
+place: Villers-Cotterêts, France > Puys, near Dieppe, France
+nation: French
+era: romanticism
+as: Novelist, playwright
+intro: The king of the adventure novel, creator of the Three Musketeers.
+bio: Dumas was the grandson of an enslaved woman from Saint-Domingue and the son of a general in Napoleon's army. He came to Paris poor and conquered the stage. // Then he turned to historical novels, published in daily instalments and written with a team of helpers. He earned fortunes and spent them all.
+events: 1829 His play Henri III is a triumph | 1844 Publishes The Three Musketeers and Monte Cristo | 1851 Flees his creditors to Brussels
+works: The Three Musketeers (1844) :: D'Artagnan and his friends serve the queen | The Count of Monte Cristo (1846) :: An innocent prisoner escapes and takes revenge | Twenty Years After (1845) :: The musketeers reunite | Queen Margot (1845) :: Love and massacre in the Wars of Religion
+start: The Count of Monte Cristo :: Long, and you will wish it were longer.
+themes: Adventure, Revenge, Friendship, Justice
+style: Fast dialogue, cliffhangers and non-stop plot.
+world: France in the age of the newspaper serial.
+legacy: Among the most widely read French authors in the world.
+after: Walter Scott, shakespeare
+before: Jules Verne, Robert Louis Stevenson
+fact: His remains were moved to the Panthéon in 2002.
+
+== balzac
+name: Honoré de Balzac
+native: Honoré de Balzac
+span: 1799 1850
+place: Tours, France > Paris, France
+nation: French
+era: realism
+as: Novelist
+intro: The novelist who tried to put the whole of French society into one work.
+bio: After failing in business and running up huge debts, Balzac wrote to pay them. He worked through the night in a monk's robe, fuelled by coffee. // His Human Comedy links about ninety novels and stories with recurring characters, covering every class and corner of France. He died months after marrying the woman he had courted for eighteen years.
+events: 1829 Publishes his first success, The Chouans | 1834 Conceives the plan of recurring characters | 1842 Names the whole work The Human Comedy | 1850 Marries Ewelina Hańska
+works: Père Goriot (1835) :: A father ruined by his daughters, and a student's education | Lost Illusions (1843) :: A provincial poet is destroyed by Paris | Eugénie Grandet (1833) :: A miser's daughter | Cousin Bette (1847) :: A poor relation's revenge
+start: Père Goriot :: The door to the whole Human Comedy.
+themes: Money, Ambition, Society, Obsession
+style: Dense, energetic and packed with material detail.
+world: France between Napoleon and the 1848 revolution.
+legacy: The founder of the realist novel.
+after: Walter Scott, rabelais, moliere, stendhal
+before: flaubert, zola, dickens, dostoevsky, proust
+fact: He is said to have drunk up to fifty cups of coffee a day.
+
+== flaubert
+name: Gustave Flaubert
+native: Gustave Flaubert
+span: 1821 1880
+place: Rouen, France > Croisset, France
+nation: French
+era: realism
+as: Novelist
+intro: The perfectionist who spent days searching for the right word, and wrote Madame Bovary.
+bio: A surgeon's son, Flaubert gave up law after a nervous illness and lived quietly near Rouen with his mother, writing. // Madame Bovary took nearly five years. He read each sentence aloud to test it. The novel was prosecuted for immorality, and the trial made it famous.
+events: 1844 A seizure ends his law studies | 1849 Travels in Egypt and the Near East | 1857 Madame Bovary is tried and acquitted
+works: Madame Bovary (1857) :: A doctor's wife ruined by her romantic dreams | Sentimental Education (1869) :: A young man wastes his life and his generation's hopes | Three Tales (1877) :: Includes A Simple Heart | Salammbô (1862) :: Ancient Carthage in blood and gold
+start: A Simple Heart :: Forty pages of a servant's life, perfectly told.
+themes: Illusion, Boredom, Stupidity, Desire
+style: Impersonal, exact and rhythmically perfect.
+world: The provincial France of the middle classes.
+legacy: The model of the modern novelist as craftsman.
+after: balzac, cervantes, voltaire
+before: maupassant, zola, joyce, kafka, proust
+fact: He is often quoted as saying "Madame Bovary is me", though the line is probably apocryphal.
+
+== baudelaire
+name: Charles Baudelaire
+native: Charles Baudelaire
+span: 1821 1867
+place: Paris, France > Paris, France
+nation: French
+era: realism
+as: Poet, critic
+school: Symbolism
+intro: The first poet of the modern city, who found beauty in what others called ugly.
+bio: Baudelaire squandered an inheritance as a young dandy and lived the rest of his life in debt. He was a brilliant art critic and the translator of Poe. // His one book of verse, The Flowers of Evil, was prosecuted for obscenity and six poems were banned. He died at forty-six after a stroke.
+events: 1841 Sent on a sea voyage toward India by his family | 1857 The Flowers of Evil is published and condemned | 1866 Suffers a stroke in Belgium
+works: The Flowers of Evil (1857) :: Poems of beauty, vice, boredom and the city | Paris Spleen (1869) :: Fifty prose poems | The Painter of Modern Life (1863) :: An essay that defined modernity
+start: The Flowers of Evil :: Begin with the poem "To the Reader".
+themes: The city, Boredom, Beauty, Sin
+style: Classical form holding shocking, sensuous content.
+world: The Paris of the Second Empire, being rebuilt around him.
+legacy: The starting point of modern poetry.
+after: poe, hugo
+before: rimbaud, eliot, rilke, dario, adonis
+fact: He spent about seventeen years translating Edgar Allan Poe.
+
+== zola
+name: Émile Zola
+native: Émile Zola
+span: 1840 1902
+place: Paris, France > Paris, France
+nation: French
+era: realism
+as: Novelist, journalist
+school: Naturalism
+intro: The novelist of mines, markets and slums, who risked everything to defend an innocent man.
+bio: Zola grew up poor in Aix, a schoolfriend of the painter Cézanne. He planned a cycle of twenty novels following one family through the Second Empire, researched like a reporter. // In 1898 he published "J'Accuse", an open letter charging the army with framing Captain Dreyfus. He was convicted of libel and fled to England.
+events: 1871 Begins the Rougon-Macquart cycle | 1885 Publishes Germinal | 1898 Publishes "J'Accuse" | 1902 Dies of fumes from a blocked chimney
+works: Germinal (1885) :: A miners' strike in northern France | L'Assommoir (1877) :: A laundress dragged down by drink | Nana (1880) :: A courtesan devours Paris | Thérèse Raquin (1867) :: Adultery, murder and guilt
+start: Germinal :: His most powerful book.
+themes: Heredity, Work, Poverty, Injustice
+style: Documentary detail and great crowd scenes.
+world: Industrial France under the Second Empire and Third Republic.
+legacy: The father of naturalism and of the committed intellectual.
+after: balzac, flaubert, hugo
+before: maupassant, verga
+fact: His childhood friendship with Cézanne ended after he wrote a novel about a failed painter.
+
+== maupassant
+name: Guy de Maupassant
+native: Guy de Maupassant
+span: 1850 1893
+place: Near Dieppe, Normandy, France > Paris, France
+nation: French
+era: realism
+as: Short story writer, novelist
+intro: The master of the short story, cool, quick and merciless.
+bio: Maupassant grew up in Normandy and served in the Franco-Prussian War. Flaubert, a family friend, trained him for years and made him throw his early work away. // In one decade he wrote about three hundred stories and six novels. Illness destroyed his mind, and he died in an asylum at forty-two.
+events: 1870 Serves in the Franco-Prussian War | 1880 Boule de Suif makes him famous | 1892 Is committed to an asylum
+works: Boule de Suif (1880) :: Respectable travellers sacrifice a prostitute | The Necklace (1884) :: A borrowed necklace costs ten years | Bel-Ami (1885) :: A scoundrel rises through women and newspapers | The Horla (1887) :: A man haunted by something unseen
+start: The Necklace :: The most famous twist ending ever written.
+themes: Greed, Hypocrisy, Class, Cruelty
+style: Economical and precise, with nothing wasted.
+world: Normandy and Paris in the early Third Republic.
+legacy: He set the pattern for the modern short story.
+after: flaubert, zola, balzac
+before: chekhov
+fact: He claimed to lunch at the Eiffel Tower restaurant because it was the one place in Paris where he could not see the tower.
+
+== rimbaud
+name: Arthur Rimbaud
+native: Arthur Rimbaud
+span: 1854 1891
+place: Charleville, France > Marseille, France
+nation: French
+era: realism
+as: Poet
+school: Symbolism
+intro: The teenage genius who reinvented poetry and then walked away from it for ever.
+bio: Rimbaud wrote all his poetry between fifteen and about twenty. He ran away to Paris and began a stormy affair with the poet Verlaine, who ended it by shooting him in the wrist. // He then stopped writing altogether. He became a trader and gun-runner in Ethiopia and died at thirty-seven.
+events: 1871 Writes The Drunken Boat and arrives in Paris | 1873 Is shot by Verlaine; prints A Season in Hell | 1880 Settles in Harar, Ethiopia
+works: A Season in Hell (1873) :: A prose poem of spiritual crisis | Illuminations (1886) :: Visionary prose poems | The Drunken Boat (1871) :: A boat without a crew tells its voyage
+start: The Drunken Boat :: A hundred lines written at sixteen.
+themes: Rebellion, Vision, Escape, Youth
+style: Hallucinatory, violent and wholly new.
+world: France after its defeat by Prussia and the Paris Commune.
+legacy: A hero for the Surrealists, the Beats and rock musicians.
+after: baudelaire, hugo
+before: adonis, eliot
+fact: He wrote that the poet must become a seer through a "long, immense and reasoned derangement of all the senses".
+
+== proust
+name: Marcel Proust
+native: Marcel Proust
+span: 1871 1922
+place: Paris, France > Paris, France
+nation: French
+era: modernism
+as: Novelist
+intro: The author of In Search of Lost Time, the great novel of memory.
+bio: The asthmatic son of a famous doctor, Proust spent his youth in fashionable drawing rooms. After his parents died he withdrew to a cork-lined bedroom and wrote by night. // His novel runs to seven volumes and over three thousand pages. He was still correcting it when he died.
+events: 1909 Begins In Search of Lost Time | 1913 Pays to publish Swann's Way | 1919 Wins the Prix Goncourt
+works: In Search of Lost Time (1913) :: A man recovers his whole past | Swann's Way (1913) :: The first volume: childhood, and Swann's jealous love | Time Regained (1927) :: The last volume, where it all comes together
+start: Swann's Way :: Read the opening section, "Combray", slowly.
+themes: Memory, Time, Love, Art
+style: Enormous, winding sentences of minute analysis.
+world: Parisian high society from the 1870s to the First World War.
+legacy: With Joyce, one of the two central novelists of modernism.
+after: balzac, flaubert, racine, stendhal, tolstoy
+before: woolf, nabokov, beckett
+fact: The taste of a madeleine dipped in tea is what brings his narrator's childhood flooding back.
+
+== saint-exupery
+name: Antoine de Saint-Exupéry
+native: Antoine de Saint-Exupéry
+span: 1900 1944
+place: Lyon, France > Over the Mediterranean
+nation: French
+era: modernism
+as: Novelist, aviator
+intro: The pilot who wrote The Little Prince.
+bio: Saint-Exupéry flew the mail over the Sahara and the Andes when aviation was new and deadly. His books about it made him famous. // In exile in New York during the war he wrote a small illustrated fable about a boy from an asteroid. He returned to fly reconnaissance and vanished on a mission in 1944.
+events: 1926 Becomes an airmail pilot | 1935 Crashes in the Libyan desert and nearly dies of thirst | 1943 The Little Prince is published in New York | 1944 Disappears on a flight
+works: The Little Prince (1943) :: A pilot meets a boy from another planet | Wind, Sand and Stars (1939) :: A memoir of flying | Night Flight (1931) :: Mail pilots over South America
+start: The Little Prince :: An hour's reading for any age.
+themes: Friendship, Childhood, Duty, Loneliness
+style: Simple, lyrical and gently philosophical.
+world: The heroic age of aviation and the Second World War.
+legacy: The Little Prince is among the most translated books ever written.
+fact: The wreck of his plane was found in the sea off Marseille in 2000.
+
+== camus
+name: Albert Camus
+native: Albert Camus
+span: 1913 1960
+place: Mondovi, Algeria > Villeblevin, France
+nation: French, born in Algeria
+era: postwar
+as: Novelist, essayist, playwright
+school: Absurdism
+intro: The writer of the absurd, who asked how to live in a world without meaning.
+bio: Camus grew up fatherless in a poor quarter of Algiers with a deaf, illiterate mother. Tuberculosis ended his hopes of a teaching career. // He edited the Resistance newspaper Combat during the war. His answer to an absurd world was revolt and solidarity. He died in a car crash at forty-six.
+events: 1942 Publishes The Stranger and The Myth of Sisyphus | 1943 Joins the Resistance paper Combat | 1952 Breaks with Sartre | 1957 Awarded the Nobel Prize
+works: The Stranger (1942) :: A man kills on a beach and will not pretend to feel | The Plague (1947) :: A city under quarantine | The Myth of Sisyphus (1942) :: Is life worth living? | The Fall (1956) :: A lawyer's confession in an Amsterdam bar
+start: The Stranger :: Short and plain, and it stays for life.
+themes: The absurd, Revolt, Justice, Solidarity
+style: Bare, sunlit and exact.
+world: French Algeria, occupied France and the Cold War.
+legacy: A moral reference point for his century.
+after: dostoevsky, nietzsche, kafka
+before: beauvoir
+fact: He was goalkeeper for his university football team, and said he learned his morals there.
+quote: One must imagine Sisyphus happy. :: The Myth of Sisyphus
+prize: Nobel Prize in Literature, 1957
+
+== sartre
+name: Jean-Paul Sartre
+native: Jean-Paul Sartre
+span: 1905 1980
+place: Paris, France > Paris, France
+nation: French
+era: postwar
+as: Philosopher, novelist, playwright
+school: Existentialism
+intro: The philosopher of freedom, who said we are what we choose to do.
+bio: Sartre was a philosophy teacher who was captured in 1940 and spent nine months as a prisoner of war. // After the war he became the most famous intellectual in the world. He argued that existence comes before essence: there is no human nature, only our choices and our responsibility for them.
+events: 1929 Meets Simone de Beauvoir | 1938 Publishes Nausea | 1943 Publishes Being and Nothingness | 1964 Refuses the Nobel Prize
+works: Nausea (1938) :: A man is sickened by the sheer existence of things | No Exit (1944) :: Three people locked in a room for ever | Being and Nothingness (1943) :: His main philosophical work | The Words (1964) :: A memoir of his bookish childhood
+start: No Exit :: One act, and the source of "Hell is other people".
+themes: Freedom, Responsibility, Bad faith, Commitment
+style: Argumentative and analytical.
+world: Occupied Paris and the politics of the Cold War.
+legacy: The public face of existentialism.
+after: Heidegger, dostoevsky, kafka, flaubert
+before: beauvoir, foucault
+fact: He turned down the Nobel Prize, saying a writer should not let himself be turned into an institution.
+prize: Nobel Prize in Literature, 1964 (declined)
+
+== beauvoir
+name: Simone de Beauvoir
+native: Simone de Beauvoir
+span: 1908 1986
+place: Paris, France > Paris, France
+nation: French
+era: postwar
+as: Philosopher, novelist, memoirist
+school: Existentialism
+intro: The philosopher whose book The Second Sex changed how women's lives are understood.
+bio: Beauvoir broke with her Catholic, middle-class family and at twenty-one became the youngest person to pass France's hardest philosophy exam. // She and Sartre were partners for fifty years without marrying. The Second Sex argued that womanhood is made by society. Her memoirs record a whole intellectual era.
+events: 1929 Passes the agrégation in philosophy; meets Sartre | 1949 Publishes The Second Sex | 1954 Wins the Prix Goncourt for The Mandarins
+works: The Second Sex (1949) :: How woman is made "the other" | The Mandarins (1954) :: Intellectuals after the Liberation | Memoirs of a Dutiful Daughter (1958) :: Her childhood and escape | A Very Easy Death (1964) :: Her mother's last weeks
+start: Memoirs of a Dutiful Daughter :: The warmest way to meet her.
+themes: Freedom, Women, Ageing, Ethics
+style: Clear, analytical and frank.
+world: Paris before and after the Second World War.
+legacy: A founding text of modern feminism.
+after: sartre, woolf
+before: ernaux
+fact: The Vatican placed The Second Sex on its list of forbidden books.
+quote: One is not born, but rather becomes, a woman. :: The Second Sex
+
+== beckett
+name: Samuel Beckett
+native: Samuel Beckett
+span: 1906 1989
+place: Foxrock, Dublin, Ireland > Paris, France
+nation: Irish
+era: postwar
+as: Playwright, novelist
+school: Theatre of the Absurd
+intro: The Irishman in Paris who stripped theatre down to two tramps waiting by a tree.
+bio: Beckett left Ireland for Paris, where he assisted James Joyce. During the war he worked for the French Resistance and hid in the south. // Afterwards he began writing in French, to write "without style". His plays and novels grew shorter and barer, and funnier and bleaker, for forty years.
+events: 1928 Meets Joyce in Paris | 1942 Flees the Gestapo to Roussillon | 1953 Waiting for Godot opens in Paris | 1969 Awarded the Nobel Prize
+works: Waiting for Godot (1953) :: Two men wait for someone who never comes | Endgame (1957) :: A blind master, a servant and parents in dustbins | Molloy (1951) :: The first novel of his trilogy | Happy Days (1961) :: A cheerful woman buried to the waist
+start: Waiting for Godot :: See it performed if you possibly can.
+themes: Waiting, Meaninglessness, Endurance, Language
+style: Minimal, rhythmic and darkly comic.
+world: Europe after the war and the camps.
+legacy: He changed what a play could be.
+after: joyce, dante, proust, racine, pirandello
+before: coetzee
+fact: He was awarded the Croix de Guerre for his Resistance work, which he called "boy scout stuff".
+prize: Nobel Prize in Literature, 1969
+
+== foucault
+name: Michel Foucault
+native: Michel Foucault
+span: 1926 1984
+place: Poitiers, France > Paris, France
+nation: French
+era: postwar
+as: Philosopher, historian of ideas
+intro: The historian of madness, prisons and sexuality, who showed how knowledge and power are tied together.
+bio: A surgeon's son, Foucault rose through France's elite schools to a chair at the Collège de France. // He studied how societies decide who is mad, sick or criminal, and how those decisions shape everyone. He was also an activist for prisoners. He died of an AIDS-related illness.
+events: 1961 Publishes History of Madness | 1966 The Order of Things becomes a bestseller | 1970 Elected to the Collège de France | 1975 Publishes Discipline and Punish
+works: Discipline and Punish (1975) :: How punishment moved from the body to the soul | History of Madness (1961) :: How reason shut madness away | The History of Sexuality (1976) :: We talk about sex more than we think | The Order of Things (1966) :: How each age organises knowledge
+start: Discipline and Punish :: Begin with the opening pages on a 1757 execution.
+themes: Power, Knowledge, Madness, The body
+style: Dense, dramatic and built on striking historical scenes.
+world: France after 1968.
+legacy: Among the most cited thinkers in the humanities.
+after: nietzsche, Heidegger, sartre
+fact: His idea of the "panopticon", a prison where inmates can always be watched, became a common image for modern surveillance.
+
+== ernaux
+name: Annie Ernaux
+native: Annie Ernaux
+span: 1940 -
+place: Lillebonne, Normandy, France >
+nation: French
+era: contemporary
+as: Memoirist, novelist
+intro: The writer who turned her own life into a precise record of class, memory and shame.
+bio: Ernaux grew up above her parents' café-grocery in a small Norman town and became a teacher, crossing from the working class to the middle class. That crossing is her subject. // In short, flat, exact books she has written about her father, her mother, an illegal abortion and a love affair, with no decoration.
+events: 1974 Publishes her first book | 1984 A Man's Place wins the Prix Renaudot | 2008 Publishes The Years | 2022 Awarded the Nobel Prize
+works: The Years (2008) :: A shared autobiography of a generation | A Man's Place (1983) :: Her father's life | Happening (2000) :: An abortion in 1963 | Simple Passion (1991) :: An affair, plainly told
+start: A Man's Place :: Under a hundred pages, and her method in full.
+themes: Class, Memory, Shame, Women's lives
+style: Deliberately plain, what she calls "flat writing".
+world: France from the post-war years to today.
+legacy: The first French woman to win the Nobel Prize in Literature.
+after: beauvoir, proust
+fact: She has said she writes "to avenge my people".
+prize: Nobel Prize in Literature, 2022

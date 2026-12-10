@@ -1,0 +1,202 @@
+# Japanese
+
+== murasaki
+name: Murasaki Shikibu
+native: 紫式部
+span: ~973 ~1014
+place: Kyoto, Japan > Kyoto, Japan
+nation: Japanese
+era: medieval
+as: Novelist, courtier
+intro: The court lady who wrote The Tale of Genji, often called the world's first novel.
+bio: Murasaki served the empress at the Heian court in Kyoto. Her father taught her Chinese, which was meant only for men. // She wrote The Tale of Genji over several years, about a prince and the women he loves, then his sons. It is one of the great works of world literature.
+events: ~1005 Joins the empress's service | ~1008 Writes her diary
+works: The Tale of Genji (~1010) :: A prince's loves and losses | The Diary of Lady Murasaki (~1010) :: Court life
+start: The Tale of Genji, first chapters :: Read in a modern translation.
+themes: Love, Transience, Court life, Women
+style: Delicate, psychological and long.
+world: Heian court, Kyoto.
+legacy: The foundation of Japanese prose.
+after: sei-shonagon
+before: soseki
+fact: Her rival at court, Sei Shōnagon, wrote The Pillow Book.
+
+== sei-shonagon
+name: Sei Shōnagon
+native: 清少納言
+span: ~966 ~1025
+place: Kyoto, Japan >
+nation: Japanese
+era: medieval
+as: Essayist, courtier
+intro: The wit whose Pillow Book made lists an art form.
+bio: Sei Shōnagon served Empress Teishi. Her Pillow Book is a lively collection of observations, anecdotes and lists, such as "Elegant Things" and "Things That Make One's Heart Beat Faster". // After the empress's death, little is known of her life.
+events: ~993 Joins the court | ~1000 Empress Teishi dies
+works: The Pillow Book (~1002) :: Lists, gossip and sharp observation
+start: The Pillow Book :: Dip in anywhere.
+themes: Taste, Court, Observation, Wit
+style: Short, witty and elegant.
+world: Heian court.
+legacy: Founder of the zuihitsu essay form.
+before: basho
+
+== basho
+name: Matsuo Bashō
+native: 松尾芭蕉
+span: 1644 1694
+place: Iga, Japan > Osaka, Japan
+nation: Japanese
+era: enlightenment
+as: Poet
+intro: The master of the haiku, the poet-pilgrim of the road.
+bio: Bashō was born a samurai's son and became a poet-teacher in Edo. He left city life to walk the roads of Japan, writing as he went. // His travel diary The Narrow Road to the Deep North mixes prose and haiku and is one of the great Japanese texts. He died on a journey.
+events: 1684 Begins his travels | 1689 Journeys to the north | 1694 Dies in Osaka
+works: The Narrow Road to the Deep North (1702) :: A journey on foot | "The Old Pond" (1686) :: The most famous haiku | Records of a Weather-Exposed Skeleton (1685) :: An early journey
+start: The Narrow Road to the Deep North :: A short and beautiful journey.
+themes: Travel, Impermanence, Nature, Simplicity
+style: Seventeen syllables, with a cut.
+world: Edo Japan.
+legacy: The central figure of haiku.
+after: murasaki, du-fu, li-bai
+before: Yosa Buson
+
+== soseki
+name: Natsume Sōseki
+native: 夏目漱石
+span: 1867 1916
+place: Edo, Japan > Tokyo, Japan
+nation: Japanese
+era: realism
+as: Novelist
+intro: The great novelist of Meiji Japan, torn between old and new.
+bio: Sōseki studied in London for two unhappy years. Back in Tokyo he taught, then joined a newspaper and wrote novels. // His books describe the mental life of modern Japanese intellectuals. He died at forty-nine, leaving Light and Darkness unfinished.
+events: 1900 Goes to London | 1905 I Am a Cat | 1914 Kokoro | 1916 Dies
+works: Kokoro (1914) :: A student and his mysterious teacher | I Am a Cat (1905) :: A cat's view of humans | Botchan (1906) :: A hot-headed young teacher | Sanshirō (1908) :: A country boy in Tokyo
+start: Botchan :: Funny and short.
+themes: Modernity, Loneliness, Egoism, Duty
+style: Clear and humane.
+world: Meiji Japan.
+legacy: Often called the greatest modern Japanese novelist.
+after: murasaki, dickens
+before: akutagawa, mishima
+
+== akutagawa
+name: Ryūnosuke Akutagawa
+native: 芥川龍之介
+span: 1892 1927
+place: Tokyo, Japan > Tokyo, Japan
+nation: Japanese
+era: modernism
+as: Short story writer
+intro: The master of the Japanese short story, whose "Rashōmon" gave Kurosawa his film.
+bio: Akutagawa was praised by Sōseki and wrote more than a hundred short stories, often retelling medieval tales. // Anxious and ill, he died by suicide at thirty-five. Japan's main literary prize is named after him.
+events: 1915 "Rashōmon" | 1922 "In a Grove" | 1927 Dies
+works: "Rashōmon" (1915) :: A servant in a ruined gate | "In a Grove" (1922) :: One murder, many versions | "Hell Screen" (1918) :: An artist's obsession | "Kappa" (1927) :: A satirical fantasy
+start: "In a Grove" :: Short and brilliant.
+themes: Truth, Art, Evil, Doubt
+style: Concise and ironic.
+world: Taishō Japan.
+legacy: The Akutagawa Prize.
+after: soseki
+before: mishima
+
+== tanizaki
+name: Jun'ichirō Tanizaki
+native: 谷崎潤一郎
+span: 1886 1965
+place: Tokyo, Japan > Yugawara, Japan
+nation: Japanese
+era: modernism
+as: Novelist
+intro: The novelist of desire and old Japan.
+bio: Tanizaki began with sensual, scandalous stories. After the 1923 earthquake he moved to the Kansai region and turned to Japanese tradition. // He translated The Tale of Genji into modern Japanese three times and wrote In Praise of Shadows, an essay on Japanese aesthetics.
+events: 1924 Naomi | 1933 In Praise of Shadows | 1948 The Makioka Sisters
+works: The Makioka Sisters (1948) :: A family declines in Osaka | In Praise of Shadows (1933) :: An essay on beauty | Naomi (1925) :: An infatuation | The Key (1956) :: A couple's diaries
+start: In Praise of Shadows :: A short essay.
+themes: Desire, Tradition, Beauty, Obsession
+style: Elegant and sensuous.
+world: Osaka and Tokyo.
+legacy: A major modern Japanese novelist.
+after: murasaki
+before: mishima, kawabata
+
+== kawabata
+name: Yasunari Kawabata
+native: 川端康成
+span: 1899 1972
+place: Osaka, Japan > Zushi, Japan
+nation: Japanese
+era: modernism
+as: Novelist
+intro: Japan's first Nobel laureate in literature, a poet of loneliness and beauty.
+bio: Orphaned young, Kawabata wrote delicate novels in which little happens but everything is felt. // He won the Nobel Prize in 1968 and took his own life in 1972.
+events: 1948 Snow Country | 1954 The Sound of the Mountain | 1968 Nobel Prize
+works: Snow Country (1948) :: A man and a geisha in a mountain town | Thousand Cranes (1952) :: A tea ceremony | The Sound of the Mountain (1954) :: An old man's reflections | The Master of Go (1951) :: A famous game
+start: Snow Country :: Spare and exquisite.
+themes: Loneliness, Beauty, Impermanence
+style: Spare and lyrical.
+world: Showa Japan.
+legacy: Nobel Prize in 1968.
+after: murasaki, tanizaki
+before: mishima, murakami
+prize: Nobel Prize in Literature, 1968
+
+== mishima
+name: Yukio Mishima
+native: 三島由紀夫
+span: 1925 1970
+place: Tokyo, Japan > Tokyo, Japan
+nation: Japanese
+era: postwar
+as: Novelist, playwright
+intro: A brilliant, flamboyant writer who ended his life in a public act of protest.
+bio: Mishima published his first novel at twenty-four. He built up his body, studied martial arts and formed a private militia. // In 1970 he stormed a military base, called for a coup and killed himself in the ritual manner. His last work, The Sea of Fertility, was completed the same day.
+events: 1949 Confessions of a Mask | 1956 The Temple of the Golden Pavilion | 1970 Dies
+works: The Temple of the Golden Pavilion (1956) :: A monk burns a temple | Confessions of a Mask (1949) :: A young man's secret | The Sea of Fertility (1971) :: Four novels | Patriotism (1961) :: A ritual suicide
+start: The Temple of the Golden Pavilion :: His masterpiece.
+themes: Beauty, Death, Body, Nationalism
+style: Ornate and precise.
+world: Postwar Japan.
+legacy: One of the most discussed modern Japanese writers.
+after: kawabata, tanizaki, soseki
+before: murakami
+
+== oe
+name: Kenzaburō Ōe
+native: 大江健三郎
+span: 1935 2023
+place: Ose, Japan > Tokyo, Japan
+nation: Japanese
+era: postwar
+as: Novelist
+intro: The Nobel-winning novelist of postwar conscience.
+bio: Ōe grew up in a village on Shikoku and studied French literature in Tokyo. His eldest son, Hikari, was born with a brain disability, which shaped his writing. // He wrote on Hiroshima, nuclear weapons and his son. He won the Nobel Prize in 1994.
+events: 1958 Prize for "The Catch" | 1964 A Personal Matter | 1994 Nobel Prize
+works: A Personal Matter (1964) :: A man whose baby is born impaired | The Silent Cry (1967) :: Two brothers return to the village | Hiroshima Notes (1965) :: Essays | Nip the Buds, Shoot the Kids (1958) :: Boys in a village
+start: A Personal Matter :: Short and raw.
+themes: Disability, War, Nuclear age, Family
+style: Dense and sharp.
+world: Postwar Japan.
+legacy: A moral voice of Japan.
+after: sartre
+prize: Nobel Prize in Literature, 1994
+
+== murakami
+name: Haruki Murakami
+native: 村上春樹
+span: 1949 -
+place: Kyoto, Japan >
+nation: Japanese
+era: contemporary
+as: Novelist
+intro: Japan's most widely read living novelist, a writer of lonely people and strange doors.
+bio: Murakami ran a jazz bar in Tokyo before he wrote. He decided to become a novelist while watching a baseball game. // His novels mix everyday life with dreams, cats and wells. He is also a marathon runner and translator of American fiction.
+events: 1979 Hear the Wind Sing | 1987 Norwegian Wood | 1994 The Wind-Up Bird Chronicle
+works: Norwegian Wood (1987) :: A love story and loss | The Wind-Up Bird Chronicle (1994) :: A missing cat and a missing wife | Kafka on the Shore (2002) :: Two parallel odysseys | 1Q84 (2009) :: A parallel Tokyo
+start: Norwegian Wood :: A realistic entry.
+themes: Loneliness, Memory, Dreams, Loss
+style: Plain, quirky and musical.
+world: Modern Tokyo.
+legacy: Translated into about fifty languages.
+after: kafka, fitzgerald
+before: Banana Yoshimoto

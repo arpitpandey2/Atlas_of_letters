@@ -1,0 +1,19 @@
+---
+// The nameplate shown for each writer. If a picture named after the writer's id
+// exists in public/portraits, it is shown instead of the lettering.
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { ERA, LANGUAGE, motif } from '../data/index.js';
+const { w } = Astro.props;
+const era = ERA[w.era];
+const lang = LANGUAGE[w.lang];
+const ext = ['jpg', 'jpeg', 'png', 'webp'].find((e) => existsSync(join(process.cwd(), 'public', 'portraits', `${w.id}.${e}`)));
+---
+<div class:list={['plate', ext && 'plate--photo']} style={`--era:${era.color}`}>
+  <span class="plate-motif" style={`background-image:${motif(era.id)}`}></span>
+  <span class="plate-glow"></span>
+  {ext && <img src={`/portraits/${w.id}.${ext}`} alt={`Portrait of ${w.name}`} loading="lazy" decoding="async" />}
+  <span class="plate-top"><span>No. {String(w.index).padStart(3, '0')}</span><span>{era.name}</span></span>
+  <span class="plate-name" lang={lang.code} dir="auto">{w.native || w.name}</span>
+  <span class="plate-bot"><span>{lang.name}</span><span>{w.years}</span></span>
+</div>

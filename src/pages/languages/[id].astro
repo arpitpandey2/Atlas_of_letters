@@ -1,0 +1,96 @@
+---
+import Base from '../../layouts/Base.astro';
+import River from '../../components/River.astro';
+import WriterCard from '../../components/WriterCard.astro';
+import { ERAS, LANGUAGES, byLang } from '../../data/index.js';
+
+export function getStaticPaths() {
+  return LANGUAGES.map((lang) => ({ params: { id: lang.id }, props: { lang } }));
+}
+const { lang } = Astro.props;
+const list = byLang[lang.id];
+const groups = ERAS.map((e) => ({ e, ws: list.filter((w) => w.era === e.id) })).filter((g) => g.ws.length);
+const most = Math.max(1, ...groups.map((g) => g.ws.length));
+const i = LANGUAGES.indexOf(lang);
+const prev = LANGUAGES[i - 1];
+const next = LANGUAGES[i + 1];
+const first = list[0];
+const last = list[list.length - 1];
+---
+<Base title={`${lang.name} literature`} description={`${lang.name} literature: ${list.length} writers${first ? `, from ${first.name} to ${last.name}` : ''}.`}>
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <span class="ghost" lang={lang.code} aria-hidden="true">{lang.native}</span>
+    <div class="wrap hero-in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/languages/">Languages</a><span>/</span><span>{lang.name}</span></nav>
+      <p class="w-native" lang={lang.code}>{lang.native}</p>
+      <h1 class="display h1">{lang.name}</h1>
+      <dl class="hero-meta">
+        <div><dt>Script</dt><dd>{lang.script}</dd></div>
+        <div><dt>Writers</dt><dd>{list.length}</dd></div>
+        {first && <div><dt>From</dt><dd>{first.name}</dd></div>}
+        {last && last !== first && <div><dt>To</dt><dd>{last.name}</dd></div>}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="reveal">
+        <div class="prose prose--big"><p>{lang.overview}</p></div>
+        <p class="side-title" style="margin-top:36px">Where it was written</p>
+        <p class="lead">{lang.where}</p>
+      </div>
+      <aside class="reveal">
+        <p class="side-title">Across the eras</p>
+        <ul class="bars">
+          {groups.map(({ e, ws }) => (
+            <li style={`--era:${e.color}`}>
+              <a href={`/eras/${e.id}/`}>{e.name}</a>
+              <span class="bar"><i style={`width:${(ws.length / most) * 100}%`}></i></span>
+              <b>{ws.length}</b>
+            </li>
+          ))}
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  {list.length > 1 && (
+    <section class="section section--tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><b>In order of birth</b></p>
+          <h2 class="display h2">The line of {lang.name} writers</h2>
+        </div>
+        <div class="reveal"><River list={list} label={`${lang.name} writers on a timeline`} /></div>
+      </div>
+    </section>
+  )}
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><b>{list.length} writers</b></p>
+        <h2 class="display h2">Writers in {lang.name}</h2>
+      </div>
+      {groups.map(({ e, ws }) => (
+        <>
+          <div class="group-title" style={`--era:${e.color}`}>
+            <span class="dot"></span>
+            <h3><a href={`/eras/${e.id}/`}>{e.name}</a></h3>
+            <span>{e.range} · {ws.length}</span>
+          </div>
+          <div class="w-grid">{ws.map((w) => <WriterCard w={w} show="role" />)}</div>
+        </>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <nav class="wrap pager" aria-label="Other languages">
+      {prev ? <a href={`/languages/${prev.id}/`}><small>Previous</small><span>{prev.name}</span></a> : <span></span>}
+      {next ? <a class="next" href={`/languages/${next.id}/`}><small>Next</small><span>{next.name}</span></a> : <span></span>}
+    </nav>
+  </section>
+</Base>

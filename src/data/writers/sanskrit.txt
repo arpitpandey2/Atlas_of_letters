@@ -1,0 +1,193 @@
+# Sanskrit
+
+== valmiki
+name: Valmiki
+native: वाल्मीकि
+span: ~-500 ~-450
+when: c. 5th century BCE, by tradition
+place: Ancient India >
+nation: Indian
+era: ancient
+as: Epic poet, sage
+intro: The first poet of Sanskrit tradition, credited with the Ramayana.
+bio: Tradition says Valmiki was a robber who became a sage, and that he invented poetry when grief at a hunter's killing of a bird burst from him in verse. // The Ramayana, about 24,000 verses on the exile and return of Prince Rama, grew over centuries, but it carries his name.
+events: c.500BCE The core of the epic takes shape | c.200 The text reaches roughly its present form
+works: Ramayana (c. 500 BCE) :: Prince Rama's exile, the abduction of Sita and the war in Lanka
+start: Ramayana, the Forest and Beautiful books :: Sita's abduction and Hanuman's leap.
+themes: Duty, Exile, Devotion, Kingship
+style: Flowing narrative verse in the shloka metre he is said to have invented.
+world: The kingdoms of the Ganges plain in the first millennium BCE.
+legacy: Retold in every Indian language and across Southeast Asia. Rama's story is still performed every year.
+before: kalidasa, tulsidas, bhasa
+fact: He is honoured as the Adi Kavi, the "first poet".
+
+== vyasa
+name: Vyasa
+native: व्यास
+span: ~-400 ~-350
+when: c. 4th century BCE, by tradition
+place: Ancient India >
+nation: Indian
+era: ancient
+as: Epic poet, sage
+intro: The legendary compiler of the Mahabharata, the longest epic in the world.
+bio: Vyasa is as much a title as a person: the sage said to have composed the Mahabharata and arranged the Vedas. He also appears as a character inside his own epic. // The poem, about 100,000 verses, tells of a war between cousins, and contains the Bhagavad Gita within it.
+events: c.400BCE The epic begins to form | c.400 It reaches its present length
+works: Mahabharata (c. 400 BCE) :: The war between the Pandavas and the Kauravas | Bhagavad Gita (c. 200 BCE) :: Krishna's counsel to Arjuna on the battlefield
+start: Bhagavad Gita :: Seven hundred verses that hold the heart of the epic.
+themes: Duty, War, Fate, Right action
+style: A vast frame of stories within stories.
+world: Rival kingdoms of north India, remembered and reimagined over centuries.
+legacy: The epic says of itself that what is found here may be found elsewhere, and what is not here is nowhere.
+before: kalidasa, bhasa, tagore
+fact: The Mahabharata is roughly seven times the length of the Iliad and the Odyssey combined.
+
+== bhasa
+name: Bhasa
+native: भास
+span: ~200 ~300
+when: c. 3rd century CE
+place: Ancient India >
+nation: Indian
+era: ancient
+as: Playwright
+intro: The earliest great Sanskrit dramatist, lost for a thousand years and found again in 1909.
+bio: Kalidasa praised Bhasa as a famous predecessor, but his plays had vanished. In 1909 a scholar in Kerala discovered thirteen plays in palm-leaf manuscripts, now attributed to him. // They are short, fast and bold. He breaks the rules of later theory by showing death on stage.
+events: c.250 Active as a dramatist | 1909 Thirteen plays are found in Kerala
+works: The Vision of Vasavadatta (c. 250) :: A queen feigns death for her husband's kingdom | The Broken Thighs (c. 250) :: The dying Duryodhana, seen with sympathy | Karna's Burden (c. 250) :: A hero gives away his armour
+start: The Vision of Vasavadatta :: His finest and most tender play.
+themes: Sacrifice, Loyalty, Kingship, Loss
+style: Brisk, plain and theatrical, with real tragic feeling.
+world: The courts of early classical India.
+legacy: His plays are still staged in Kerala's ancient Kutiyattam theatre.
+after: vyasa, valmiki
+before: kalidasa, shudraka
+fact: He gave the villain of the Mahabharata a noble death scene, something almost unknown in Sanskrit drama.
+
+== shudraka
+name: Shudraka
+native: शूद्रक
+span: ~300 ~400
+when: c. 4th century CE
+place: Ancient India >
+nation: Indian
+era: ancient
+as: Playwright
+intro: The author of The Little Clay Cart, the liveliest city comedy in Sanskrit.
+bio: Shudraka is described in his own prologue as a king, but nothing reliable is known of him. // His one famous play leaves gods and heroes behind for the streets of Ujjain: a poor merchant, a generous courtesan, a thief, a gambler and a revolution.
+events: c.350 The Little Clay Cart is composed
+works: The Little Clay Cart (c. 350) :: A ruined merchant, a courtesan and a city in revolt
+start: The Little Clay Cart :: Funny, crowded and surprisingly modern.
+themes: Love, Poverty, Justice, City life
+style: Quick dialogue across many social voices and dialects.
+world: The prosperous trading cities of Gupta India.
+legacy: The most performed Sanskrit play abroad, staged in Europe and America since the nineteenth century.
+after: bhasa
+fact: The play includes a burglar who takes professional pride in the shape of the hole he cuts in a wall.
+
+== kalidasa
+name: Kalidasa
+native: कालिदास
+span: ~375 ~450
+when: c. 4th to 5th century CE
+place: Possibly Ujjain, India >
+nation: Indian
+era: ancient
+as: Poet, playwright
+intro: The greatest poet and playwright of classical Sanskrit.
+bio: Kalidasa probably lived at the court of the Gupta kings, in the golden age of classical India. Legends about him are many, facts almost none. // Three plays, two epics and two shorter poems survive. His Shakuntala astonished Europe when it was translated in 1789.
+events: c.400 Active at the Gupta court | 1789 Shakuntala is translated into English by William Jones
+works: The Recognition of Shakuntala (c. 400) :: A king forgets the woman he loves | The Cloud Messenger (c. 400) :: An exile sends a cloud with a message to his wife | The Dynasty of Raghu (c. 400) :: The line of Rama's ancestors | The Birth of the War God (c. 400) :: The courtship of Shiva and Parvati
+start: The Cloud Messenger :: A hundred verses crossing the whole of India.
+themes: Love, Separation, Nature, Memory
+style: Rich, exact imagery, especially of landscape and the seasons.
+world: The Gupta empire, wealthy and at peace.
+legacy: Goethe wrote a poem in praise of Shakuntala and borrowed its prologue for Faust.
+after: valmiki, vyasa, bhasa
+before: goethe, tagore, jayadeva
+fact: Legend says he was a simpleton made wise by the goddess Kali, hence his name, "servant of Kali".
+
+== vishnu-sharma
+name: Vishnu Sharma
+native: विष्णुशर्मन्
+span: ~-250 ~-200
+when: c. 3rd century BCE, by tradition
+place: Ancient India >
+nation: Indian
+era: ancient
+as: Storyteller, teacher
+intro: The teacher credited with the Panchatantra, the most travelled book of fables in the world.
+bio: According to the book's own frame story, a king despaired of his three dull sons, and an old teacher promised to make them wise in six months by telling them stories. // The animal fables that follow, each nested in another, teach practical cleverness more than virtue.
+events: c.200BCE The collection takes shape | c.550 Translated into Persian | c.750 The Arabic version, Kalila and Dimna, appears
+works: Panchatantra (c. 200 BCE) :: Five books of animal fables on how to get on in the world
+start: Panchatantra, Book 1 :: The lion, the bull and two scheming jackals.
+themes: Cunning, Friendship, Power, Survival
+style: Stories within stories, each ending in a verse of advice.
+world: The courts of ancient India, where princes had to be trained to rule.
+legacy: Through Persian and Arabic it reached Europe and fed La Fontaine and the Grimms.
+before: Grimm
+fact: By one count it has been translated more than two hundred times into over fifty languages.
+
+== bhartrihari
+name: Bhartrihari
+native: भर्तृहरि
+span: ~450 ~510
+when: c. 5th century CE
+place: Ancient India >
+nation: Indian
+era: ancient
+as: Poet, philosopher of language
+intro: The poet torn between the pleasures of the world and the wish to renounce it.
+bio: Legend makes Bhartrihari a king who gave up his throne, returned to it and gave it up again, seven times over. // His three "centuries" of short poems, on worldly wisdom, on love and on renunciation, show exactly that struggle.
+events: c.480 The three collections are composed
+works: The Three Centuries (c. 480) :: Three hundred verses on conduct, passion and renunciation
+start: The Century of Love :: Witty, sensual and honest.
+themes: Desire, Renunciation, Time, Wisdom
+style: Single polished stanzas, each complete in itself.
+world: Classical India in the late Gupta age.
+legacy: Among the first Sanskrit poetry known in Europe, translated into Dutch in 1651.
+before: jayadeva
+fact: A grammarian of the same name wrote a major work on the philosophy of language. Tradition treats them as one man.
+
+== banabhatta
+name: Banabhatta
+native: बाणभट्ट
+span: ~600 ~650
+when: 7th century CE
+place: Bihar, India >
+nation: Indian
+era: medieval
+as: Prose writer, court poet
+intro: The master of ornate Sanskrit prose and author of one of the world's earliest novels.
+bio: Bana was court poet to the emperor Harsha of Kannauj and wrote a biography of him that is our best source for the reign. // His Kadambari is a romance of lovers across several rebirths, told in sentences that can run for pages. He died before finishing it, and his son completed it.
+events: c.620 Joins the court of Harsha | c.640 Writes the Harshacharita
+works: Kadambari (c. 640) :: A love story that crosses several lifetimes | Harshacharita (c. 640) :: The life of the emperor Harsha
+start: Kadambari :: Read a translation that keeps the long, rolling sentences.
+themes: Love, Rebirth, Kingship, Splendour
+style: Enormous compound words and sentences, loaded with puns and description.
+world: North India under Harsha, the last great empire before the medieval kingdoms.
+legacy: In several Indian languages the word for "novel" is simply kadambari.
+after: kalidasa
+fact: A Sanskrit saying claims that Bana left nothing in the world untouched.
+
+== jayadeva
+name: Jayadeva
+native: जयदेव
+span: ~1170 ~1245
+when: 12th century CE
+place: Odisha or Bengal, India >
+nation: Indian
+era: medieval
+as: Poet
+intro: The poet of the Gita Govinda, the great song of Krishna and Radha.
+bio: Jayadeva lived in eastern India, probably at the court of the last Sena king of Bengal. // His one poem tells of the love, quarrel and reunion of the god Krishna and the cowherd Radha in twelve cantos meant to be sung and danced. It made Radha a central figure of devotion.
+events: c.1200 Composes the Gita Govinda
+works: Gita Govinda (c. 1200) :: The love of Krishna and Radha in song
+start: Gita Govinda :: Best heard as well as read, since it is still sung.
+themes: Divine love, Longing, Jealousy, Union
+style: Lush, rhyming and musical, unlike earlier Sanskrit verse.
+world: Eastern India on the eve of the Turkic conquests.
+legacy: Sung daily in the temple at Puri, and the root of dance and painting traditions across India.
+after: kalidasa, bhartrihari
+before: mirabai, tagore
+fact: It is one of the last great works of Sanskrit literature and one of the first to use end rhyme throughout.

@@ -1,0 +1,166 @@
+# Portuguese
+
+== camoes
+name: Luís de Camões
+native: Luís de Camões
+span: ~1524 1580
+place: Lisbon, Portugal > Lisbon, Portugal
+nation: Portuguese
+era: renaissance
+as: Epic and lyric poet
+intro: Portugal's national poet, who sang of Vasco da Gama's voyage to India.
+bio: Camões lost an eye fighting in Morocco, was jailed for a street brawl, and spent seventeen years in Goa, Macau and Mozambique as a soldier. // He came home poor, published his epic of the Portuguese voyages, and received a small royal pension. He is also one of the finest sonnet writers in any language.
+events: c.1549 Loses his right eye in Morocco | 1553 Sails for India | 1570 Returns to Lisbon | 1572 Publishes The Lusiads
+works: The Lusiads (1572) :: Vasco da Gama's voyage to India as a national epic | Rhymes (1595) :: Sonnets and lyrics, published after his death
+start: The Lusiads, cantos 3 and 5 :: The story of Inês de Castro, and the giant Adamastor.
+themes: Voyage, Empire, Love, Fortune
+style: Grand in epic, tender and intricate in lyric.
+world: Portugal's seaborne empire at its height, about to fall.
+legacy: The day of his death, 10 June, is Portugal's national day.
+after: virgil, petrarch, homer
+before: pessoa
+fact: Legend says he survived a shipwreck by swimming with one arm, holding his manuscript above the waves.
+
+== machado-de-assis
+name: Joaquim Maria Machado de Assis
+native: Machado de Assis
+span: 1839 1908
+place: Rio de Janeiro, Brazil > Rio de Janeiro, Brazil
+nation: Brazilian
+era: realism
+as: Novelist, short story writer
+intro: Brazil's greatest writer, an ironist far ahead of his time.
+bio: Machado was the grandson of freed slaves, born poor in Rio, epileptic and with a stammer. He taught himself, worked as a typesetter and rose to be a senior civil servant. // In mid-career his fiction changed completely. He began to write short, sly novels with unreliable narrators who talk directly to the reader.
+events: 1855 Publishes his first poem | 1881 Publishes The Posthumous Memoirs of Brás Cubas | 1897 Becomes first president of the Brazilian Academy of Letters
+works: The Posthumous Memoirs of Brás Cubas (1881) :: A dead man tells his life story | Dom Casmurro (1899) :: A husband's case against his wife, which may be wrong | Quincas Borba (1891) :: A fortune, a philosophy and a dog | The Alienist (1882) :: A doctor locks up a whole town
+start: The Posthumous Memoirs of Brás Cubas :: Dedicated to the first worm that gnawed his corpse.
+themes: Jealousy, Vanity, Self-deception, Irony
+style: Short chapters, dry wit and a narrator you cannot trust.
+world: Rio under the Brazilian Empire, a slave society until 1888.
+legacy: Admired by Susan Sontag, Philip Roth and many others as one of the great novelists.
+after: Laurence Sterne, cervantes, shakespeare
+before: guimaraes-rosa, lispector, borges
+fact: He never travelled more than a short distance from Rio in his life.
+
+== pessoa
+name: Fernando Pessoa
+native: Fernando Pessoa
+span: 1888 1935
+place: Lisbon, Portugal > Lisbon, Portugal
+nation: Portuguese
+era: modernism
+as: Poet
+intro: The poet who became many poets, each with his own life, style and philosophy.
+bio: Pessoa was raised in South Africa and wrote English before Portuguese. He returned to Lisbon at seventeen and worked for the rest of his life translating business letters. // He wrote under dozens of invented authors he called heteronyms. He published little and left a trunk of more than twenty-five thousand pages.
+events: 1896 Moves to Durban, South Africa | 1905 Returns to Lisbon for good | 1914 His main heteronyms appear, by his account, in a single day | 1934 Publishes Message, his only Portuguese book
+works: The Book of Disquiet (1982) :: The diary of an assistant bookkeeper | The Keeper of Sheep (1925) :: Poems by Alberto Caeiro, who only sees | Message (1934) :: Poems on Portugal's destiny | The Tobacco Shop (1933) :: A poem by Álvaro de Campos
+start: The Book of Disquiet :: Read a page or two a day.
+themes: Identity, Dreams, Solitude, Disquiet
+style: Different for each heteronym: plain, classical or wildly modern.
+world: Lisbon between a fallen monarchy and Salazar's dictatorship.
+legacy: The central figure of modern Portuguese literature.
+after: camoes, whitman, shakespeare
+before: saramago
+fact: He wrote horoscopes for his invented poets.
+
+== guimaraes-rosa
+name: João Guimarães Rosa
+native: João Guimarães Rosa
+span: 1908 1967
+place: Cordisburgo, Brazil > Rio de Janeiro, Brazil
+nation: Brazilian
+era: postwar
+as: Novelist, short story writer, diplomat
+intro: The doctor and diplomat who reinvented Portuguese to tell the story of the Brazilian backlands.
+bio: Rosa was a country doctor in the interior of Minas Gerais, where he rode out to patients and listened to cowboys. He then became a diplomat. // His one novel is a six-hundred-page monologue by an old bandit who wonders whether he sold his soul to the devil. Its language mixes backlands speech with invented words.
+events: 1930 Qualifies as a doctor | 1938 As vice-consul in Hamburg, helps Jews obtain visas | 1956 Publishes The Devil to Pay in the Backlands | 1967 Dies three days after joining the Academy
+works: The Devil to Pay in the Backlands (1956) :: A bandit's life, love and pact with the devil | Sagarana (1946) :: Nine tales of the interior | The Third Bank of the River (1962) :: A father rows out and never returns
+start: The Third Bank of the River :: A six-page story that stays for life.
+themes: Good and evil, The backlands, Language, Courage
+style: Dense, musical and full of coined words.
+world: The vast, lawless interior of Brazil.
+legacy: Often called the Brazilian Joyce.
+after: machado-de-assis, joyce
+before: mia-couto
+fact: He postponed his entry to the Brazilian Academy for four years, fearing the emotion would kill him.
+
+== amado
+name: Jorge Amado
+native: Jorge Amado
+span: 1912 2001
+place: Itabuna, Bahia, Brazil > Salvador, Bahia, Brazil
+nation: Brazilian
+era: postwar
+as: Novelist
+intro: The storyteller of Bahia, who brought its people, food and gods to the world.
+bio: Amado was the son of a cocoa planter and joined the Communist Party young. His early novels of plantation workers were burned in public, and he was jailed and exiled. // Later his books grew sunnier and funnier, celebrating the African-Brazilian culture of Salvador. He became Brazil's best-selling author.
+events: 1937 His books are burned by the dictatorship | 1946 Elected to congress as a Communist | 1958 Publishes Gabriela, Clove and Cinnamon
+works: Gabriela, Clove and Cinnamon (1958) :: A cook upends a cocoa town | Dona Flor and Her Two Husbands (1966) :: A widow, a new husband and a ghost | Captains of the Sands (1937) :: Street children of Salvador | The Violent Land (1943) :: War over cocoa
+start: Dona Flor and Her Two Husbands :: Comic, sensual and generous.
+themes: The people, Sensuality, Injustice, Bahia
+style: Colourful, humorous and easy to read.
+world: North-eastern Brazil through the twentieth century.
+legacy: Translated into nearly fifty languages and filmed many times.
+after: gorky, dickens
+fact: He was made an honorary priest of Candomblé, the African-Brazilian religion he wrote about.
+
+== lispector
+name: Clarice Lispector
+native: Clarice Lispector
+span: 1920 1977
+place: Chechelnyk, Ukraine > Rio de Janeiro, Brazil
+nation: Brazilian
+era: postwar
+as: Novelist, short story writer
+intro: The mysterious Brazilian who wrote about the inner life as no one else has.
+bio: Lispector was born in Ukraine to a Jewish family fleeing pogroms and arrived in Brazil as a baby. She published her startling first novel at twenty-three. // As a diplomat's wife she lived abroad for fifteen years, then returned to Rio alone with her sons. Her books follow moments when ordinary life cracks open.
+events: 1922 Her family arrives in Brazil | 1943 Publishes Near to the Wild Heart | 1959 Returns to Rio | 1966 Is badly burned in a fire in her flat
+works: The Hour of the Star (1977) :: A poor typist who does not know she is unhappy | The Passion According to G.H. (1964) :: A woman, a maid's room and a cockroach | Near to the Wild Heart (1943) :: Her debut | Family Ties (1960) :: Stories of sudden revelation
+start: The Hour of the Star :: Under a hundred pages, and her most direct book.
+themes: Consciousness, Being, Women, Silence
+style: Strange, intimate and philosophical, bending grammar to her will.
+world: Rio de Janeiro in the middle of the twentieth century.
+legacy: Now recognised as one of the major writers of the century.
+after: woolf, kafka, machado-de-assis
+fact: She said that she wrote as if to save somebody's life, probably her own.
+
+== saramago
+name: José Saramago
+native: José Saramago
+span: 1922 2010
+place: Azinhaga, Portugal > Lanzarote, Spain
+nation: Portuguese
+era: contemporary
+as: Novelist
+intro: The late bloomer whose novels ask "what if?" and follow the answer wherever it goes.
+bio: Saramago was the grandson of illiterate peasants. He trained as a mechanic and worked as a translator and journalist. He was nearly sixty before his novels found readers. // Each starts from one impossible event: everyone goes blind, death takes a holiday, Portugal floats out to sea. He was a lifelong Communist and atheist.
+events: 1975 Loses his newspaper job and turns to fiction full time | 1982 Baltasar and Blimunda brings fame | 1992 Moves to Lanzarote after a row with the government | 1998 Awarded the Nobel Prize
+works: Blindness (1995) :: A whole city loses its sight | Baltasar and Blimunda (1982) :: Lovers and a flying machine in the age of the Inquisition | The Year of the Death of Ricardo Reis (1984) :: One of Pessoa's invented poets outlives him | Death with Interruptions (2005) :: One day, nobody dies
+start: Blindness :: Harrowing and impossible to put down.
+themes: Power, Human nature, Faith, Solidarity
+style: Long sentences with dialogue run together, marked only by commas.
+world: Portugal after dictatorship, and modern Europe.
+legacy: The only Portuguese-language Nobel laureate in literature.
+after: pessoa, kafka, camoes
+fact: His surname was a village nickname meaning "wild radish", added to his birth certificate by a clerk.
+prize: Nobel Prize in Literature, 1998
+
+== mia-couto
+name: Mia Couto
+native: Mia Couto
+span: 1955 -
+place: Beira, Mozambique >
+nation: Mozambican
+era: contemporary
+as: Novelist, short story writer, biologist
+intro: Mozambique's leading writer, who mixes Portuguese with African storytelling.
+bio: Couto was born to Portuguese parents in Mozambique and joined the independence movement as a student. He worked as a journalist and then trained as a biologist, a job he still does. // His fiction, set during and after the civil war, invents new words and treats the dead, the living and the land as one community.
+events: 1975 Mozambique becomes independent | 1992 Publishes Sleepwalking Land | 2013 Wins the Camões Prize | 2014 Wins the Neustadt Prize
+works: Sleepwalking Land (1992) :: An old man and a boy shelter in a burnt-out bus | The Last Flight of the Flamingo (2000) :: UN soldiers keep exploding | Confession of the Lioness (2012) :: A village hunted by lions | Voices Made Night (1986) :: His first stories
+start: Sleepwalking Land :: His first novel and his most admired.
+themes: War, Memory, Tradition, Language
+style: Poetic, playful and full of invented words.
+world: Mozambique through independence and civil war.
+legacy: The most translated writer of Portuguese-speaking Africa.
+after: guimaraes-rosa, amado
+fact: His first name comes from his childhood love of cats.

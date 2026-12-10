@@ -1,0 +1,234 @@
+# Persian
+
+== rudaki
+name: Rudaki
+native: رودکی
+span: ~858 ~941
+place: Panjrud, near Samarkand > Panjrud
+nation: Persian
+era: medieval
+as: Poet, musician
+intro: The father of Persian poetry, first great poet of the reborn language.
+bio: Rudaki was court poet and musician to the Samanid rulers of Bukhara, the first dynasty to champion Persian after the Arab conquest. // He is said to have written more than a million lines. Fewer than a thousand survive, but they show the forms later poets would use.
+events: c.914 Becomes court poet at Bukhara | c.937 Falls from favour and returns to his village
+works: Ode on Old Age (c. 935) :: A lament for lost teeth and lost youth | Mother of Wine (c. 930) :: A celebration of the vine | The Scent of the Mulian Stream (c. 920) :: A song that sent a king riding home
+start: Ode on Old Age :: Plain, human and touching.
+themes: Time, Wine, Fortune, Old age
+style: Simple and songlike.
+world: The Samanid court at Bukhara, where Persian culture revived.
+legacy: He fixed the forms that Persian poetry kept for a thousand years.
+before: ferdowsi, khayyam, hafez
+fact: One of his songs is said to have made the emir leap on his horse and ride home without his boots.
+
+== ferdowsi
+name: Ferdowsi
+native: فردوسی
+span: ~940 ~1020
+place: Tus, Iran > Tus, Iran
+nation: Persian
+era: medieval
+as: Epic poet
+intro: The poet of the Shahnameh, who saved the Persian language and the memory of ancient Iran.
+bio: Ferdowsi was a landowner from Tus who spent some thirty years turning the legends and history of pre-Islamic Iran into verse. // The Shahnameh, the Book of Kings, runs to about fifty thousand couplets. He presented it to Sultan Mahmud, was poorly rewarded, and died in poverty.
+events: c.977 Begins the Shahnameh | 1010 Completes it | c.1010 Quarrels with Sultan Mahmud over payment
+works: Shahnameh (1010) :: The kings and heroes of Iran from creation to the Arab conquest | Rostam and Sohrab (1010) :: A father kills his son without knowing him
+start: Rostam and Sohrab :: The most famous episode, a complete tragedy in itself.
+themes: Kingship, Fate, Heroism, Father and son
+style: Stately, clear verse using almost no Arabic words.
+world: Eastern Iran under the Samanids and then the Turkic Ghaznavids.
+legacy: The national epic of Iran, Afghanistan and Tajikistan.
+after: rudaki
+before: nizami, saadi
+fact: Legend says the sultan's payment finally arrived as the poet's coffin was leaving the city gate.
+
+== khayyam
+name: Omar Khayyam
+native: عمر خیام
+span: 1048 1131
+place: Nishapur, Iran > Nishapur, Iran
+nation: Persian
+era: medieval
+as: Poet, mathematician, astronomer
+intro: The great mathematician who is known to the world for four-line poems about wine and passing time.
+bio: In his lifetime Khayyam was famous as a scientist. He solved cubic equations with geometry and designed a calendar more accurate than the one used in Europe. // The quatrains under his name are sceptical and bittersweet. Edward FitzGerald's free English version of 1859 made them a sensation.
+events: 1070 Writes his treatise on algebra | 1079 Completes the Jalali calendar | 1859 FitzGerald publishes the Rubaiyat in English
+works: Rubaiyat (c. 1120) :: Quatrains on wine, doubt and the brevity of life | Treatise on Algebra (1070) :: A systematic solution of cubic equations
+start: Rubaiyat :: Read FitzGerald for the music, then a modern version for accuracy.
+themes: Time, Doubt, Pleasure, Mortality
+style: Compact, witty and melancholy.
+world: Iran under the Seljuk Turks.
+legacy: FitzGerald's version was one of the most popular poems in Victorian English.
+after: rudaki, al-maarri, abu-nuwas
+before: hafez
+fact: Scholars still argue about how many of the quatrains are really his.
+quote: The Moving Finger writes; and, having writ, moves on. :: Rubaiyat, in Edward FitzGerald's version, 1859
+
+== nizami
+name: Nizami Ganjavi
+native: نظامی گنجوی
+span: ~1141 1209
+place: Ganja, now Azerbaijan > Ganja
+nation: Persian
+era: medieval
+as: Romantic epic poet
+intro: The master of the Persian love story in verse.
+bio: Nizami spent his whole life in the Caucasian town of Ganja and avoided courts, though he dedicated poems to rulers. // His five long narrative poems, the Khamsa, became the favourite subject of Persian miniature painters. They include the story of Layla and Majnun.
+events: c.1180 Completes Khosrow and Shirin | 1188 Writes Layla and Majnun | 1197 Completes The Seven Beauties
+works: Layla and Majnun (1188) :: A poet driven mad by forbidden love | Khosrow and Shirin (1180) :: A king, a princess and a sculptor | The Seven Beauties (1197) :: Seven princesses tell seven tales | The Book of Alexander (1202) :: Alexander the Great as philosopher-king
+start: Layla and Majnun :: The great love story of the Islamic world.
+themes: Love, Madness, Wisdom, Kingship
+style: Ornate, learned and full of colour.
+world: The Seljuk-era Caucasus, a meeting point of cultures.
+legacy: His five poems were imitated in Persian, Turkish and Urdu for centuries.
+after: ferdowsi
+before: jami, hafez, khusrau
+fact: One of his tales, about a cold princess who sets riddles, is the distant source of Puccini's opera Turandot.
+
+== attar
+name: Attar of Nishapur
+native: عطار نیشابوری
+span: ~1145 ~1221
+place: Nishapur, Iran > Nishapur, Iran
+nation: Persian
+era: medieval
+as: Sufi poet
+school: Sufism
+intro: The mystic who told of thirty birds seeking their king, and finding themselves.
+bio: Attar means "perfumer" or "pharmacist", and he is said to have written his poems in his shop between customers. // His Conference of the Birds is an allegory of the soul's journey to God. He is believed to have been killed when the Mongols destroyed Nishapur.
+events: c.1177 Writes The Conference of the Birds | 1221 Nishapur is sacked by the Mongols
+works: The Conference of the Birds (1177) :: The birds cross seven valleys to find the Simorgh | Memorial of the Saints (c. 1200) :: Lives of the Sufi masters | The Book of Secrets (c. 1190) :: Short mystical tales
+start: The Conference of the Birds :: A journey story packed with small tales.
+themes: The soul's journey, Divine love, Self-loss, Unity
+style: Storytelling with a moral in each tale.
+world: Eastern Iran on the eve of the Mongol invasions.
+legacy: Rumi called him the spirit and himself only the follower.
+before: rumi, hafez, jami
+fact: The ending depends on a pun: "si morgh" means "thirty birds", and the Simorgh they seek is themselves.
+
+== rumi
+name: Rumi
+native: مولانا جلال‌الدین محمد رومی
+span: 1207 1273
+place: Balkh region, now Afghanistan > Konya, Turkey
+nation: Persian
+era: medieval
+as: Sufi poet, teacher
+school: Sufism
+intro: The poet of divine love, whose meeting with a wandering dervish changed his life.
+bio: Rumi's family fled west before the Mongols and settled in Konya, where he became a respected religious teacher. // In 1244 he met Shams of Tabriz, a wild mystic. Their friendship, and Shams's disappearance, turned Rumi into a poet. He composed thousands of lyrics and a vast spiritual epic.
+events: 1228 His family settles in Konya | 1244 Meets Shams of Tabriz | 1248 Shams disappears for good | c.1258 Begins the Masnavi
+works: Masnavi (1273) :: Six books of stories on the path to God | Divan of Shams of Tabriz (c. 1270) :: Ecstatic lyrics, signed with his friend's name | Fihi Ma Fihi (c. 1270) :: His talks, recorded by pupils
+start: Masnavi, Book 1 :: It opens with the song of the reed flute.
+themes: Divine love, Longing, Union, The self
+style: Musical and overflowing, leaping from story to story.
+world: Anatolia under the Seljuks, a refuge from the Mongol storm.
+legacy: His followers founded the Mevlevi order, the "whirling dervishes".
+after: attar
+before: hafez, jami, iqbal, goethe
+fact: Many popular English "Rumi quotes" are loose modern versions, far from what he wrote.
+quote: Listen to the reed, how it tells a tale, complaining of separations. :: Masnavi, opening line
+
+== saadi
+name: Saadi
+native: سعدی شیرازی
+span: ~1210 ~1291
+place: Shiraz, Iran > Shiraz, Iran
+nation: Persian
+era: medieval
+as: Poet, prose writer
+intro: The wise, worldly traveller whose stories taught Persian speakers how to live.
+bio: Saadi left Shiraz as a young man and wandered for some thirty years through Iraq, Syria, Arabia and beyond. He claimed to have been captured by Crusaders and set to digging ditches. // He came home and wrote two books of tales and advice that became the first reading of every Persian schoolchild.
+events: c.1225 Leaves Shiraz to study in Baghdad | 1257 Writes the Bustan | 1258 Writes the Gulistan
+works: Gulistan (1258) :: "The Rose Garden", stories in prose and verse | Bustan (1257) :: "The Orchard", moral tales in verse | Ghazals (c. 1270) :: His love lyrics
+start: Gulistan :: Short tales, each with a sting or a smile.
+themes: Wisdom, Justice, Kindness, Human nature
+style: Elegant, simple and easy to quote.
+world: Iran under the Mongols.
+legacy: For centuries the standard textbook of Persian, from Turkey to India.
+after: ferdowsi
+before: hafez
+fact: His lines beginning "Human beings are members of a whole" are woven into a carpet at the United Nations.
+quote: Human beings are members of a whole, in creation of one essence and soul. :: Gulistan
+
+== hafez
+name: Hafez
+native: حافظ
+span: ~1315 ~1390
+place: Shiraz, Iran > Shiraz, Iran
+nation: Persian
+era: medieval
+as: Lyric poet
+intro: The supreme master of the ghazal, loved by Persians above every other poet.
+bio: Hafez lived his whole life in Shiraz through a century of coups and conquests. His pen name means "one who knows the Quran by heart". // His five hundred ghazals speak of wine, the beloved and the hypocrisy of the pious, in lines that can be read as earthly or mystical and are probably both.
+events: c.1340 Gains patronage at the court of Shiraz | 1387 Said to have met the conqueror Tamerlane
+works: Divan (c. 1390) :: About five hundred ghazals
+start: Divan :: Open it anywhere, as Persians do.
+themes: Love, Wine, Hypocrisy, The divine
+style: Perfectly musical and deliberately ambiguous.
+world: Shiraz under a string of short-lived dynasties.
+legacy: Goethe wrote his West-Eastern Divan in answer to him.
+after: saadi, rumi, khayyam, attar, nizami
+before: goethe, jami, ghalib, iqbal
+fact: Iranians still open his book at random to tell their fortune.
+
+== jami
+name: Jami
+native: جامی
+span: 1414 1492
+place: Kharjerd, Iran > Herat, Afghanistan
+nation: Persian
+era: renaissance
+as: Poet, Sufi scholar
+school: Sufism
+intro: Often called the last great classical poet of Persian.
+bio: Jami lived in Herat when it was a brilliant centre of art under the heirs of Tamerlane. He was a scholar, a Sufi master and a friend of princes. // His seven long poems, the Haft Awrang, include the love story of Yusuf and Zulaikha, told as an allegory of the soul's longing for God.
+events: c.1452 Joins the Naqshbandi Sufi order | 1483 Writes Yusuf and Zulaikha | 1487 Completes the Baharistan
+works: Yusuf and Zulaikha (1483) :: Joseph and Potiphar's wife as a mystical love story | Haft Awrang (1485) :: "Seven Thrones", seven long poems | Baharistan (1487) :: Tales and verses modelled on Saadi
+start: Yusuf and Zulaikha :: A familiar story told with great tenderness.
+themes: Divine love, Beauty, Wisdom, Devotion
+style: Polished and learned, summing up the whole tradition.
+world: Timurid Herat, a golden age of painting and books.
+legacy: Hugely admired in Mughal India and Ottoman Turkey.
+after: nizami, rumi, hafez, attar
+fact: He was a close friend of the great Turkic poet Ali-Shir Nava'i.
+
+== hedayat
+name: Sadegh Hedayat
+native: صادق هدایت
+span: 1903 1951
+place: Tehran, Iran > Paris, France
+nation: Iranian
+era: modernism
+as: Novelist, short story writer
+intro: The founder of modern Persian fiction, author of the haunted novel The Blind Owl.
+bio: Born into an aristocratic family, Hedayat studied in Europe, where he discovered Kafka, Poe and Rilke. He returned to Tehran to a clerk's desk and a circle of young writers. // His masterpiece could not be published in Iran and first appeared in Bombay. Lonely and despairing, he died by suicide in Paris.
+events: 1926 Goes to Europe to study | 1936 Travels to India; The Blind Owl is printed in Bombay | 1950 Leaves Iran for Paris
+works: The Blind Owl (1936) :: A painter of pen cases tells his nightmare to his shadow | Stray Dog (1942) :: Stories of the lost and abandoned | Three Drops of Blood (1932) :: Early short stories | Haji Agha (1945) :: A satire on a corrupt businessman
+start: The Blind Owl :: Short, dark and hypnotic.
+themes: Alienation, Death, Madness, Decay
+style: Feverish and dreamlike, circling the same images.
+world: Iran under Reza Shah, modernising by force.
+legacy: Every modern Iranian novelist starts from him.
+after: kafka, poe, khayyam, rilke
+before: farrokhzad
+fact: He translated Kafka into Persian and edited a study of Omar Khayyam.
+
+== farrokhzad
+name: Forugh Farrokhzad
+native: فروغ فرخزاد
+span: 1934 1967
+place: Tehran, Iran > Tehran, Iran
+nation: Iranian
+era: postwar
+as: Poet, film-maker
+intro: The bold voice of modern Iranian poetry, who wrote openly as a woman about desire and freedom.
+bio: Farrokhzad married at sixteen, divorced at twenty and lost custody of her son. Her first poems caused a scandal for their frankness. // In her last years she found a new, deeper voice, and made a short documentary about a leper colony that is now a classic. She died in a car accident at thirty-two.
+events: 1955 Publishes The Captive | 1962 Films The House Is Black | 1964 Publishes Another Birth | 1967 Killed in a car crash
+works: Another Birth (1964) :: The collection that remade Persian poetry | Let Us Believe in the Beginning of the Cold Season (1974) :: Her last, greatest poems | The Captive (1955) :: Her daring debut | The House Is Black (1962) :: A documentary film-poem
+start: Another Birth :: Intimate, free and modern.
+themes: Desire, Freedom, Loneliness, Rebirth
+style: Conversational free verse with sudden, startling images.
+world: Iran in the 1950s and 60s, between coup and revolution.
+legacy: An icon for Iranian women and for the country's film-makers.
+after: hedayat, hafez
+fact: She adopted a boy from the leper colony where she made her film.

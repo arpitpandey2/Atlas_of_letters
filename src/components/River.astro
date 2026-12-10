@@ -1,0 +1,82 @@
+---
+// The "river of time": every writer drawn as a line from birth to death.
+// It is plain SVG built when the site is built, so every line is a real link.
+import { ERAS, ERA } from '../data/index.js';
+import { pos } from '../data/scale.js';
+import { THIS_YEAR } from '../data/atlas.js';
+
+const { list, full = false, label = 'Writers on a timeline' } = Astro.props;
+const items = list.filter((w) => w.born != null);
+const minY = full ? -800 : Math.max(-800, Math.min(...items.map((w) => w.born)) - 20);
+const maxY = full ? THIS_YEAR + 4 : Math.min(THIS_YEAR + 4, Math.max(...items.map((w) => w.end)) + 20);
+const p0 = pos(minY);
+const p1 = pos(maxY);
+const W = Math.round(Math.max(1100, (p1 - p0) * 4300));
+const x = (y) => ((pos(y) - p0) / (p1 - p0)) * W;
+
+const LANE = 16;
+const TOP = 58;
+const lanes = [];
+const rows = items.map((w) => {
+  const x0 = x(w.born);
+  const x1 = Math.max(x(w.end), x0 + 6);
+  const reach = Math.max(x1, x0 + w.name.length * 5.9 + 8) + 12;
+  let lane = lanes.findIndex((end) => end <= x0);
+  if (lane === -1) { lane = lanes.length; lanes.push(0); }
+  lanes[lane] = reach;
+  return { w, x0, x1, y: TOP + lane * LANE };
+});
+const H = TOP + lanes.length * LANE + 14;
+
+const ticks = [];
+for (let y = -800; y <= THIS_YEAR; y += y < 1400 ? 200 : y < 1750 ? 50 : 25) if (y >= minY && y <= maxY) ticks.push(y);
+const tickLabel = (y) => (y < 0 ? `${-y} BCE` : y === 0 ? '1 CE' : `${y}`);
+const bands = ERAS.map((e, i) => ({ e, a: x(Math.max(e.from, minY)), b: x(Math.min(e.to, maxY)), row: i % 2 }))
+  .filter((b) => b.b - b.a > 30);
+---
+<div class="river">
+  <div class="river-scroll" tabindex="0" role="group" aria-label={label}>
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} xmlns="http://www.w3.org/2000/svg">
+      {ticks.map((t) => (
+        <g>
+          <line class="river-tick" x1={x(t)} x2={x(t)} y1={TOP - 14} y2={H} />
+          <text class="river-year" x={x(t) + 5} y={TOP - 6}>{tickLabel(t)}</text>
+        </g>
+      ))}
+      {bands.map(({ e, a, b, row }) => (
+        <a href={`/eras/${e.id}/`}>
+          <rect x={a} y={row ? 22 : 6} width={b - a} height="3" fill={e.color} opacity="0.9" />
+          <text class="river-era" x={a + 1} y={row ? 37 : 21} fill={e.color}>{e.name}</text>
+        </a>
+      ))}
+      {rows.map(({ w, x0, x1, y }) => (
+        <a class="rv" href={`/writers/${w.id}/`}>
+          <title>{`${w.name} (${w.years})`}</title>
+          <rect x={x0} y={y + 11} width={x1 - x0} height="3.5" rx="1.75" fill={ERA[w.era].color} />
+          <text x={x0} y={y + 8}>{w.name}</text>
+        </a>
+      ))}
+    </svg>
+  </div>
+  <div class="river-hint">
+    <span>Drag or scroll sideways. Each line is one life; select a name to open the page.</span>
+    <span>Older centuries are squeezed so the crowded recent ones have room.</span>
+  </div>
+</div>
+
+<script>
+  // Drag to pan, like a map.
+  document.querySelectorAll('.river-scroll').forEach((el) => {
+    let down = false, moved = false, startX = 0, startLeft = 0;
+    el.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') return; down = true; moved = false; startX = e.clientX; startLeft = el.scrollLeft; });
+    window.addEventListener('pointermove', (e) => {
+      if (!down) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 4) { moved = true; el.classList.add('drag'); }
+      if (moved) el.scrollLeft = startLeft - dx;
+    });
+    window.addEventListener('pointerup', () => { down = false; setTimeout(() => el.classList.remove('drag'), 0); });
+    el.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    el.addEventListener('dragstart', (e) => e.preventDefault());
+  });
+</script>

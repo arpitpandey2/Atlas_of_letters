@@ -1,0 +1,314 @@
+# Chinese
+
+== confucius
+name: Confucius
+native: 孔子
+span: -551 -479
+place: Qufu, state of Lu, China > Qufu, China
+nation: Chinese
+era: ancient
+as: Philosopher, teacher
+school: Confucianism
+intro: The teacher whose sayings shaped Chinese life for two and a half thousand years.
+bio: Confucius was a minor official who spent years travelling between warring states, looking for a ruler who would put his ideas into practice. None did. // He returned home to teach. His pupils recorded his conversations in the Analects, short exchanges about how to be a good person and how to govern well.
+events: c.501BCE Holds office in the state of Lu | 497BCE Begins fourteen years of wandering | 484BCE Returns home to teach
+works: The Analects (c. 450 BCE) :: His sayings and conversations, collected by pupils
+start: The Analects :: Read a few sayings at a time.
+themes: Virtue, Family, Learning, Good government
+style: Brief, plain remarks and exchanges with pupils.
+world: The late Zhou dynasty, as China broke into rival states.
+legacy: His teaching became the basis of Chinese education and the civil service examinations until 1905.
+before: zhuangzi, sima-qian
+fact: He described himself as someone who passes on what was taught to him and invents nothing.
+quote: Is it not a pleasure to learn, and to practise what you have learned? :: The Analects, opening line
+
+== laozi
+name: Laozi
+native: 老子
+span: ~-571 ~-471
+when: c. 6th century BCE, by tradition
+place: State of Chu, China >
+nation: Chinese
+era: ancient
+as: Philosopher
+school: Daoism
+intro: The legendary sage of the Tao Te Ching, the short book of the Way.
+bio: Laozi means "Old Master", and he may be a legend. Tradition makes him an archivist at the Zhou court who, tired of the world, rode west on a water buffalo. // At the border a guard asked him to write down his wisdom. The result was eighty-one short chapters of paradox.
+events: c.500BCE Said to have met the young Confucius | c.300BCE The oldest surviving copies are written on bamboo
+works: Tao Te Ching (c. 400 BCE) :: Eighty-one chapters on the Way and its power
+start: Tao Te Ching :: Short enough to read in an evening, deep enough for a lifetime.
+themes: The Way, Simplicity, Non-action, Humility
+style: Compressed, poetic and paradoxical.
+world: The age of the Hundred Schools, when thinkers competed to advise warring rulers.
+legacy: The founding text of Daoism and one of the most translated books in the world.
+before: zhuangzi, tao-yuanming, li-bai
+fact: After the Bible, it is often said to be the most translated book in existence.
+quote: A journey of a thousand li begins beneath one's feet. :: Tao Te Ching, chapter 64
+
+== zhuangzi
+name: Zhuangzi
+native: 莊子
+span: ~-369 ~-286
+place: Meng, state of Song, China >
+nation: Chinese
+era: ancient
+as: Philosopher
+school: Daoism
+intro: The playful Daoist who dreamed he was a butterfly, and was not sure which was the dream.
+bio: Zhuangzi held a small post and is said to have turned down the offer of high office, preferring to be free. // The book that bears his name teaches through jokes, fables and conversations with skulls and talking trees. It doubts everything, including itself, and is a masterpiece of Chinese prose.
+events: c.320BCE Active as a teacher | c.300 The text is edited into its present 33 chapters
+works: Zhuangzi (c. 300 BCE) :: Fables and dialogues on freedom and the limits of knowledge
+start: Zhuangzi, the Inner Chapters :: The first seven chapters, most likely his own.
+themes: Freedom, Doubt, Change, Death
+style: Witty, fantastic and constantly shifting voice.
+world: The Warring States period, violent and intellectually brilliant.
+legacy: The spirit behind Chinese landscape poetry and Zen Buddhism.
+after: laozi
+before: tao-yuanming, li-bai, su-shi
+fact: When his wife died, a friend found him drumming on a pot and singing, because death is only another change.
+
+== qu-yuan
+name: Qu Yuan
+native: 屈原
+span: ~-340 ~-278
+place: State of Chu, China > Miluo River, China
+nation: Chinese
+era: ancient
+as: Poet, statesman
+intro: China's first named poet, the loyal minister who drowned himself in grief for his country.
+bio: Qu Yuan was a minister in the southern state of Chu. Slandered by rivals and banished, he wandered the countryside writing poems of grief and protest. // When the Chu capital fell to its enemies, he walked into the Miluo River. His long poem Li Sao founded the tradition of personal poetry in China.
+events: c.305BCE Banished from court | 278BCE The Chu capital falls and he dies in the river
+works: Li Sao (c. 300 BCE) :: "Encountering Sorrow", a spirit journey of a rejected minister | Nine Songs (c. 300 BCE) :: Hymns to river and mountain gods | Heavenly Questions (c. 300 BCE) :: A string of riddles about the cosmos
+start: Li Sao :: Strange and beautiful, half politics and half shamanic flight.
+themes: Loyalty, Exile, Purity, Grief
+style: Long, lush lines full of flowers, spirits and sky journeys.
+world: The Warring States, as the state of Qin swallowed its rivals.
+legacy: The model of the upright official who suffers for the truth.
+before: sima-qian, li-bai, du-fu
+fact: The Dragon Boat Festival, with its races and rice dumplings, commemorates the search for his body.
+
+== sima-qian
+name: Sima Qian
+native: 司馬遷
+span: ~-145 ~-86
+place: Longmen, China >
+nation: Chinese
+era: ancient
+as: Historian
+intro: The Grand Historian, who chose disgrace over death in order to finish his book.
+bio: Sima Qian inherited his father's post as court historian and his unfinished plan for a complete history of China. // When he defended a defeated general, the emperor had him castrated. A gentleman was expected to choose suicide. He chose to live, and completed the 130 chapters of the Records.
+events: 108BCE Becomes Grand Historian | 99BCE Punished for defending General Li Ling | c.91BCE Completes the Records
+works: Records of the Grand Historian (c. 91 BCE) :: Chinese history from the Yellow Emperor to his own day
+start: Records, the biographies :: Assassins, jesters, merchants and generals, each a short story.
+themes: Power, Character, Fate, Memory
+style: Vivid scenes and speeches, with dry comments at the end of each chapter.
+world: The Han empire at its height under the ambitious Emperor Wu.
+legacy: The pattern for every official Chinese history for two thousand years.
+after: confucius, qu-yuan
+fact: In a letter to a friend he explained that some deaths are heavy as a mountain and some light as a feather.
+
+== tao-yuanming
+name: Tao Yuanming
+native: 陶淵明
+span: ~365 427
+place: Chaisang, China > Chaisang, China
+nation: Chinese
+era: ancient
+as: Poet
+intro: The poet who quit his job to go home and farm, and wrote about it without regret.
+bio: Tao Yuanming held a string of minor posts in a time of civil war and found them all unbearable. At about forty he resigned for good and went back to his fields. // He was often poor and sometimes hungry. His plain poems about chrysanthemums, wine and work made him the model of the Chinese recluse.
+events: 405 Resigns his last post after eighty days | c.421 Writes Peach Blossom Spring
+works: Peach Blossom Spring (c. 421) :: A fisherman stumbles on a hidden, peaceful village | Returning to Dwell in the Country (c. 406) :: Poems on going home | Drinking Wine (c. 417) :: Twenty poems of contented solitude
+start: Peach Blossom Spring :: A short tale that gave Chinese its word for utopia.
+themes: Simplicity, Nature, Retirement, Contentment
+style: So plain it seemed artless to his own age.
+world: The divided, war-torn centuries between the Han and the Tang.
+legacy: Every later poet who dreamed of escaping office quoted him.
+after: zhuangzi, laozi
+before: li-bai, su-shi
+fact: He is said to have resigned rather than, in his words, bow to a petty official for five pecks of rice.
+
+== li-bai
+name: Li Bai
+native: 李白
+span: 701 762
+place: Suyab, Central Asia > Dangtu, China
+nation: Chinese
+era: medieval
+as: Poet
+intro: The "Immortal of Poetry", the romantic wanderer of the Tang, in love with wine and the moon.
+bio: Li Bai never sat the civil service examinations. He roamed China as a swordsman, Daoist and drinker, and was briefly a court poet until he offended the powerful. // About a thousand poems survive. They seem effortless, full of mountains, friends and parting.
+events: 742 Summoned to the court at Chang'an | 744 Leaves court and meets Du Fu | 757 Imprisoned and exiled during the An Lushan rebellion
+works: Drinking Alone by Moonlight (c. 744) :: A party of three: poet, moon and shadow | Quiet Night Thought (c. 730) :: Homesickness in twenty characters | The Road to Shu Is Hard (c. 740) :: A dizzying mountain journey
+start: Drinking Alone by Moonlight :: The essence of Li Bai in fourteen lines.
+themes: Freedom, Wine, Friendship, Nature
+style: Spontaneous, soaring and musical.
+world: The Tang dynasty at its most brilliant, just before rebellion broke it.
+legacy: With Du Fu, one of the two greatest poets in Chinese.
+after: qu-yuan, zhuangzi, tao-yuanming
+before: du-fu, su-shi, basho
+fact: Legend says he drowned trying to embrace the moon's reflection from a boat.
+
+== du-fu
+name: Du Fu
+native: 杜甫
+span: 712 770
+place: Gong County, China > On a boat on the Xiang River, China
+nation: Chinese
+era: medieval
+as: Poet
+intro: The "Sage of Poetry", who recorded war, hunger and ordinary suffering with perfect craft.
+bio: Du Fu failed the examinations and spent years seeking a post. Then the An Lushan rebellion tore the empire apart, and he became a refugee with a starving family. // He wrote about what he saw: conscripts, ruined towns, his own child's death. His technical mastery of regulated verse has never been surpassed.
+events: 744 Meets Li Bai | 755 The An Lushan rebellion begins | 759 Settles for a time in a thatched hut in Chengdu
+works: Spring View (757) :: The capital in ruins, the hills still there | Ballad of the Army Carts (c. 750) :: Conscripts march off to die | Autumn Meditations (766) :: Eight linked poems of memory and decline
+start: Spring View :: Eight lines that hold a whole war.
+themes: War, Compassion, Duty, Exile
+style: Dense, formal and deeply felt.
+world: The Tang empire during and after its great rebellion.
+legacy: Called the "poet-historian". For many Chinese readers, the greatest poet of all.
+after: qu-yuan, li-bai
+before: su-shi, basho
+fact: He was little known in his lifetime. Fame came a century later.
+
+== su-shi
+name: Su Shi
+native: 蘇軾
+span: 1037 1101
+place: Meishan, China > Changzhou, China
+nation: Chinese
+era: medieval
+as: Poet, essayist, painter, statesman
+intro: The cheerful genius of the Song dynasty, also known as Su Dongpo.
+bio: Su Shi was a brilliant official whose opposition to the reformers got him jailed and then exiled, again and again, each time further south. // He met every disaster with humour, farmed a hillside, built a causeway, and wrote some of the best poems, essays and calligraphy in the language.
+events: 1057 Passes the examinations with honours | 1079 Jailed for poems judged to mock the court | 1080 Exiled to Huangzhou | 1097 Banished to Hainan island
+works: Red Cliff Odes (1082) :: Two prose poems on a moonlit river and passing time | Prelude to Water Melody (1076) :: A Mid-Autumn poem to his absent brother | Cold Food Observance (1082) :: Poems of exile, and a famous piece of calligraphy
+start: Red Cliff Odes :: Calm, wise and beautiful.
+themes: Exile, Friendship, Nature, Acceptance
+style: Relaxed, humorous and wide-ranging.
+world: The cultured, bitterly factional court of the Northern Song.
+legacy: The most beloved personality in Chinese literature.
+after: tao-yuanming, li-bai, du-fu, zhuangzi
+before: li-qingzhao
+fact: A famous braised pork dish, Dongpo pork, is named after him.
+
+== li-qingzhao
+name: Li Qingzhao
+native: 李清照
+span: 1084 ~1155
+place: Jinan, China > Hangzhou region, China
+nation: Chinese
+era: medieval
+as: Poet
+intro: China's greatest woman poet, whose songs move from young love to the loss of everything.
+bio: Li Qingzhao grew up in a scholarly family and married a fellow collector of old inscriptions. Their years together were happy and studious. // In 1127 invaders took the north. She fled south, her husband died, and their collection was scattered. Her later song lyrics are among the saddest in Chinese.
+events: 1101 Marries Zhao Mingcheng | 1127 Flees south after the fall of the Northern Song | 1129 Her husband dies | 1134 Writes the afterword to their catalogue
+works: Slow, Slow Tune (c. 1130) :: Loneliness in an autumn dusk | Like a Dream (c. 1100) :: A drunken boat trip among lotus | Afterword to Records on Metal and Stone (1134) :: A memoir of marriage and loss
+start: Slow, Slow Tune :: It opens with seven pairs of repeated words that cannot be forgotten.
+themes: Love, Loss, Memory, Exile
+style: Delicate, colloquial and exact, written to be sung.
+world: The collapse of the Northern Song and the flight south.
+legacy: The master of the song lyric, and a rare woman's voice in the classical canon.
+after: su-shi
+fact: She also wrote a sharp essay criticising the lyrics of the most famous male poets of her day.
+
+== wu-chengen
+name: Wu Cheng'en
+native: 吳承恩
+span: ~1500 ~1582
+place: Huai'an, China > Huai'an, China
+nation: Chinese
+era: renaissance
+as: Novelist, poet
+intro: The probable author of Journey to the West, home of the Monkey King.
+bio: Wu Cheng'en was a gifted scholar who kept failing the higher examinations and held only minor posts. // The novel linked to his name was published anonymously. It turns a real monk's pilgrimage to India into a comic fantasy with a rebel monkey, a greedy pig and eighty-one ordeals.
+events: c.1544 Gains a minor degree after many attempts | 1592 Journey to the West is printed in Nanjing
+works: Journey to the West (1592) :: A monk travels to India with a monkey, a pig and a river spirit
+start: Journey to the West, chapters 1 to 7 :: Monkey's birth and his war with heaven.
+themes: Pilgrimage, Rebellion, Discipline, Enlightenment
+style: Fast, funny storytelling in everyday language, mixed with verse.
+world: Ming dynasty China, prosperous and full of printed books.
+legacy: One of China's four great classical novels, and the source of countless films, games and comics.
+fact: Its hero Sun Wukong inspired the lead character of the Japanese series Dragon Ball.
+
+== cao-xueqin
+name: Cao Xueqin
+native: 曹雪芹
+span: ~1715 ~1763
+place: Nanjing, China > Beijing, China
+nation: Chinese
+era: enlightenment
+as: Novelist
+intro: The author of Dream of the Red Chamber, the greatest novel in Chinese.
+bio: Cao was born into a family grown rich in the emperor's service. When he was a boy, the family fell from favour and lost everything. // He lived in poverty outside Beijing, selling paintings and working for a decade on a novel about a great household in decline. He died with it unfinished.
+events: 1728 His family's property is confiscated | c.1754 Manuscript copies begin to circulate | 1791 The first printed edition, in 120 chapters
+works: Dream of the Red Chamber (1791) :: The rise and fall of the Jia family, and a doomed love
+start: Dream of the Red Chamber :: Long. Take the first twenty chapters slowly and the rest will carry you.
+themes: Love, Family, Illusion, Decline
+style: Subtle, realistic and full of poetry, with hundreds of living characters.
+world: The Qing dynasty at its wealthy peak.
+legacy: Its study has its own name in Chinese: "Redology".
+fact: He wrote the first eighty chapters. The last forty were added or edited by another hand.
+
+== lu-xun
+name: Lu Xun
+native: 魯迅
+span: 1881 1936
+place: Shaoxing, China > Shanghai, China
+nation: Chinese
+era: modernism
+as: Short story writer, essayist
+school: May Fourth Movement
+intro: The father of modern Chinese literature, a fierce critic of his own society.
+bio: Lu Xun went to Japan to study medicine. He abandoned it after seeing a slide of Chinese onlookers watching an execution, deciding that minds needed curing before bodies. // His stories, the first major fiction in everyday Chinese, show a country trapped by its traditions. He spent his last years writing savage essays in Shanghai.
+events: 1906 Gives up medicine for literature | 1918 Publishes A Madman's Diary | 1921 The True Story of Ah Q appears | 1927 Settles in Shanghai
+works: A Madman's Diary (1918) :: A man decides that everyone around him eats people | The True Story of Ah Q (1921) :: A loser who turns every defeat into a victory | Call to Arms (1923) :: His first story collection | Wild Grass (1927) :: Dark prose poems
+start: The True Story of Ah Q :: Bitterly funny, and the key to his view of China.
+themes: Tradition, Cruelty, Self-deception, Awakening
+style: Spare, ironic and angry.
+world: China between the fall of the last dynasty and the Japanese invasion.
+legacy: Mao praised him, and readers of every political view still claim him.
+after: gogol, nietzsche, gorky
+before: mo-yan, eileen-chang
+fact: A Madman's Diary took its title from a story by Gogol.
+
+== eileen-chang
+name: Eileen Chang
+native: 張愛玲
+span: 1920 1995
+place: Shanghai, China > Los Angeles, USA
+nation: Chinese-American
+era: postwar
+as: Novelist, essayist, screenwriter
+intro: The cool, glamorous chronicler of love and betrayal in wartime Shanghai.
+bio: Chang was born into a decaying aristocratic family and became a literary star in occupied Shanghai at twenty-three. // After the Communist victory she left for Hong Kong and then America, where she lived in growing seclusion. Her reputation soared in Taiwan and Hong Kong and, later, on the mainland.
+events: 1943 Becomes famous in Japanese-occupied Shanghai | 1952 Leaves the mainland for Hong Kong | 1955 Moves to the United States
+works: Love in a Fallen City (1943) :: A divorcee and a playboy, saved by a war | The Golden Cangue (1943) :: A woman destroyed by a rich marriage destroys others | Lust, Caution (1979) :: A student spy and the man she must seduce | Red Rose, White Rose (1944) :: A man and the two women he divides life between
+start: Love in a Fallen City :: Sharp, stylish and unsentimental.
+themes: Love, Money, Betrayal, Decay
+style: Jewelled images and a detached, ironic eye.
+world: Shanghai and Hong Kong under Japanese occupation.
+legacy: A cult figure across the Chinese-speaking world, filmed by Ang Lee.
+after: cao-xueqin, lu-xun
+fact: She designed her own flamboyant clothes and drew the illustrations for her stories.
+
+== mo-yan
+name: Mo Yan
+native: 莫言
+span: 1955 -
+place: Gaomi, Shandong, China >
+nation: Chinese
+era: contemporary
+as: Novelist
+school: Hallucinatory realism
+intro: The storyteller of rural Shandong, mixing folk tale, history and wild invention.
+bio: Mo Yan left school at eleven during the Cultural Revolution to herd cattle, and later joined the army, where he began to write. // Nearly all his fiction is set in his home county of Gaomi. It retells China's violent twentieth century through peasants, bandits and talking animals.
+events: 1976 Joins the People's Liberation Army | 1987 Red Sorghum is published and filmed | 2012 Awarded the Nobel Prize
+works: Red Sorghum (1987) :: A family of distillers and bandits fights the Japanese | Life and Death Are Wearing Me Out (2006) :: A landlord is reborn as a series of farm animals | Big Breasts and Wide Hips (1996) :: A mother and her nine children through a century | Frog (2009) :: A midwife enforces the one-child policy
+start: Red Sorghum :: Violent, colourful and the book that made his name.
+themes: History, Hunger, The countryside, Violence
+style: Earthy, exaggerated and full of smell and colour.
+world: Rural China from the Japanese invasion to the reform era.
+legacy: The first Chinese citizen living in China to win the Nobel Prize in Literature.
+after: lu-xun, faulkner, garcia-marquez
+fact: His pen name means "don't speak", a warning his parents gave him as a talkative child.
+prize: Nobel Prize in Literature, 2012

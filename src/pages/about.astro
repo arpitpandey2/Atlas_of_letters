@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.js';
+import { ERAS, LANGUAGES, writers } from '../data/index.js';
+---
+<Base title="About" description={`About ${SITE.name}: what it covers, how it is organised and how it was made.`}>
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <span class="ghost" aria-hidden="true">?</span>
+    <div class="wrap hero-in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>About</span></nav>
+      <h1 class="display h1">About this atlas</h1>
+      <p class="lead">A way of finding your way around world literature, built for readers who want to know where to begin.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap about">
+      <h2>What it is</h2>
+      <p>{SITE.name} gathers {writers.length} writers from {LANGUAGES.length} language traditions and arranges them in two ways: by <a href="/eras/">era</a>, so you can see who was writing at the same time, and by <a href="/languages/">language</a>, so you can follow one tradition from its beginning to today.</p>
+      <p>Every writer has a page of their own, organised in the same eight parts: identity, life, works, a reading guide, ideas and style, connections, their world, and legacy.</p>
+      <h2>How to read it</h2>
+      <p>Each of the {ERAS.length} eras has its own colour, and a writer carries that colour everywhere on the site. The eras overlap at their edges on purpose. Romanticism and Realism, for example, shared two decades.</p>
+      <p>A writer is filed under the language they mainly wrote in, not the country they were born in. Kafka was born in Prague and appears under German; Borges was Argentine and appears under Spanish.</p>
+      <h2>What it is not</h2>
+      <p>It is not complete, and it cannot be. Choosing {writers.length} names means leaving out thousands, and whole traditions, among them Korean, Turkish, Polish, Hebrew, Tamil, Swahili and Yoruba, are not yet here. The list is a starting map, not a ranking.</p>
+      <p>The entries are short introductions written for general readers. Dates for ancient and medieval writers are often approximate or traditional. If you spot a mistake, it should be corrected.</p>
+      <h2>How it was made</h2>
+      <p>The site is a set of plain text files, one block per writer, turned into pages by <a href="https://astro.build" rel="noopener">Astro</a>. Text is set in Cormorant Garamond and Inter. Adding a writer means adding a block of text; the pages, lists and timelines update themselves.</p>
+    </div>
+  </section>
+</Base>

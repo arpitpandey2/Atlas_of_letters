@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import LangCard from '../../components/LangCard.astro';
+import { LANGUAGES } from '../../data/index.js';
+---
+<Base title="The sixteen languages" description="World literature in sixteen language traditions, each shown in its own script.">
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <span class="ghost" aria-hidden="true">文 ع अ</span>
+    <div class="wrap hero-in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Languages</span></nav>
+      <p class="eyebrow"><b>Path two</b></p>
+      <h1 class="display h1">Sixteen languages</h1>
+      <p class="lead">A language is more than words. It is a shared shelf of books, and writers who never met are joined by it across centuries.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap lang-grid reveal">
+      {LANGUAGES.map((l) => <LangCard lang={l} />)}
+    </div>
+  </section>
+</Base>

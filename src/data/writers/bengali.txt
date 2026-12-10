@@ -1,0 +1,156 @@
+# Bengali
+
+== chandidas
+name: Chandidas
+native: চণ্ডীদাস
+span: ~1400 ~1450
+place: Bengal, India >
+nation: Indian
+era: medieval
+as: Poet
+intro: The first great poet of Bengali, a singer of Radha and Krishna.
+bio: Several poets signed themselves Chandidas. Whoever they were, they wrote the songs of love between Radha and Krishna that formed the root of Bengali poetry. // The Srikrishna Kirtan is the oldest known Bengali book of that kind.
+events: ~1400 Songs of Radha and Krishna
+works: Srikrishna Kirtan (c. 1400) :: A song cycle | Padavali (c. 1400) :: Songs of Radha
+start: Padavali, a few songs :: Short lyrics.
+themes: Love, Devotion
+style: Simple, tender songs.
+world: Medieval Bengal.
+legacy: An early voice of Bengali.
+before: tagore
+
+== bankim
+name: Bankim Chandra Chatterjee
+native: বঙ্কিমচন্দ্র চট্টোপাধ্যায়
+span: 1838 1894
+place: Naihati, India > Kolkata, India
+nation: Indian
+era: realism
+as: Novelist
+intro: The father of the Bengali novel, author of "Vande Mataram".
+bio: Bankim was a government magistrate and an early graduate of Calcutta University. He wrote the first major Bengali novels, mixing history and romance. // His hymn "Vande Mataram", from Anandamath, became a national song of the independence movement.
+events: 1865 Durgeshnandini | 1882 Anandamath | 1894 Dies
+works: Anandamath (1882) :: Monks fight for the motherland | Durgeshnandini (1865) :: A historical romance | Kapalkundala (1866) :: A girl raised by a hermit | Bishabriksha (1873) :: A domestic tragedy
+start: Kapalkundala :: A short romance.
+themes: Nation, Love, History
+style: Ornate prose.
+world: Colonial Bengal.
+legacy: The founder of the Bengali novel.
+after: Walter Scott
+before: tagore, sarat
+
+== tagore
+name: Rabindranath Tagore
+native: রবীন্দ্রনাথ ঠাকুর
+span: 1861 1941
+place: Kolkata, India > Kolkata, India
+nation: Indian
+era: modernism
+as: Poet, novelist, composer, painter
+intro: Asia's first Nobel laureate in literature and the writer of two national anthems.
+bio: Tagore was born into one of Calcutta's most cultured families. He wrote more than two thousand songs, poems, plays, novels and essays, and painted late in life. // He founded Santiniketan, a school and university. In 1913 he won the Nobel Prize. He wrote the anthems of both India and Bangladesh.
+events: 1901 Founds Santiniketan | 1913 Nobel Prize | 1919 Returns his knighthood | 1941 Dies
+works: Gitanjali (1910) :: Devotional songs | The Home and the World (1916) :: A marriage and nationalism | Gora (1910) :: Identity | The Postmaster (1891) :: A short story
+start: "The Postmaster" :: A very short story.
+themes: Humanity, Nature, Nation, Love
+style: Lyrical and wide-ranging.
+world: Colonial Bengal.
+legacy: His songs are sung in Bengal every day.
+after: kabir, chandidas, bankim, whitman
+before: sarat, jibanananda
+prize: Nobel Prize in Literature, 1913
+
+== sarat
+name: Sarat Chandra Chattopadhyay
+native: শরৎচন্দ্র চট্টোপাধ্যায়
+span: 1876 1938
+place: Debanandapur, India > Kolkata, India
+nation: Indian
+era: modernism
+as: Novelist
+intro: Bengal's most beloved novelist, the writer of ordinary people's hearts.
+bio: Sarat spent years in Burma as a clerk. He wrote about village life, women and social wrongs. // His novel Devdas was filmed in many languages.
+events: 1917 Devdas | 1938 Dies
+works: Devdas (1917) :: A doomed lover | Srikanta (1917) :: A wanderer | Pather Dabi (1926) :: A political novel
+start: Devdas :: A short and tragic romance.
+themes: Love, Women, Society
+style: Simple and heartfelt.
+world: Rural Bengal.
+legacy: The most widely read Bengali novelist.
+after: tagore, bankim
+
+== nazrul
+name: Kazi Nazrul Islam
+native: কাজী নজরুল ইসলাম
+span: 1899 1976
+place: Churulia, India > Dhaka, Bangladesh
+nation: Bengali
+era: modernism
+as: Poet, musician
+intro: The "rebel poet", the national poet of Bangladesh.
+bio: Nazrul fought in the British Indian Army and wrote the poem "Bidrohi" ("The Rebel"). He was jailed for his anti-British writing. // He wrote about four thousand songs. Illness took his mind in 1942. He was brought to Dhaka in 1972.
+events: 1922 "Bidrohi" | 1942 Illness | 1976 Dies
+works: "Bidrohi" (1922) :: The rebel | Agnibina (1922) :: Poems | Songs (1920s-60s) :: Four thousand
+start: "Bidrohi" :: A famous poem.
+themes: Rebellion, Freedom, Love
+style: Fiery.
+world: Colonial Bengal.
+legacy: National poet of Bangladesh.
+after: tagore
+
+== jibanananda
+name: Jibanananda Das
+native: জীবনানন্দ দাশ
+span: 1899 1954
+place: Barisal, Bangladesh > Kolkata, India
+nation: Bengali
+era: modernism
+as: Poet
+intro: The poet of Bengal's rivers and twilight.
+bio: Jibanananda was a quiet lecturer who published little and was little known. Struck by a tram in 1954, he died. // After his death, he came to be seen as the greatest Bengali poet after Tagore.
+events: 1934 Dhusar Pandulipi | 1936 Banalata Sen | 1954 Dies
+works: "Banalata Sen" (1935) :: A famous love poem | Rupasi Bangla (1957) :: Poems of Bengal | Dhusar Pandulipi (1936) :: Poems
+start: "Banalata Sen" :: Short and unforgettable.
+themes: Nature, Memory, Loneliness
+style: Imagistic.
+world: Bengal.
+legacy: A modernist.
+after: tagore, eliot
+
+== bibhutibhushan
+name: Bibhutibhushan Bandyopadhyay
+native: বিভূতিভূষণ বন্দ্যোপাধ্যায়
+span: 1894 1950
+place: Muralipur, India > Ghatsila, India
+nation: Indian
+era: modernism
+as: Novelist
+intro: The writer of Pather Panchali, filmed by Satyajit Ray.
+bio: Bibhutibhushan was a schoolteacher who wrote of village childhood in Bengal. His Pather Panchali tells of the boy Apu and his poor family. // Ray's film trilogy brought him worldwide fame.
+events: 1929 Pather Panchali | 1950 Dies
+works: Pather Panchali (1929) :: A village childhood | Aranyak (1939) :: A forest | Aparajito (1932) :: Apu's youth
+start: Pather Panchali :: Gentle and moving.
+themes: Childhood, Nature, Poverty
+style: Gentle.
+world: Rural Bengal.
+legacy: A major Bengali novelist.
+after: tagore
+
+== mahasweta
+name: Mahasweta Devi
+native: মহাশ্বেতা দেবী
+span: 1926 2016
+place: Dhaka, Bangladesh > Kolkata, India
+nation: Indian
+era: postwar
+as: Novelist, activist
+intro: The writer who gave voice to India's tribal communities.
+bio: Mahasweta Devi taught English and worked for decades among tribal peoples in West Bengal. Her fiction tells of their exploitation. // She received the Jnanpith Award and the Ramon Magsaysay Award.
+events: 1956 Jhansir Rani | 1979 Aranyer Adhikar | 1996 Jnanpith Award
+works: Hajar Churashir Maa (1974) :: A mother mourns her son | "Draupadi" (1978) :: A tribal woman | Aranyer Adhikar (1977) :: A tribal hero
+start: "Draupadi" :: A powerful short story.
+themes: Tribals, Oppression, Women
+style: Direct.
+world: Bengal.
+legacy: A major voice of Indian dissent.
+after: tagore

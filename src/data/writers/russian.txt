@@ -1,0 +1,404 @@
+# Russian. One block per writer. See README.md for what each line means.
+
+== pushkin
+name: Alexander Pushkin
+native: Александр Пушкин
+span: 1799 1837
+place: Moscow, Russia > Saint Petersburg, Russia
+nation: Russian
+era: romanticism
+as: Poet, novelist, playwright
+school: Russian Romanticism
+intro: The founder of modern Russian literature, who could do everything and made it look easy.
+bio: Born into old nobility, with an African great-grandfather who rose to be a general under Peter the Great, Pushkin was famous by twenty and exiled soon after for his political verse. // He wrote lyric poems, a novel in verse, plays, fairy tales and stories, setting the pattern for almost every Russian form before dying at thirty-seven after a duel over his wife's honour.
+events: 1820 Exiled to the south for his political poems | 1824 Confined to his family estate at Mikhailovskoye | 1831 Marries Natalia Goncharova | 1837 Fatally wounded in a duel with Georges d'Anthès
+works: Eugene Onegin (1833) :: A novel in verse about a bored dandy and the love he throws away | Boris Godunov (1831) :: Historical tragedy of a guilty tsar | The Bronze Horseman (1837) :: A clerk, a flood and the statue of Peter the Great | The Queen of Spades (1834) :: A gambler's obsession with a secret of three cards
+start: The Queen of Spades :: A short, chilling story that reads in one sitting.
+themes: Freedom, Fate, Honour, Love
+style: Light, exact and musical, with irony never far below the surface.
+world: Russia after the defeat of Napoleon, under the censorship of Tsar Nicholas I, who made himself Pushkin's personal censor.
+legacy: Russians call him simply "our everything". Every later Russian writer begins from him.
+after: Byron, shakespeare, voltaire
+before: gogol, dostoevsky, tolstoy, nabokov
+fact: His great-grandfather Abram Gannibal was brought from Africa as a boy and became a general and military engineer.
+
+== gogol
+name: Nikolai Gogol
+native: Николай Гоголь
+span: 1809 1852
+place: Sorochyntsi, Ukraine > Moscow, Russia
+nation: Ukrainian-born, wrote in Russian
+era: romanticism
+as: Novelist, short story writer, playwright
+school: Grotesque realism
+intro: The strange comic genius whose clerks, noses and swindlers opened the door to Russian prose.
+bio: Gogol grew up in the Ukrainian countryside and made his name in Saint Petersburg with tales of village folklore. He then turned to the capital itself, a city of petty officials and absurd dreams. // His comedy hid a deep religious anxiety. He spent his last years abroad and in spiritual crisis, struggling with a sequel to Dead Souls that he finally threw into the fire.
+events: 1828 Moves to Saint Petersburg | 1836 The Government Inspector causes a scandal and he leaves Russia | 1842 Publishes Dead Souls and The Overcoat | 1852 Burns the second part of Dead Souls and dies days later
+works: Dead Souls (1842) :: A con man tours the provinces buying dead serfs | The Overcoat (1842) :: A poor clerk, a new coat and a ghost | The Government Inspector (1836) :: A town mistakes a nobody for a powerful official | The Nose (1836) :: A nose leaves its owner and outranks him
+start: The Overcoat :: Thirty pages that contain the whole of Gogol.
+themes: Absurdity, Bureaucracy, Greed, The devil
+style: Wildly digressive, comic on the surface and uncanny underneath.
+world: The vast bureaucracy of Nicholas I's Russia, where rank decided everything.
+legacy: The source of the Russian grotesque, from Dostoevsky to Bulgakov, and a clear ancestor of Kafka.
+after: pushkin, Hoffmann
+before: dostoevsky, bulgakov, kafka, nabokov
+fact: He burned the second part of Dead Souls ten days before he died.
+
+== turgenev
+name: Ivan Turgenev
+native: Иван Тургенев
+span: 1818 1883
+place: Oryol, Russia > Bougival, France
+nation: Russian
+era: realism
+as: Novelist, short story writer, playwright
+school: Realism
+intro: The most European of the Russian masters, a quiet observer of love and of a changing country.
+bio: A wealthy landowner's son with a tyrannical mother, Turgenev grew up hating serfdom, and his hunting sketches of peasant life helped turn opinion against it. // He spent most of his adult life in Germany and France, devoted to the singer Pauline Viardot, and became the first Russian writer widely read in the West.
+events: 1852 Arrested and confined to his estate after praising Gogol in print | 1862 Fathers and Sons angers both radicals and conservatives | 1879 Receives an honorary doctorate from Oxford
+works: Fathers and Sons (1862) :: A young nihilist collides with the older generation | A Sportsman's Sketches (1852) :: Scenes of peasant life that shook the gentry | First Love (1860) :: A boy discovers his rival is his own father | A Month in the Country (1855) :: A play of love and boredom on an estate
+start: Fathers and Sons :: Short, clear and still the best novel about the generation gap.
+themes: Generations, Love, Serfdom, Nihilism
+style: Graceful and restrained, with landscapes painted as carefully as people.
+world: The years around the emancipation of the serfs in 1861, when Russia argued about its future.
+legacy: He gave the world the word "nihilist" and showed Europe that Russia had a literature.
+after: pushkin, gogol
+before: chekhov, Henry James, flaubert
+fact: He and Tolstoy quarrelled so badly that they nearly fought a duel and did not speak for seventeen years.
+
+== dostoevsky
+name: Fyodor Dostoevsky
+native: Фёдор Достоевский
+span: 1821 1881
+place: Moscow, Russia > Saint Petersburg, Russia
+nation: Russian
+era: realism
+as: Novelist, journalist
+school: Psychological realism
+intro: The novelist of guilt, faith and freedom, who turned murder stories into philosophy.
+bio: The son of a Moscow doctor, Dostoevsky trained as a military engineer before his first novel made him famous overnight. At twenty-seven he was arrested for belonging to a radical circle, led out to be shot, and reprieved at the last moment. // Four years of hard labour in Siberia remade him. Epileptic, in debt and addicted to roulette, he wrote his greatest novels against deadlines, and in them his characters argue about God as if their lives depended on it.
+events: 1849 Arrested and subjected to a mock execution | 1850 Begins four years of hard labour in Omsk | 1866 Dictates The Gambler in 26 days and writes Crime and Punishment | 1867 Marries his stenographer, Anna Snitkina | 1880 Completes The Brothers Karamazov
+works: Crime and Punishment (1866) :: A student murders a pawnbroker and cannot bear it | The Brothers Karamazov (1880) :: A father is killed and three sons stand accused | The Idiot (1869) :: A truly good man enters a corrupt society | Notes from Underground (1864) :: A bitter recluse argues against reason itself | Demons (1872) :: A revolutionary cell tears a town apart
+start: Crime and Punishment :: A gripping thriller that carries all his big questions.
+themes: Guilt, Faith, Freedom, Suffering
+style: Feverish and crowded, built from long arguments in which every voice gets its full say.
+world: Tsarist Russia between reform and revolution, full of radical students, secret police and new ideas from the West.
+legacy: A founding figure for existentialism and modern psychology. Nietzsche called him the only psychologist he had anything to learn from.
+after: gogol, pushkin, dickens, balzac
+before: nietzsche, kafka, camus, sartre
+fact: He wrote The Gambler in under a month to escape a contract that would have cost him the rights to all his work.
+quote: Beauty will save the world. :: The Idiot, 1869
+
+== tolstoy
+name: Leo Tolstoy
+native: Лев Толстой
+span: 1828 1910
+place: Yasnaya Polyana, Russia > Astapovo, Russia
+nation: Russian
+era: realism
+as: Novelist, moral philosopher
+school: Realism
+intro: The author of War and Peace, who seemed able to put the whole of life on the page.
+bio: A count born on a great estate, Tolstoy fought in the Crimean War and then settled down to write two of the largest novels in existence. // At fifty a spiritual crisis led him to renounce his class, his church and finally his own art. He became a pacifist prophet with followers across the world, and died at eighty-two in a railway station after fleeing home.
+events: 1854 Serves at the siege of Sevastopol | 1862 Marries Sophia Behrs | 1879 Spiritual crisis recorded in A Confession | 1901 Excommunicated by the Orthodox Church | 1910 Leaves home in secret and dies at Astapovo station
+works: War and Peace (1869) :: Five families through Napoleon's invasion of Russia | Anna Karenina (1878) :: A married woman's love affair and its cost | The Death of Ivan Ilyich (1886) :: A judge faces the fact that he is dying | Hadji Murat (1912) :: A Caucasian warrior caught between two tyrannies
+start: The Death of Ivan Ilyich :: Sixty pages, and as powerful as the great novels.
+themes: Family, War, Death, How to live
+style: Plain, clear and all-seeing, moving from a ballroom to a battlefield without strain.
+world: Imperial Russia from the Napoleonic memory to the eve of revolution.
+legacy: His ideas on non-violence reached Gandhi, with whom he exchanged letters, and through him the twentieth century.
+after: rousseau, pushkin, dickens, stendhal
+before: chekhov, Gandhi, proust, thomas-mann
+fact: His wife Sophia copied out the manuscript of War and Peace by hand several times.
+quote: Happy families are all alike; every unhappy family is unhappy in its own way. :: Anna Karenina, 1878
+
+== chekhov
+name: Anton Chekhov
+native: Антон Чехов
+span: 1860 1904
+place: Taganrog, Russia > Badenweiler, Germany
+nation: Russian
+era: realism
+as: Short story writer, playwright, physician
+school: Realism
+intro: A doctor who became the master of the short story and changed what a play could be.
+bio: The grandson of a serf, Chekhov supported his family through medical school by writing comic sketches. He kept practising medicine and treated peasants for free, while his stories grew quieter, deeper and more truthful. // His four great plays, written for the Moscow Art Theatre, replaced plot with mood and silence. He died of tuberculosis at forty-four.
+events: 1884 Qualifies as a doctor | 1890 Travels across Siberia to study the prison island of Sakhalin | 1898 The Seagull triumphs at the Moscow Art Theatre | 1901 Marries the actress Olga Knipper
+works: The Cherry Orchard (1904) :: A family loses its estate and cannot act to save it | Three Sisters (1901) :: Longing for Moscow, year after year | The Lady with the Dog (1899) :: A casual affair becomes the real thing | Ward No. 6 (1892) :: A doctor ends up a patient in his own asylum
+start: The Lady with the Dog :: One of the most perfect short stories ever written.
+themes: Longing, Wasted lives, Kindness, Change
+style: Understated and open-ended. He shows, never judges, and leaves the ending to the reader.
+world: The last decades of tsarist Russia, with the old gentry fading and a new class rising.
+legacy: The modern short story and modern drama both descend from him.
+after: tolstoy, turgenev, maupassant
+before: woolf, joyce, hemingway, Raymond Carver
+fact: He called medicine his lawful wife and literature his mistress.
+
+== gorky
+name: Maxim Gorky
+native: Максим Горький
+span: 1868 1936
+place: Nizhny Novgorod, Russia > Gorki, near Moscow, Russia
+nation: Russian
+era: modernism
+as: Novelist, playwright, memoirist
+school: Socialist realism
+intro: The self-taught tramp who became the voice of Russia's poor and the official writer of the revolution.
+bio: Orphaned young, Alexei Peshkov worked from the age of eleven as a dishwasher, baker and dock hand, wandering across Russia on foot. His stories of outcasts made him a sensation, and he took the pen name Gorky, meaning bitter. // He funded the Bolsheviks, quarrelled with Lenin, went abroad, and returned under Stalin to preside over Soviet literature.
+events: 1905 Jailed after the Bloody Sunday massacre | 1906 Begins seven years of exile on Capri | 1921 Leaves Soviet Russia | 1932 Returns for good and is celebrated by Stalin | 1934 Heads the new Union of Soviet Writers
+works: The Lower Depths (1902) :: Life in a doss-house, on stage | Mother (1906) :: A factory worker's mother joins the revolution | My Childhood (1914) :: The brutal, vivid world of his grandparents' house | My Universities (1923) :: Learning from the road, not the lecture hall
+start: My Childhood :: His warmest and most honest book.
+themes: Poverty, Dignity, Revolution, Cruelty
+style: Direct and colourful, with a storyteller's ear for how working people speak.
+world: Russia through three revolutions and into Stalin's dictatorship.
+legacy: The model Soviet author. His autobiographical trilogy has outlasted the politics.
+after: tolstoy, chekhov
+before: Sholokhov, lu-xun, premchand
+fact: His home city of Nizhny Novgorod was renamed Gorky in his lifetime and kept the name until 1990.
+
+== akhmatova
+name: Anna Akhmatova
+native: Анна Ахматова
+span: 1889 1966
+place: Odesa, Ukraine > Domodedovo, near Moscow, Russia
+nation: Russian
+era: modernism
+as: Poet
+school: Acmeism
+intro: The poet who stayed, and became the voice of everyone who waited outside the prisons.
+bio: Akhmatova became famous before the First World War for short, clear love poems. After the revolution her first husband was shot, her son and her partner were sent to the camps, and she herself was banned from print for long stretches. // She refused to emigrate. Her great cycle Requiem, about the Terror, was kept alive only in the memories of trusted friends.
+events: 1912 Publishes her first book, Evening | 1921 Her former husband Nikolai Gumilyov is executed | 1938 Her son Lev is arrested | 1946 Denounced by the Party and expelled from the Writers' Union | 1965 Honoured with a doctorate at Oxford
+works: Requiem (1963) :: A mother's lament for the victims of the Terror | Poem Without a Hero (1962) :: A haunted masquerade of the lost world of 1913 | Rosary (1914) :: The love lyrics that made her name | Evening (1912) :: Her debut collection
+start: Requiem :: Short, direct and unforgettable.
+themes: Love, Memory, Terror, Endurance
+style: Classical, spare and exact. Great feeling held in a few plain words.
+world: Petersburg before the revolution, then Leningrad under Stalin and the wartime siege.
+legacy: The moral conscience of Russian poetry and the mentor of the young Joseph Brodsky.
+after: pushkin, dostoevsky, dante
+before: brodsky
+fact: Requiem was too dangerous to write down. Friends memorised it and she burned the paper.
+
+== mandelstam
+name: Osip Mandelstam
+native: Осип Мандельштам
+span: 1891 1938
+place: Warsaw, Poland > Transit camp near Vladivostok, Russia
+nation: Russian
+era: modernism
+as: Poet, essayist
+school: Acmeism
+intro: A poet of dazzling density who was destroyed for sixteen lines about Stalin.
+bio: Raised in Saint Petersburg in a Jewish merchant family, Mandelstam wrote poems thick with echoes of Greece, Rome and Dante. He called his school "nostalgia for world culture". // In 1933 he recited a mocking poem about Stalin to a few friends. Arrest, exile and a second arrest followed, and he died in a transit camp on the way to the Gulag.
+events: 1913 Publishes his first book, Stone | 1933 Composes the Stalin epigram | 1934 Arrested and exiled, ending in Voronezh | 1938 Arrested again and dies in a transit camp
+works: Stone (1913) :: Poems that build like architecture | Tristia (1922) :: Farewell to the classical world amid revolution | The Noise of Time (1925) :: Prose memoir of a Petersburg childhood | Voronezh Notebooks (1937) :: The late, free poems of his exile
+start: Tristia :: The heart of his work, best read in a facing-page edition.
+themes: Culture, Time, Exile, Tyranny
+style: Compressed and musical, each line carrying layers of allusion.
+world: The Russian Silver Age, crushed by the Stalinist Terror.
+legacy: Saved by his wife Nadezhda, who memorised his poems and later wrote the great memoir Hope Against Hope.
+after: dante, ovid, pushkin
+before: brodsky, celan
+fact: He once said that only in Russia is poetry respected, because it gets people killed.
+
+== tsvetaeva
+name: Marina Tsvetaeva
+native: Марина Цветаева
+span: 1892 1941
+place: Moscow, Russia > Yelabuga, Russia
+nation: Russian
+era: modernism
+as: Poet, essayist
+school: Russian modernism
+intro: The most passionate voice in Russian poetry, at home nowhere and with no one.
+bio: The daughter of a museum founder and a pianist, Tsvetaeva published her first book at eighteen. Revolution, famine and the death of a child were followed by seventeen years of poor and lonely exile in Prague and Paris. // She returned to the Soviet Union in 1939. Her husband was shot, her daughter was sent to the camps, and she took her own life in wartime evacuation.
+events: 1910 Publishes Evening Album while still at school | 1922 Leaves Russia for Berlin, Prague and then Paris | 1939 Returns to the Soviet Union | 1941 Dies in evacuation at Yelabuga
+works: Poem of the End (1926) :: A love affair ending, step by step across Prague | After Russia (1928) :: Her finest collection of exile poems | Mileposts (1922) :: Lyrics of the revolutionary years | My Pushkin (1937) :: A prose memoir of first reading
+start: Poem of the End :: Her intensity at full strength.
+themes: Passion, Exile, Loneliness, The poet's calling
+style: Breathless and broken by dashes, driven by rhythm and sound.
+world: Revolution, emigration and the Terror, with no safe place on either side.
+legacy: Now ranked with Akhmatova, Pasternak and Mandelstam as one of the four great Russian poets of the century.
+after: pushkin, rilke, goethe
+before: brodsky
+fact: In 1926 she exchanged an extraordinary series of letters with Rilke and Pasternak, though she never met Rilke.
+
+== zamyatin
+name: Yevgeny Zamyatin
+native: Евгений Замятин
+span: 1884 1937
+place: Lebedyan, Russia > Paris, France
+nation: Russian
+era: modernism
+as: Novelist, engineer
+school: Dystopian fiction
+intro: The naval engineer whose banned novel We invented the modern dystopia.
+bio: Zamyatin was a Bolshevik in his youth and was jailed by the tsar. He trained as a naval architect and spent the First World War in England building icebreakers. // After 1917 he saw at once where the revolution was heading. We, his novel of a glass city of numbered citizens, could not be published at home, and he ended his life in exile.
+events: 1905 Arrested as a young Bolshevik | 1916 Supervises the building of icebreakers in Newcastle | 1921 We is refused by the Soviet censor | 1931 Writes to Stalin and is allowed to emigrate
+works: We (1924) :: A citizen of the One State discovers he has a soul | The Islanders (1918) :: A satire on English respectability | The Cave (1922) :: Freezing Petrograd as a new Stone Age | A Provincial Tale (1913) :: Brutal life in a small Russian town
+start: We :: Short, sharp and the root of a whole genre.
+themes: Freedom, Conformity, Reason, Rebellion
+style: Quick and angular, written in bright mathematical images.
+world: The first years of Soviet power, when utopia was being planned in earnest.
+legacy: Orwell read We before writing Nineteen Eighty-Four, and the debt is plain.
+after: gogol, dostoevsky, H. G. Wells
+before: orwell, Aldous Huxley
+fact: We first appeared in English, in New York in 1924. Russians could not legally read it until 1988.
+
+== bulgakov
+name: Mikhail Bulgakov
+native: Михаил Булгаков
+span: 1891 1940
+place: Kyiv, Ukraine > Moscow, Russia
+nation: Russian
+era: modernism
+as: Novelist, playwright, physician
+school: Satire and fantasy
+intro: A doctor turned satirist who wrote his masterpiece in secret, knowing it could not be printed.
+bio: Born in Kyiv to a professor of theology, Bulgakov qualified as a doctor and served through the chaos of the civil war before giving up medicine for writing. // In Stalin's Moscow his plays were banned one after another. For twelve years he worked on The Master and Margarita, dictating the last changes while blind and dying. It appeared a quarter of a century later.
+events: 1919 Gives up medicine to write | 1926 The Days of the Turbins opens in Moscow | 1930 Stalin telephones him after his letter to the government | 1940 Dictates the final revisions of his novel
+works: The Master and Margarita (1967) :: The Devil visits Moscow, and Pilate meets his prisoner | Heart of a Dog (1925) :: A stray dog is turned into a Soviet man | The White Guard (1925) :: A Kyiv family in the civil war | A Young Doctor's Notebook (1926) :: Tales from a snowbound country hospital
+start: The Master and Margarita :: Funny, frightening and unlike anything else.
+themes: Good and evil, Cowardice, Art, Censorship
+style: Fast and theatrical, sliding from farce to the sublime.
+world: Moscow in the 1930s: communal flats, informers and vanishing neighbours.
+legacy: The best-loved Russian novel of the twentieth century. Its lines have become proverbs.
+after: gogol, goethe, pushkin
+before: rushdie
+fact: Stalin saw his play The Days of the Turbins at least fifteen times.
+quote: Manuscripts don't burn. :: The Master and Margarita
+
+== pasternak
+name: Boris Pasternak
+native: Борис Пастернак
+span: 1890 1960
+place: Moscow, Russia > Peredelkino, Russia
+nation: Russian
+era: postwar
+as: Poet, novelist, translator
+school: Russian modernism
+intro: A great lyric poet whose one novel, Doctor Zhivago, became a Cold War sensation.
+bio: The son of a painter and a concert pianist, Pasternak studied music and philosophy before poetry claimed him. His 1922 collection My Sister, Life made him a master to a whole generation. // He survived the Terror largely by translating Shakespeare and Goethe. Doctor Zhivago was smuggled to Italy, won him the Nobel Prize, and brought a campaign of abuse that forced him to refuse it.
+events: 1912 Studies philosophy in Marburg, then abandons it | 1922 My Sister, Life is published | 1957 Doctor Zhivago appears in Italy | 1958 Awarded the Nobel Prize and made to decline it
+works: Doctor Zhivago (1957) :: A poet-doctor's life through revolution and civil war | My Sister, Life (1922) :: The summer of 1917 in rapturous verse | Safe Conduct (1931) :: An autobiography in prose | Second Birth (1932) :: Poems of a new love
+start: Doctor Zhivago :: Read it for the poems at the end as much as the story.
+themes: Love, Nature, History, Survival
+style: Rich in startling images, where rain, gardens and trains seem to think and feel.
+world: From the Silver Age through revolution and Stalinism to the uneasy thaw.
+legacy: Zhivago was not published in Russia until 1988. His son finally accepted the Nobel medal in 1989.
+after: rilke, tolstoy, shakespeare
+before: brodsky
+fact: The CIA secretly printed a Russian edition of Doctor Zhivago to hand to Soviet visitors abroad.
+prize: Nobel Prize in Literature, 1958 (declined under pressure)
+
+== nabokov
+name: Vladimir Nabokov
+native: Владимир Набоков
+span: 1899 1977
+place: Saint Petersburg, Russia > Montreux, Switzerland
+nation: Russian-American
+era: postwar
+as: Novelist, poet, translator
+school: Modernism and postmodernism
+intro: A master stylist in two languages, who lost Russia and rebuilt it in prose.
+bio: Born into a wealthy liberal family, Nabokov fled the revolution at twenty. In Berlin and Paris he became the finest writer of the Russian emigration, under the name Sirin. // In 1940 he escaped to America and started again in English. Lolita made him rich and notorious, and he spent his last years in a Swiss hotel, writing and chasing butterflies.
+events: 1919 His family flees Russia | 1922 His father is assassinated in Berlin | 1940 Escapes from France to the United States | 1955 Lolita is published in Paris | 1961 Settles in the Montreux Palace hotel
+works: Lolita (1955) :: A monster tells his own story, beautifully | Pale Fire (1962) :: A poem and a mad commentary upon it | Speak, Memory (1951) :: A memoir of a lost Russian childhood | Pnin (1957) :: A comic émigré professor in America | The Gift (1938) :: His last and greatest Russian novel
+start: Pnin :: Short, funny and gentle, and a good way in.
+themes: Memory, Exile, Obsession, Deception
+style: Playful, precise and full of traps, puns and patterns for the reader to find.
+world: The Russian emigration between the wars, then post-war America.
+legacy: Proved that a writer could become a master in a second language, and set the standard for stylists after him.
+after: pushkin, gogol, proust, joyce
+before: rushdie, Thomas Pynchon, Martin Amis
+fact: He was a serious butterfly scientist, and DNA studies in 2011 confirmed a theory of his about how one group evolved.
+
+== grossman
+name: Vasily Grossman
+native: Василий Гроссман
+span: 1905 1964
+place: Berdychiv, Ukraine > Moscow, Russia
+nation: Soviet (Jewish, born in Ukraine)
+era: postwar
+as: Novelist, war correspondent
+school: Realism
+intro: The war reporter who wrote the War and Peace of the twentieth century, and had it confiscated.
+bio: Trained as a chemist, Grossman spent over a thousand days at the front as a correspondent, from Stalingrad to Berlin. His mother was murdered by the Nazis in his home town. // His vast novel Life and Fate set Hitler's and Stalin's systems side by side. In 1961 the KGB seized every copy it could find. A hidden one reached the West after his death.
+events: 1941 Becomes a front-line correspondent; his mother is killed at Berdychiv | 1944 Writes one of the first accounts of a Nazi death camp | 1961 The KGB confiscates Life and Fate | 1980 The novel is finally published in Switzerland
+works: Life and Fate (1980) :: One family across the battle of Stalingrad | Stalingrad (1952) :: The first half of the story | Everything Flows (1970) :: A prisoner returns after thirty years in the camps | The Hell of Treblinka (1944) :: Eyewitness report from a death camp
+start: Life and Fate :: Long, but every chapter earns its place.
+themes: Freedom, Totalitarianism, War, Kindness
+style: Broad and humane in the manner of Tolstoy, moving between dozens of lives.
+world: The Second World War on the Eastern Front, and Stalin's last antisemitic campaigns.
+legacy: Now widely seen as one of the great novels of the century.
+after: tolstoy, chekhov
+before: alexievich
+fact: A Party official told him his novel could not be published for two or three hundred years.
+
+== solzhenitsyn
+name: Aleksandr Solzhenitsyn
+native: Александр Солженицын
+span: 1918 2008
+place: Kislovodsk, Russia > Moscow, Russia
+nation: Russian
+era: postwar
+as: Novelist, historian
+school: Realism
+intro: The former prisoner whose books told the world what the Gulag was.
+bio: A decorated artillery officer, Solzhenitsyn was arrested in 1945 for joking about Stalin in a letter. He spent eight years in camps and then survived cancer in exile. // His short novel about one day in a camp was printed in 1962 during the thaw. The Gulag Archipelago, built from the testimony of hundreds of prisoners, got him deported.
+events: 1945 Arrested at the front | 1962 One Day in the Life of Ivan Denisovich is published | 1970 Awarded the Nobel Prize | 1974 Arrested and deported from the Soviet Union | 1994 Returns to Russia
+works: One Day in the Life of Ivan Denisovich (1962) :: An ordinary day in a labour camp | The Gulag Archipelago (1973) :: A history of the camps from the inside | Cancer Ward (1968) :: Patients and their pasts in a Soviet hospital | In the First Circle (1968) :: Scientists in a special prison
+start: One Day in the Life of Ivan Denisovich :: Brief, plain and devastating.
+themes: Truth, Conscience, Survival, Tyranny
+style: Blunt and documentary, spiced with camp slang and old Russian words.
+world: Stalin's camps, Khrushchev's thaw and the Cold War.
+legacy: The Gulag Archipelago destroyed the moral standing of Soviet communism in the West.
+after: tolstoy, dostoevsky
+before: alexievich
+fact: He composed long passages in his head in the camps, using a rosary of bread beads to memorise the lines.
+prize: Nobel Prize in Literature, 1970
+
+== brodsky
+name: Joseph Brodsky
+native: Иосиф Бродский
+span: 1940 1996
+place: Leningrad, Russia > New York City, USA
+nation: Russian-American
+era: contemporary
+as: Poet, essayist
+school: Metaphysical poetry
+intro: The self-taught poet put on trial as a "parasite", who went on to win the Nobel Prize.
+bio: Brodsky left school at fifteen and taught himself English and Polish in order to read poetry. Akhmatova recognised his gift at once. In 1964 a Soviet court sentenced him to hard labour for having no proper job. // Expelled in 1972, he settled in America, wrote essays in English that rank with his Russian verse, and never went back.
+events: 1964 Tried for "social parasitism" and sent to the far north | 1972 Expelled from the Soviet Union | 1987 Awarded the Nobel Prize | 1991 Named Poet Laureate of the United States
+works: A Part of Speech (1977) :: Poems of exile and language | Less Than One (1986) :: Essays on Leningrad, poetry and tyranny | Watermark (1992) :: A love letter to Venice in winter | To Urania (1988) :: Later poems
+start: Less Than One :: The essays are the easiest door into his mind.
+themes: Exile, Time, Language, Empire
+style: Long, intricate sentences, dry wit and a cool, thinking tone.
+world: Post-war Leningrad, the late Soviet Union and the New York of émigrés.
+legacy: The last great poet of the Petersburg line, and a bridge between Russian and English verse.
+after: akhmatova, mandelstam, tsvetaeva, John Donne, W. H. Auden
+before: Derek Walcott
+fact: Asked by the judge who had made him a poet, he answered that he thought it came from God.
+prize: Nobel Prize in Literature, 1987
+
+== alexievich
+name: Svetlana Alexievich
+native: Светлана Алексиевич
+span: 1948 -
+place: Ivano-Frankivsk, Ukraine >
+nation: Belarusian
+era: contemporary
+as: Journalist, oral historian
+school: Documentary prose
+intro: The listener who builds books out of hundreds of ordinary voices.
+bio: Raised in a Belarusian village by two teachers, Alexievich worked as a journalist before finding her method: long interviews, shaped into a chorus. // Her subjects are the great Soviet disasters, seen by those who lived them: women soldiers, the Afghan war, Chernobyl and the collapse of the country itself. Her work has repeatedly forced her to live abroad.
+events: 1985 The Unwomanly Face of War is published after years of delay | 1997 Voices from Chernobyl appears | 2015 Awarded the Nobel Prize | 2020 Leaves Belarus after joining the opposition council
+works: Voices from Chernobyl (1997) :: The disaster in the words of those who were there | The Unwomanly Face of War (1985) :: Soviet women remember the front | Secondhand Time (2013) :: The end of the Soviet Union, told at kitchen tables | Zinky Boys (1989) :: Mothers and soldiers of the Afghan war
+start: Voices from Chernobyl :: Begin with the first monologue and you will not stop.
+themes: Memory, War, Catastrophe, Ordinary lives
+style: A woven chorus of testimony, with the author almost invisible.
+world: The late Soviet Union and the countries that came after it.
+legacy: The first writer to win the Nobel Prize for work made from interviews.
+after: grossman, solzhenitsyn, Ales Adamovich
+before:
+fact: She says she spends five to ten years on each book and interviews several hundred people.
+prize: Nobel Prize in Literature, 2015

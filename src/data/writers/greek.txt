@@ -1,0 +1,238 @@
+# Greek
+
+== homer
+name: Homer
+native: Ὅμηρος
+span: ~-750 ~-700
+when: c. 8th century BCE
+place: Ionia, by tradition >
+nation: Greek
+era: ancient
+as: Epic poet
+school: Oral epic
+intro: The name given to the poet of the Iliad and the Odyssey, where European literature begins.
+bio: Nothing certain is known about Homer. Tradition makes him a blind singer from Ionia, and scholars still argue whether one poet or many shaped the poems. // What survives are two epics, composed for performance and written down sometime between the eighth and sixth centuries BCE, that every Greek knew and every later writer has had to reckon with.
+events: c.1200BCE Traditional date of the Trojan War | c.750BCE The epics take their final form | c.550BCE Official texts are recited at Athenian festivals
+works: The Iliad (c. 750 BCE) :: The rage of Achilles in the last year of the Trojan War | The Odyssey (c. 725 BCE) :: Odysseus's ten-year journey home
+start: The Odyssey :: Monsters, disguises and a homecoming. The easier way in.
+themes: Honour, Fate, War, Homecoming
+style: Swift, formulaic and vivid, built from repeated phrases a singer could improvise with.
+world: The Greek world emerging from its dark age, looking back at a heroic Bronze Age past.
+legacy: The foundation of Western literature. Virgil, Dante, Joyce and Walcott all wrote in answer to him.
+before: virgil, sophocles, aeschylus, joyce, cavafy
+fact: The Iliad covers only a few weeks of a ten-year war, and ends before Troy falls.
+quote: Sing, O goddess, the anger of Achilles son of Peleus. :: The Iliad, opening line
+
+== sappho
+name: Sappho
+native: Σαπφώ
+span: ~-630 ~-570
+place: Lesbos, Greece >
+nation: Greek
+era: ancient
+as: Lyric poet
+intro: The first great voice of personal love poetry, surviving almost entirely in fragments.
+bio: Sappho lived on the island of Lesbos and composed songs for the lyre about love, longing, weddings and the women around her. // The ancient world placed her beside Homer and called her the tenth Muse. Of nine books, only one poem survives complete; the rest are scraps quoted by others or recovered from Egyptian papyrus.
+events: c.600BCE Active on Lesbos | c.250BCE Scholars in Alexandria collect her work in nine books | 2004 A nearly complete poem on old age is pieced together from papyri
+works: Ode to Aphrodite (c. 600 BCE) :: Her one complete poem, a prayer for help in love | Fragment 31 (c. 600 BCE) :: The body's reaction to seeing the beloved | The Tithonus Poem (c. 600 BCE) :: On growing old
+start: Fragment 31 :: Four stanzas that defined how love is described.
+themes: Desire, Longing, Beauty, Memory
+style: Direct, intimate and musical. Simple words placed with complete precision.
+world: The island aristocracies of archaic Greece, where poetry was sung to the lyre.
+legacy: The model for the love lyric, from Catullus to today. The words "sapphic" and "lesbian" both come from her.
+before: catullus, horace
+fact: Papyri used as mummy wrapping and rubbish in Egypt have given back several of her poems in the last century.
+
+== aeschylus
+name: Aeschylus
+native: Αἰσχύλος
+span: ~-525 ~-456
+place: Eleusis, Greece > Gela, Sicily
+nation: Athenian
+era: ancient
+as: Tragic playwright
+school: Attic tragedy
+intro: The father of tragedy, who put a second actor on stage and so invented dramatic conflict.
+bio: Aeschylus fought the Persians at Marathon and wrote for the new democracy of Athens. Before him, drama was one actor and a chorus. // Of some ninety plays, seven survive. They are grand, religious and concerned with how a cycle of revenge can be ended by law.
+events: 490BCE Fights at the battle of Marathon | 472BCE The Persians, the oldest surviving play | 458BCE Wins with the Oresteia
+works: The Oresteia (458 BCE) :: A trilogy of murder, revenge and the first jury trial | The Persians (472 BCE) :: Defeat seen through the enemy's eyes | Prometheus Bound (c. 460 BCE) :: The Titan who defied Zeus for mankind
+start: Agamemnon :: The first play of the Oresteia, and the most gripping.
+themes: Justice, Revenge, The gods, Suffering
+style: Massive and ceremonial, with dense, daring metaphors.
+world: Athens in the generation that defeated Persia and built democracy.
+legacy: Every later tragedy stands on what he built.
+after: homer
+before: sophocles, euripides
+fact: His epitaph mentions that he fought at Marathon and says nothing about his plays.
+
+== sophocles
+name: Sophocles
+native: Σοφοκλῆς
+span: ~-496 ~-406
+place: Colonus, Athens > Athens, Greece
+nation: Athenian
+era: ancient
+as: Tragic playwright
+school: Attic tragedy
+intro: The most perfect of the Greek tragedians, creator of Oedipus and Antigone.
+bio: Sophocles lived through the whole golden century of Athens, served as a general and treasurer, and won the drama prize more often than anyone. // He added a third actor and tightened the plot. His heroes are great people destroyed by a truth they insist on finding.
+events: 468BCE Defeats Aeschylus at his first competition | 441BCE Elected general after Antigone | 401BCE Oedipus at Colonus is staged after his death
+works: Oedipus the King (c. 429 BCE) :: A king hunts a murderer and finds himself | Antigone (c. 441 BCE) :: A young woman defies the state to bury her brother | Oedipus at Colonus (401 BCE) :: The blind exile finds peace | Electra (c. 410 BCE) :: A daughter waits for revenge
+start: Oedipus the King :: Aristotle's model of a perfect plot, and still shocking.
+themes: Fate, Knowledge, Pride, Law and conscience
+style: Clear, balanced and ironic. The audience always knows more than the hero.
+world: Athens at its height, and then losing the long war with Sparta.
+legacy: Aristotle built his theory of tragedy on him, and Freud took a name from him.
+after: homer, aeschylus
+before: euripides, aristotle, racine
+fact: He wrote over 120 plays. Seven survive.
+quote: Many are the wonders, but none is more wonderful than man. :: Antigone
+
+== euripides
+name: Euripides
+native: Εὐριπίδης
+span: ~-480 ~-406
+place: Salamis, Greece > Macedonia
+nation: Athenian
+era: ancient
+as: Tragic playwright
+school: Attic tragedy
+intro: The most modern of the Greek tragedians, who showed people as they are.
+bio: Euripides was the outsider of Athenian theatre: questioning, unpopular with judges, and fascinated by women, slaves and the defeated. // He rarely won the prize in his lifetime, but his plays were the most performed for centuries after, which is why more of them survive.
+events: 455BCE First competes at the Dionysia | 431BCE Medea is placed last | 408BCE Leaves Athens for Macedonia | 405BCE The Bacchae wins after his death
+works: Medea (431 BCE) :: A betrayed wife takes a terrible revenge | The Bacchae (405 BCE) :: A god destroys the king who denies him | The Trojan Women (415 BCE) :: War from the side of the conquered | Hippolytus (428 BCE) :: Desire, denial and ruin
+start: Medea :: Fast, fierce and impossible to forget.
+themes: Passion, War, The irrational, Women
+style: Plain speech and sharp argument, with sudden lyrical flights.
+world: Athens during the Peloponnesian War, growing cynical and afraid.
+legacy: The ancestor of psychological drama, from Racine to Ibsen.
+after: aeschylus, sophocles
+before: racine, seneca, goethe
+fact: Aristophanes mocked him in comedy after comedy, which shows how much he mattered.
+
+== aristophanes
+name: Aristophanes
+native: Ἀριστοφάνης
+span: ~-446 ~-386
+place: Athens, Greece > Athens, Greece
+nation: Athenian
+era: ancient
+as: Comic playwright
+school: Old Comedy
+intro: The great comic poet of Athens, rude, fantastic and fearless about the powerful.
+bio: Aristophanes wrote during the long war with Sparta and mocked everyone: politicians, generals, philosophers and rival poets, by name and to their faces. // Eleven of his forty plays survive. They mix dirty jokes, wild fantasy and beautiful lyric in a way nobody has quite matched.
+events: 427BCE Stages his first play | 423BCE The Clouds mocks Socrates | 411BCE Lysistrata is staged in wartime
+works: Lysistrata (411 BCE) :: Women refuse sex until the men make peace | The Clouds (423 BCE) :: Socrates as a fraud in a thinking-shop | The Frogs (405 BCE) :: Aeschylus and Euripides compete in the underworld | The Birds (414 BCE) :: Two Athenians found a city in the sky
+start: Lysistrata :: The joke still works after 2,400 years.
+themes: Peace, Politics, Folly, Sex
+style: Slapstick, parody and song, with invented words a line long.
+world: Democratic Athens under the strain of a war it was losing.
+legacy: The source of political satire and of comedy as a public right.
+before: rabelais, swift
+fact: Plato has Socrates say that The Clouds helped turn Athens against him.
+
+== herodotus
+name: Herodotus
+native: Ἡρόδοτος
+span: ~-484 ~-425
+place: Halicarnassus, Asia Minor > Thurii, Italy
+nation: Greek
+era: ancient
+as: Historian
+intro: The father of history, and a tireless collector of other peoples' stories.
+bio: Born on the edge of the Persian empire, Herodotus travelled to Egypt, Babylon and the Black Sea, asking questions wherever he went. // His one book explains how the Greeks and Persians came to fight, and on the way describes most of the known world, from Egyptian crocodiles to Scythian funerals.
+events: c.454BCE Leaves Halicarnassus | c.445BCE Reads from his work in Athens | c.443BCE Joins the new colony of Thurii
+works: The Histories (c. 430 BCE) :: The Persian Wars and the whole world around them
+start: The Histories, Book 1 :: Croesus, Solon and the first great stories.
+themes: Empire, Custom, Pride, Curiosity
+style: A chatty, wandering storyteller who always has one more tale.
+world: The generation after the Persian Wars, when Athens was the centre of the Greek world.
+legacy: He invented history as enquiry. His word for it, historia, gave the subject its name.
+after: homer
+fact: He was also called "the father of lies" for the tall tales he passed on, usually adding that he did not believe them.
+
+== plato
+name: Plato
+native: Πλάτων
+span: ~-428 ~-348
+place: Athens, Greece > Athens, Greece
+nation: Athenian
+era: ancient
+as: Philosopher
+school: Platonism
+intro: The philosopher who wrote in dialogues, and made his teacher Socrates immortal.
+bio: Born into the Athenian elite, Plato gave up politics after the city executed Socrates. He founded the Academy, the first lasting school of higher learning. // His dialogues are dramas of ideas, where questions about justice, love and knowledge are argued out by living characters.
+events: 399BCE Socrates is executed | c.387BCE Founds the Academy | 367BCE Travels to Syracuse to advise its ruler
+works: The Republic (c. 375 BCE) :: What justice is, and the ideal city | The Symposium (c. 380 BCE) :: A drinking party debates love | The Apology (c. 399 BCE) :: Socrates defends himself in court | Phaedo (c. 380 BCE) :: The last day of Socrates
+start: The Apology :: Short, dramatic and a perfect first meeting with Socrates.
+themes: Justice, Truth, Love, The soul
+style: Conversational and playful, rising to myth when argument runs out.
+world: Athens after its defeat by Sparta, uncertain about democracy.
+legacy: A. N. Whitehead said that European philosophy is a series of footnotes to Plato.
+after: homer
+before: aristotle, cicero, augustine
+fact: His real name was probably Aristocles. "Plato" means broad, perhaps for his shoulders.
+quote: The unexamined life is not worth living. :: The Apology
+
+== aristotle
+name: Aristotle
+native: Ἀριστοτέλης
+span: -384 -322
+place: Stagira, Greece > Chalcis, Greece
+nation: Greek
+era: ancient
+as: Philosopher, scientist
+school: Peripatetic school
+intro: The pupil of Plato who studied everything, and wrote the first book of literary criticism.
+bio: Aristotle spent twenty years at Plato's Academy, tutored the young Alexander the Great, and then opened his own school, the Lyceum. // He wrote on logic, biology, ethics and politics. His short Poetics, on how tragedy works, has shaped the way stories are discussed ever since.
+events: 367BCE Joins Plato's Academy | 343BCE Becomes tutor to Alexander | 335BCE Founds the Lyceum in Athens
+works: Poetics (c. 335 BCE) :: How tragedy and plot work | Nicomachean Ethics (c. 340 BCE) :: How to live a good life | Politics (c. 350 BCE) :: What a city is for | Rhetoric (c. 350 BCE) :: The art of persuasion
+start: Poetics :: Forty pages every writer still argues with.
+themes: Reason, Virtue, Nature, Purpose
+style: Dry, careful lecture notes, building step by step.
+world: The rise of Macedon and the end of the independent Greek cities.
+legacy: For medieval Europe and the Islamic world he was simply "the Philosopher".
+after: plato, sophocles
+before: cicero, dante
+fact: What survives is probably his lecture notes. His polished dialogues, praised in antiquity, are lost.
+
+== cavafy
+name: C. P. Cavafy
+native: Κ. Π. Καβάφης
+span: 1863 1933
+place: Alexandria, Egypt > Alexandria, Egypt
+nation: Greek
+era: modernism
+as: Poet
+intro: The poet of Alexandria, who wrote about ancient kings and remembered lovers in the same quiet voice.
+bio: Cavafy spent thirty years as a clerk in the irrigation office in Alexandria, writing slowly and printing his poems privately for friends. // He set many poems in the fading Greek kingdoms of the East, among minor figures at the moment they lose. Others recall, frankly for the time, the loves of his youth.
+events: 1872 His family moves to England after his father's death | 1892 Takes a clerk's post in Alexandria | 1911 Writes Ithaca | 1935 His collected poems appear after his death
+works: Ithaca (1911) :: The journey matters more than the arrival | Waiting for the Barbarians (1904) :: A city prepares for invaders who never come | The God Abandons Antony (1911) :: Losing with dignity | The City (1910) :: You carry your city with you
+start: Ithaca :: His most loved poem, and a way of seeing life.
+themes: Memory, Desire, History, Loss
+style: Dry, ironic and conversational, with almost no ornament.
+world: Cosmopolitan Alexandria under British control, haunted by its Greek past.
+legacy: One of the most translated modern poets. Forster, Auden and Brodsky all championed him.
+after: homer
+before: brodsky
+fact: He published no book for sale in his lifetime, only pamphlets he handed out himself.
+
+== kazantzakis
+name: Nikos Kazantzakis
+native: Νίκος Καζαντζάκης
+span: 1883 1957
+place: Heraklion, Crete > Freiburg, Germany
+nation: Greek
+era: modernism
+as: Novelist, poet, philosopher
+intro: The restless Cretan who created Zorba and spent his life wrestling with God.
+bio: Born in Crete under Ottoman rule, Kazantzakis studied in Athens and Paris and travelled constantly, trying on Nietzsche, Buddha, Lenin and Christ in turn. // Fame came late, with the novels of his last years. The Greek Church attacked him, and he missed the Nobel Prize by a single vote.
+events: 1907 Studies under Bergson in Paris | 1938 Publishes his vast modern Odyssey | 1946 Zorba the Greek appears | 1957 Loses the Nobel Prize to Camus by one vote
+works: Zorba the Greek (1946) :: A bookish man learns life from a wild old workman | The Last Temptation of Christ (1955) :: Christ as a man who had to choose | Report to Greco (1961) :: A spiritual autobiography | Christ Recrucified (1954) :: A village passion play turns real
+start: Zorba the Greek :: Warm, funny and full of life.
+themes: Freedom, Faith, Struggle, The body and the spirit
+style: Earthy and exuberant, written in the everyday Greek of the people.
+world: Greece through Balkan wars, occupation and civil war.
+legacy: Zorba became a symbol of Greece itself, helped by the 1964 film.
+after: nietzsche, homer, dante
+fact: His gravestone in Heraklion reads: "I hope for nothing. I fear nothing. I am free."

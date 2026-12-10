@@ -1,0 +1,11 @@
+---
+import { byLang } from '../data/index.js';
+const { lang } = Astro.props;
+const list = byLang[lang.id];
+---
+<a class="lcard" href={`/languages/${lang.id}/`}>
+  <span class="lcard-glyph" aria-hidden="true">{lang.glyph}</span>
+  <span class="lcard-native" lang={lang.code}>{lang.native}</span>
+  <span class="lcard-name">{lang.name}</span>
+  <span class="lcard-foot"><span>{lang.script}</span><span>{list.length} writers</span></span>
+</a>

@@ -1,0 +1,236 @@
+# Hindi-Urdu
+
+== khusrau
+name: Amir Khusrau
+native: امیر خسرو
+span: 1253 1325
+place: Patiali, India > Delhi, India
+nation: Indian
+era: medieval
+as: Poet, musician
+intro: The Sufi court poet who is said to have given us qawwali and early Hindavi verse.
+bio: Khusrau served several sultans of Delhi, writing in Persian and in the early Hindi of the common people. He was the disciple of the Sufi saint Nizamuddin Auliya. // He is credited with riddles, songs and musical inventions that shaped north Indian culture.
+events: ~1290 Serves at the Delhi court | 1325 Dies shortly after his master
+works: Khamsa (~1298) :: Five long Persian poems | Riddles and songs (c. 1300) :: Playful Hindavi verse | Ghazals (c. 1300) :: Persian lyrics
+start: His Hindavi riddles :: Light and playful.
+themes: Devotion, Love, Music, Delight
+style: Persian refinement and Hindavi sweetness.
+world: The Delhi Sultanate.
+legacy: A founder of Hindi-Urdu literature.
+after: rumi, nizami
+before: ghalib, kabir
+
+== kabir
+name: Kabir
+native: कबीर
+span: ~1440 ~1518
+place: Varanasi, India > Maghar, India
+nation: Indian
+era: medieval
+as: Poet, mystic
+intro: The weaver-poet who mocked priests and mullahs alike and sang of one God.
+bio: Tradition says Kabir was a Muslim weaver in Varanasi. He rejected religious divisions and ritual. // His short, sharp couplets, the dohas, are still sung and quoted across India. Both Hindus and Muslims claimed him at his death.
+events: ~1500 Teaches in Varanasi | ~1518 Dies
+works: Dohas (c. 1500) :: Couplets | Bijak (c. 1570) :: A collection of his sayings
+start: A selection of dohas :: Short and sharp.
+themes: Devotion, Equality, Honesty, Unity
+style: Plain, earthy and paradoxical.
+world: Medieval Varanasi.
+legacy: His verses are in the Sikh scripture.
+after: khusrau
+before: tagore, premchand
+
+== tulsidas
+name: Tulsidas
+native: तुलसीदास
+span: ~1532 1623
+place: Rajapur, India > Varanasi, India
+nation: Indian
+era: renaissance
+as: Poet
+intro: The poet who retold the Ramayana in the language of the people.
+bio: Tulsidas was a devotee of Rama who lived in Varanasi. His Ramcharitmanas retells the story of Rama in Awadhi, a form of Hindi. // It became the most beloved book in north India, recited and performed in the Ramlila every year.
+events: 1574 Begins the Ramcharitmanas | 1623 Dies in Varanasi
+works: Ramcharitmanas (1574) :: The story of Rama | Hanuman Chalisa (c. 1580) :: A hymn | Vinaya Patrika (c. 1610) :: A petition to Rama
+start: Ramcharitmanas, selections :: Read a few cantos.
+themes: Devotion, Duty, Dharma
+style: Verse in Awadhi with couplets.
+world: The Mughal era.
+legacy: The most popular Hindi text.
+after: valmiki
+before: premchand
+
+== mirabai
+name: Mirabai
+native: मीराबाई
+span: ~1498 ~1546
+place: Kudki, India > Dwarka, India
+nation: Indian
+era: renaissance
+as: Poet, saint
+intro: The Rajput princess who left her palace to sing for Krishna.
+bio: Mira was married into a royal family of Mewar but devoted herself to Krishna. She sang and danced in public, which scandalised her in-laws. // Her devotional songs, bhajans, are still sung across India.
+events: ~1516 Married into the Mewar family | ~1546 Dies in Dwarka
+works: Padavali (c. 1540) :: Her songs to Krishna
+start: Any bhajan :: Short and lyrical.
+themes: Devotion, Love, Freedom, Defiance
+style: Simple songs full of longing.
+world: Rajput kingdoms.
+legacy: A symbol of devotion and women's defiance.
+after: kabir
+
+== premchand
+name: Munshi Premchand
+native: प्रेमचंद
+span: 1880 1936
+place: Lamhi, India > Varanasi, India
+nation: Indian
+era: realism
+as: Novelist, short story writer
+intro: The novelist of the Indian village, who wrote about farmers and the poor.
+bio: Dhanpat Rai wrote under the name Premchand, first in Urdu, then in Hindi. He worked as a teacher and school inspector. // He wrote about peasants, debt, caste and women. He died poor, as most of his characters did.
+events: 1907 Soz-e-Watan banned | 1936 Godan | 1936 Dies
+works: Godan (1936) :: A farmer wants a cow | Gaban (1931) :: A young man and stolen money | "The Chess Players" (1924) :: Two nobles playing chess | "Kafan" (1936) :: A father and son
+start: "Kafan" :: A short, savage story.
+themes: Poverty, Caste, Rural life, Justice
+style: Direct, realist and compassionate.
+world: Colonial north India.
+legacy: The greatest Hindi-Urdu novelist.
+after: tulsidas, kabir, tolstoy
+before: manto
+
+== iqbal
+name: Muhammad Iqbal
+native: محمد اقبال
+span: 1877 1938
+place: Sialkot, India > Lahore, India
+nation: Indian-Pakistani
+era: modernism
+as: Poet, philosopher
+intro: The poet-philosopher of the East, honoured as Pakistan's national poet.
+bio: Iqbal studied in Cambridge and Munich and practised law in Lahore. He wrote in Urdu and Persian, urging Muslims to rediscover their self-belief. // His 1930 speech proposed a Muslim state in north-west India, and he is regarded as a spiritual father of Pakistan.
+events: 1905 Goes to Europe | 1930 Allahabad address | 1938 Dies
+works: Bang-e-Dara (1924) :: Urdu poems | Asrar-e-Khudi (1915) :: The secrets of the self | Bal-e-Jibril (1935) :: Urdu poems | The Reconstruction of Religious Thought in Islam (1930) :: Lectures
+start: "Lab pe aati hai dua" :: A children's poem.
+themes: Selfhood, Faith, Action, Revival
+style: Strong and lyrical.
+world: Colonial India.
+legacy: National poet of Pakistan.
+after: rumi, goethe, nietzsche
+before: faiz
+
+== ghalib
+name: Mirza Ghalib
+native: مرزا غالب
+span: 1797 1869
+place: Agra, India > Delhi, India
+nation: Indian
+era: romanticism
+as: Poet
+intro: The greatest Urdu poet, whose ghazals are the voice of loss and wit.
+bio: Ghalib lived in Delhi, always short of money, in the last days of the Mughal court. He lost his seven children and lived through the 1857 uprising. // He wrote in Persian, which he thought his real art, and Urdu. His letters transformed Urdu prose.
+events: 1850 Court poet | 1857 Witnesses the uprising | 1869 Dies
+works: Diwan-e-Ghalib (1841) :: Urdu ghazals | Letters (1868) :: Informal prose | Dastanbu (1858) :: A diary of 1857
+start: A few ghazals :: Read with a translation.
+themes: Love, Doubt, Wit, Loss
+style: Dense, witty and philosophical.
+world: Late Mughal Delhi.
+legacy: His couplets are quoted everywhere.
+after: khusrau, rumi, hafez
+before: iqbal, faiz
+
+== faiz
+name: Faiz Ahmed Faiz
+native: فیض احمد فیض
+span: 1911 1984
+place: Sialkot, India > Lahore, Pakistan
+nation: Pakistani
+era: postwar
+as: Poet
+intro: Pakistan's poet of love and revolution.
+bio: Faiz joined the Pakistan Army, became an editor and was jailed for four years in a coup conspiracy case. His prison poems are among his best. // He lived in exile in Beirut and received the Lenin Peace Prize. He died in Lahore.
+events: 1951 Jailed | 1962 Lenin Peace Prize | 1984 Dies
+works: Dast-e-Saba (1952) :: Poems of love and politics | Zindan Nama (1956) :: Poems from jail | "Mujh se pehli si mohabbat" (1944) :: A famous poem
+start: "Mujh se pehli si mohabbat mere mehboob na mang" :: A well-known poem.
+themes: Love, Revolution, Justice, Exile
+style: Classical ghazal turned to the political.
+world: Partition-era Pakistan.
+legacy: Loved across South Asia.
+after: ghalib, iqbal
+before: Jaun Elia
+
+== manto
+name: Saadat Hasan Manto
+native: سعادت حسن منٹو
+span: 1912 1955
+place: Samrala, India > Lahore, Pakistan
+nation: Pakistani
+era: postwar
+as: Short story writer
+intro: The master of the Partition story, tried for obscenity six times.
+bio: Manto wrote in Bombay for films and magazines. After Partition he moved to Lahore. His stories of violence, prostitutes and madmen are brutally honest. // He was tried for obscenity six times, and died of drink at forty-two.
+events: 1947 Moves to Lahore | 1955 Dies
+works: "Toba Tek Singh" (1955) :: A madman at the border | "Thanda Gosht" (1950) :: A man's terrible secret | "Khol Do" (1948) :: A father's search | "Kali Salwar" (1942) :: A prostitute's wish
+start: "Toba Tek Singh" :: A few pages on Partition.
+themes: Partition, Violence, Hypocrisy, Humanity
+style: Short, ironic and direct.
+world: Bombay and Lahore.
+legacy: One of the great story writers of the subcontinent.
+after: premchand, chekhov, maupassant
+
+== mahadevi
+name: Mahadevi Varma
+native: महादेवी वर्मा
+span: 1907 1987
+place: Farrukhabad, India > Prayagraj, India
+nation: Indian
+era: modernism
+as: Poet, essayist
+intro: The poet of Chhayavad, the "modern Mirabai".
+bio: Mahadevi Varma was a leading Hindi poet of her generation, and also a painter and educator. She was principal of a women's college in Allahabad. // She wrote of longing, pain and mystical love, and also fought for women's education.
+events: 1934 Nihar | 1982 Jnanpith Award
+works: Nihar (1930) :: Early poems | Deepshikha (1942) :: Poems | Smriti ki Rekhayen (1943) :: Sketches
+start: Selected poems :: Short and delicate.
+themes: Longing, Pain, Nature, Women
+style: Lyrical and mystical.
+world: Colonial and independent India.
+legacy: A leading woman voice in Hindi.
+after: mirabai, tagore
+
+== agyeya
+name: Agyeya
+native: अज्ञेय
+span: 1911 1987
+place: Kushinagar, India > Delhi, India
+nation: Indian
+era: postwar
+as: Poet, novelist
+intro: The experimental Hindi poet who brought modernism to Hindi.
+bio: Sachchidananda Hirananda Vatsyayan wrote as "Agyeya" ("the unknowable"). He was imprisoned as a revolutionary, then became a journalist and editor. // His novel Shekhar: A Life is a landmark. He edited the anthology Tar Saptak, which launched experimental poetry in Hindi.
+events: 1943 Tar Saptak | 1944 Shekhar: Ek Jivani | 1978 Jnanpith Award
+works: Shekhar: Ek Jivani (1941) :: A young rebel | Hari Ghas Par Kshan Bhar (1949) :: Poems | Nadi ke Dvip (1951) :: A novel
+start: His poems :: Short and spare.
+themes: Individual, Freedom, Silence
+style: Experimental.
+world: Late colonial India.
+legacy: Founder of Hindi modernism.
+after: eliot
+
+== rahi
+name: Dharamvir Bharati
+native: धर्मवीर भारती
+span: 1926 1997
+place: Allahabad, India > Mumbai, India
+nation: Indian
+era: postwar
+as: Novelist, editor
+intro: The editor-novelist of Hindi's postwar generation.
+bio: Bharati edited the magazine Dharmayug in Bombay. He wrote Gunahon ka Devta, a love story. // His play Andha Yug retells the end of the Mahabharata and is among the most staged Hindi plays.
+events: 1949 Gunahon ka Devta | 1953 Andha Yug
+works: Gunahon ka Devta (1949) :: A love story | Andha Yug (1953) :: A verse play | Suraj ka Satvan Ghoda (1952) :: A novel
+start: Andha Yug :: A short play.
+themes: War, Love, Guilt
+style: Poetic.
+world: Postwar India.
+legacy: A giant of Hindi letters.
+after: valmiki

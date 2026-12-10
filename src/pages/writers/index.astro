@@ -1,0 +1,88 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ERAS, ERA, LANGUAGES, LANGUAGE, alpha } from '../../data/index.js';
+const hay = (w) => [w.name, w.native, w.nation, LANGUAGE[w.lang].name, ERA[w.era].name, ...w.roles, ...w.themes, ...w.works.map((x) => x.title)].join(' ').toLowerCase();
+---
+<Base title="All writers" description={`All ${alpha.length} writers in the atlas, A to Z. Search by name, book or theme, and filter by era and language.`}>
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <span class="ghost" aria-hidden="true">A–Z</span>
+    <div class="wrap hero-in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Writers</span></nav>
+      <h1 class="display h1">All writers</h1>
+      <p class="lead">{alpha.length} writers. Search by name, book or theme, or narrow the list by era and language.</p>
+    </div>
+  </section>
+
+  <div class="filters">
+    <form class="wrap filters-in" id="filters" role="search" onsubmit="return false">
+      <label class="field field--grow">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b3aea3" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+        <input id="q" type="search" placeholder="Dostoevsky, Hamlet, exile" aria-label="Search writers" autocomplete="off" />
+      </label>
+      <label class="field"><select id="era" aria-label="Era"><option value="">All eras</option>{ERAS.map((e) => <option value={e.id}>{e.name}</option>)}</select></label>
+      <label class="field"><select id="lang" aria-label="Language"><option value="">All languages</option>{LANGUAGES.map((l) => <option value={l.id}>{l.name}</option>)}</select></label>
+      <label class="field"><select id="sort" aria-label="Order"><option value="az">A to Z</option><option value="time">Oldest first</option></select></label>
+      <span class="count" id="count" aria-live="polite">{alpha.length} writers</span>
+    </form>
+  </div>
+
+  <section class="section" style="border-top:0;padding-top:28px">
+    <div class="wrap">
+      <ul class="w-list" id="list">
+        {alpha.map((w) => (
+          <li data-s={hay(w)} data-era={w.era} data-lang={w.lang} data-born={w.born} data-id={w.id}>
+            <a class="wrow" href={`/writers/${w.id}/`} style={`--era:${ERA[w.era].color}`}>
+              <span class="dot"></span>
+              <span class="wrow-name">{w.name}<small>{LANGUAGE[w.lang].name} · {ERA[w.era].name}</small></span>
+              <span class="wrow-years">{w.years}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="empty" id="empty" hidden>No writers match that. Try a shorter search or clear a filter.</p>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const q = $('q'), era = $('era'), lang = $('lang'), sort = $('sort'), list = $('list'), count = $('count'), empty = $('empty');
+  const items = Array.from(list.children);
+  const plain = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  items.forEach((li) => { li._s = plain(li.dataset.s); });
+
+  const params = new URLSearchParams(location.search);
+  q.value = params.get('q') || '';
+  if (params.get('era')) era.value = params.get('era');
+  if (params.get('lang')) lang.value = params.get('lang');
+  if (params.get('sort')) sort.value = params.get('sort');
+
+  function apply() {
+    const words = plain(q.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const li of items) {
+      const ok = (!era.value || li.dataset.era === era.value) && (!lang.value || li.dataset.lang === lang.value) && words.every((w) => li._s.includes(w));
+      li.hidden = !ok;
+      if (ok) n++;
+    }
+    count.textContent = n === 1 ? '1 writer' : n + ' writers';
+    empty.hidden = n !== 0;
+    const p = new URLSearchParams();
+    if (q.value) p.set('q', q.value);
+    if (era.value) p.set('era', era.value);
+    if (lang.value) p.set('lang', lang.value);
+    if (sort.value !== 'az') p.set('sort', sort.value);
+    history.replaceState(null, '', p.toString() ? '?' + p : location.pathname);
+  }
+  function order() {
+    const by = sort.value === 'time' ? (a, b) => a.dataset.born - b.dataset.born : (a, b) => a.dataset.id.localeCompare(b.dataset.id);
+    items.slice().sort(by).forEach((li) => list.appendChild(li));
+  }
+  q.addEventListener('input', apply);
+  era.addEventListener('change', apply);
+  lang.addEventListener('change', apply);
+  sort.addEventListener('change', () => { order(); apply(); });
+  order();
+  apply();
+</script>

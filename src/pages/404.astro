@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+---
+<Base title="Page not found" description="This page is not in the atlas.">
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <span class="ghost" aria-hidden="true">404</span>
+    <div class="wrap hero-in" style="min-height:62vh;justify-content:center">
+      <p class="eyebrow"><b>Off the map</b></p>
+      <h1 class="display h1">This page is not in the atlas</h1>
+      <p class="lead">The address may be mistyped, or the writer may not have been added yet.</p>
+      <div class="home-cta">
+        <a class="btn btn--solid" href="/writers/">Search all writers <Arrow /></a>
+        <a class="btn btn--ghost" href="/">Back to the start</a>
+      </div>
+    </div>
+  </section>
+</Base>

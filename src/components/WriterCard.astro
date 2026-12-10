@@ -1,0 +1,17 @@
+---
+import { ERA, LANGUAGE } from '../data/index.js';
+const { w, show = 'role' } = Astro.props;
+const era = ERA[w.era];
+const lang = LANGUAGE[w.lang];
+---
+<a class="wcard" href={`/writers/${w.id}/`} style={`--era:${era.color}`}>
+  <span class="wcard-native" lang={lang.code} dir="auto">{w.native}</span>
+  <span class="wcard-name">{w.name}</span>
+  <span class="wcard-meta">
+    <span>{w.years}</span>
+    {show === 'era' && <span>· {era.name}</span>}
+    {show === 'lang' && <span>· {lang.name}</span>}
+    {show === 'role' && w.roles[0] && <span>· {w.roles[0]}</span>}
+  </span>
+  <span class="wcard-intro">{w.intro}</span>
+</a>

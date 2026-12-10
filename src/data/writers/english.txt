@@ -1,0 +1,519 @@
+# English
+
+== chaucer
+name: Geoffrey Chaucer
+native: Geoffrey Chaucer
+span: ~1343 1400
+place: London, England > London, England
+nation: English
+era: medieval
+as: Poet
+intro: The father of English poetry, who wrote down a whole society on a pilgrimage to Canterbury.
+bio: Chaucer was a wine merchant's son who served as a courtier, diplomat and customs official. He travelled to Italy and read Dante and Boccaccio. // The Canterbury Tales, left unfinished, has pilgrims of every class telling stories to pass the road. He chose to write in English at a time when French and Latin were the languages of prestige.
+events: 1360 Captured in France and ransomed | 1374 Becomes controller of customs | c.1387 Begins The Canterbury Tales
+works: The Canterbury Tales (c. 1387) :: Pilgrims trade stories on the road | Troilus and Criseyde (c. 1385) :: A tragic love story set in Troy | The Book of the Duchess (c. 1370) :: A dream-poem of grief
+start: The Miller's Tale :: Bawdy, clever and very funny.
+themes: Society, Hypocrisy, Love, Storytelling
+style: Lively, humane verse with sly irony.
+world: Plague, the Peasants' Revolt and a changing English language.
+legacy: He made English a literary language.
+after: dante, boccaccio
+before: shakespeare, milton
+fact: He is the first poet buried in what became Poets' Corner at Westminster Abbey.
+
+== marlowe
+name: Christopher Marlowe
+native: Christopher Marlowe
+span: 1564 1593
+place: Canterbury, England > Deptford, England
+nation: English
+era: renaissance
+as: Playwright, poet
+intro: Shakespeare's brilliant rival, killed in a tavern at twenty-nine.
+bio: A shoemaker's son from Canterbury, Marlowe studied at Cambridge on a scholarship and worked, it seems, as a government spy. // His plays brought "mighty line" blank verse and overreaching heroes to the stage. He was stabbed to death in a dispute over a bill, under circumstances still debated.
+events: 1587 Tamburlaine the Great is a hit | 1592 Doctor Faustus performed | 1593 Killed at Deptford
+works: Doctor Faustus (c. 1592) :: A scholar sells his soul for knowledge | Tamburlaine (1587) :: A shepherd conquers the world | The Jew of Malta (c. 1590) :: A revenge comedy of greed | Edward II (c. 1592) :: A king undone by his favourite
+start: Doctor Faustus :: Short, vivid and chilling.
+themes: Ambition, Damnation, Power, Desire
+style: Thundering blank verse.
+world: Elizabethan London, with its spies and its new theatres.
+legacy: He shaped the English stage before Shakespeare.
+after: ovid
+before: shakespeare, goethe
+
+== shakespeare
+name: William Shakespeare
+native: William Shakespeare
+span: 1564 1616
+place: Stratford-upon-Avon, England > Stratford-upon-Avon, England
+nation: English
+era: renaissance
+as: Playwright, poet
+intro: The most performed playwright in history, and the poet of every human feeling.
+bio: Shakespeare left Stratford for London, became an actor and shareholder in the Lord Chamberlain's Men, and wrote about thirty-nine plays, as well as 154 sonnets. // He wrote comedies, histories, tragedies and late romances, and made hundreds of new words and phrases part of English. He retired to Stratford a wealthy man.
+events: 1592 First recorded as a London playwright | 1599 The Globe theatre opens | 1603 The company becomes the King's Men | 1611 Writes The Tempest
+works: Hamlet (c. 1600) :: A prince delays his revenge | King Lear (c. 1605) :: A king divides his kingdom | Macbeth (c. 1606) :: Ambition and murder | A Midsummer Night's Dream (c. 1595) :: Lovers and fairies in a wood | Sonnets (1609) :: 154 poems of love and time
+start: Macbeth :: The shortest tragedy, and the fastest.
+themes: Power, Love, Jealousy, Mortality, Identity
+style: Verse that moves from jokes to metaphysics in a line.
+world: Elizabethan and Jacobean London.
+legacy: Translated into more languages than any other secular writer.
+after: marlowe, ovid, montaigne, chaucer
+before: milton, goethe, dickens, hugo, pushkin, joyce
+fact: There is no proof he ever left England, yet his plays are set in Italy, Denmark, Egypt and Bohemia.
+quote: All the world's a stage. :: As You Like It
+
+== milton
+name: John Milton
+native: John Milton
+span: 1608 1674
+place: London, England > London, England
+nation: English
+era: enlightenment
+as: Poet, polemicist
+intro: The blind poet who retold the Fall of Man in an epic of heaven and hell.
+bio: Milton wrote for the Puritan side in the English Civil War and served Cromwell as Secretary for Foreign Tongues. His eyesight failed and he was completely blind by 1652. // After the monarchy returned, he was briefly imprisoned. In poverty, dictating to his daughters, he composed Paradise Lost.
+events: 1644 Publishes Areopagitica | 1652 Becomes totally blind | 1667 Publishes Paradise Lost
+works: Paradise Lost (1667) :: Satan's rebellion and the fall of Adam and Eve | Areopagitica (1644) :: A defence of free speech | Samson Agonistes (1671) :: A blind hero in captivity
+start: Paradise Lost, Books 1 and 2 :: Satan is the most magnetic speaker in the poem.
+themes: Freedom, Rebellion, Faith, Temptation
+style: Grand, Latinate blank verse in long sentences.
+world: Civil war, regicide and the Restoration.
+legacy: The great English epic.
+after: virgil, dante, shakespeare
+before: byron, blake
+fact: He sold the rights to Paradise Lost for £5, with another £5 promised if each print run sold out.
+
+== swift
+name: Jonathan Swift
+native: Jonathan Swift
+span: 1667 1745
+place: Dublin, Ireland > Dublin, Ireland
+nation: Anglo-Irish
+era: enlightenment
+as: Satirist
+intro: The angriest and funniest satirist in English.
+bio: Swift was a churchman who became Dean of St Patrick's in Dublin. He wrote against the English treatment of Ireland and against human folly in general. // Gulliver's Travels is both a children's classic and a bitter attack on pride. A Modest Proposal suggests, in a calm voice, that the Irish poor sell their children as food.
+events: 1713 Appointed Dean of St Patrick's | 1726 Gulliver's Travels is published | 1729 Publishes A Modest Proposal
+works: Gulliver's Travels (1726) :: Four voyages to strange lands | A Modest Proposal (1729) :: A horrifying economic solution | A Tale of a Tub (1704) :: A satire on religion | The Battle of the Books (1704) :: Ancients against moderns
+start: A Modest Proposal :: A masterclass in irony, in a few pages.
+themes: Folly, Pride, Politics, Cruelty
+style: Plain, deadpan prose with a very straight face.
+world: Georgian Ireland and England.
+legacy: "Swiftian" is a standard word for savage satire.
+after: rabelais, voltaire
+before: orwell, joyce, beckett
+
+== defoe
+name: Daniel Defoe
+native: Daniel Defoe
+span: ~1660 1731
+place: London, England > London, England
+nation: English
+era: enlightenment
+as: Novelist, journalist
+intro: The journalist who wrote the first great English novel, Robinson Crusoe.
+bio: Defoe was a merchant, pamphleteer and spy who went bankrupt and was pilloried for a satire. He turned to fiction in his late fifties. // Robinson Crusoe was an instant success. He followed it with Moll Flanders and an invented eyewitness account of the Great Plague.
+events: 1703 Stands in the pillory | 1719 Publishes Robinson Crusoe | 1722 Publishes Moll Flanders
+works: Robinson Crusoe (1719) :: A castaway builds a life alone | Moll Flanders (1722) :: A woman survives by her wits | A Journal of the Plague Year (1722) :: London in 1665
+start: Robinson Crusoe :: Still a gripping survival story.
+themes: Survival, Money, Work, Solitude
+style: Plain, factual prose that makes the incredible believable.
+world: Early commercial England.
+legacy: One of the founders of the English novel.
+before: dickens, coetzee
+
+== blake
+name: William Blake
+native: William Blake
+span: 1757 1827
+place: London, England > London, England
+nation: English
+era: romanticism
+as: Poet, painter, engraver
+intro: The visionary poet-artist who saw angels in trees and made his own books.
+bio: Blake was a London engraver who claimed to see visions from childhood. He printed his own poems with his own illustrations, in small editions, and died nearly unknown. // He rejected the rationalism of his time and the cruelty of early industry, and invented his own mythology.
+events: 1789 Songs of Innocence | 1794 Songs of Experience | 1803 Tried for sedition and acquitted
+works: Songs of Innocence and of Experience (1794) :: Two views of the same world | The Marriage of Heaven and Hell (1793) :: A defiant prose-and-verse manifesto | Jerusalem (1820) :: His final prophetic epic
+start: Songs of Experience :: Begin with "The Tyger".
+themes: Imagination, Innocence, Revolt, Spirit
+style: Simple songs hiding vast visions.
+world: London of the Industrial Revolution and the French Revolution.
+legacy: Admired by the Romantics, the Beats and rock poets alike.
+after: milton
+before: Allen Ginsberg, whitman
+fact: His poem "Jerusalem" became one of England's best-known hymns.
+
+== wordsworth
+name: William Wordsworth
+native: William Wordsworth
+span: 1770 1850
+place: Cockermouth, England > Rydal Mount, England
+nation: English
+era: romanticism
+as: Poet
+school: Romanticism
+intro: The poet of nature and memory who began the English Romantic movement.
+bio: Wordsworth grew up in the Lake District and spent his life near its hills. With Coleridge he published Lyrical Ballads in 1798, poems in the language of ordinary people. // He worked for decades on The Prelude, a long autobiographical poem, published after his death. He became Poet Laureate in 1843.
+events: 1798 Lyrical Ballads | 1799 Settles at Dove Cottage | 1843 Poet Laureate
+works: Lyrical Ballads (1798) :: With Coleridge, a new poetry | The Prelude (1850) :: The growth of a poet's mind | "Tintern Abbey" (1798) :: Nature and memory | "Daffodils" (1807) :: Remembered joy
+start: "Tintern Abbey" :: His essential poem.
+themes: Nature, Memory, Childhood, The ordinary
+style: Plain speech, quiet intensity.
+world: The Lake District and revolutionary Europe.
+legacy: He changed what poems could be about.
+after: milton, rousseau
+before: whitman, eliot
+
+== austen
+name: Jane Austen
+native: Jane Austen
+span: 1775 1817
+place: Steventon, England > Winchester, England
+nation: English
+era: romanticism
+as: Novelist
+intro: The comic novelist of marriage, money and manners, whose six novels are still adored.
+bio: Austen was a clergyman's daughter who wrote at a small table in the family sitting room and published anonymously, "By a Lady". // Her novels tell of young women finding husbands, but under the comedy lies a sharp study of money and class. She died at forty-one, having published four books.
+events: 1811 Sense and Sensibility | 1813 Pride and Prejudice | 1817 Dies; Persuasion published after her death
+works: Pride and Prejudice (1813) :: Elizabeth Bennet and Mr Darcy | Emma (1815) :: A matchmaker who misreads everyone | Persuasion (1817) :: A second chance at love | Sense and Sensibility (1811) :: Two sisters, two ways of loving
+start: Pride and Prejudice :: The perfect first Austen.
+themes: Marriage, Class, Self-knowledge, Irony
+style: Elegant, ironic, almost mathematically balanced.
+world: The English gentry during the Napoleonic wars.
+legacy: Among the best-loved novelists in the language.
+before: woolf, tolstoy
+fact: She earned her family only a few hundred pounds from her books while alive.
+
+== byron
+name: Lord Byron
+native: George Gordon Byron
+span: 1788 1824
+place: London, England > Missolonghi, Greece
+nation: English
+era: romanticism
+as: Poet
+school: Romanticism
+intro: The most famous poet of his time, and the original Romantic celebrity.
+bio: Byron became a lord at ten. His first great poem made him famous overnight, and his scandals made him more so. He left England for good in 1816. // He lived in Venice and Ravenna, wrote the comic epic Don Juan and joined the Greek war of independence. He died of fever at thirty-six at Missolonghi.
+events: 1812 Childe Harold's Pilgrimage makes him famous | 1816 Leaves England for ever | 1824 Dies in Greece
+works: Don Juan (1819) :: A comic epic of seduction and satire | Childe Harold's Pilgrimage (1812) :: A melancholy traveller | Manfred (1817) :: A tormented magician
+start: Don Juan :: Witty and cheerfully outrageous.
+themes: Freedom, Exile, Love, Cynicism
+style: Fluid, ironic and conversational.
+world: Regency England and revolutionary Europe.
+legacy: The "Byronic hero" influenced writers across Europe, Pushkin and Lermontov above all.
+after: milton, Pope
+before: pushkin, Mickiewicz
+fact: He swam the Hellespont in 1810 in imitation of the mythical Leander.
+
+== shelley
+name: Mary Shelley
+native: Mary Shelley
+span: 1797 1851
+place: London, England > London, England
+nation: English
+era: romanticism
+as: Novelist
+intro: She was nineteen when she imagined Frankenstein.
+bio: The daughter of the philosopher Mary Wollstonecraft and the radical William Godwin, she eloped with the poet Percy Shelley at sixteen. // During a wet summer by Lake Geneva in 1816, with Byron and Shelley, she conceived Frankenstein. She published it at twenty, and spent her later life editing Shelley's poems.
+events: 1814 Elopes with Percy Shelley | 1816 Conceives Frankenstein | 1818 Frankenstein published | 1822 Percy drowns
+works: Frankenstein (1818) :: A scientist creates a man and abandons him | The Last Man (1826) :: The end of humanity | Mathilda (written 1819) :: A dark novella of grief
+start: Frankenstein :: Not the film: a far sadder and more thoughtful book.
+themes: Creation, Responsibility, Loneliness, Science
+style: Gothic and philosophical.
+world: The age of Romanticism and early science.
+legacy: Often called the first science-fiction novel.
+after: milton, byron
+
+== keats
+name: John Keats
+native: John Keats
+span: 1795 1821
+place: London, England > Rome, Italy
+nation: English
+era: romanticism
+as: Poet
+school: Romanticism
+intro: A poet of beauty who wrote his greatest poems in a single year and died at twenty-five.
+bio: Keats trained as a surgeon, then gave it up for poetry. He nursed his brother through tuberculosis, caught it himself and went to Italy for his health. // In 1819 he wrote the great odes. Critics were cruel, but within decades he became one of the most loved poets in English.
+events: 1816 Leaves medicine for poetry | 1819 Writes the great odes | 1821 Dies in Rome
+works: Ode to a Nightingale (1819) :: Escape into song | Ode on a Grecian Urn (1819) :: Art that outlasts life | To Autumn (1819) :: A perfect season poem | Endymion (1818) :: A long poem of love
+start: To Autumn :: Twenty-three lines of perfection.
+themes: Beauty, Death, Art, Sensation
+style: Rich, sensuous and exact.
+world: The London of his friends and his illness.
+legacy: His letters are among the best ever written by a poet.
+after: shakespeare, milton
+before: eliot, borges
+fact: His grave in Rome reads "Here lies one whose name was writ in water."
+
+== bronte
+name: Emily Brontë
+native: Emily Brontë
+span: 1818 1848
+place: Thornton, England > Haworth, England
+nation: English
+era: realism
+as: Novelist, poet
+intro: The reclusive parson's daughter who wrote Wuthering Heights.
+bio: Emily grew up on the Yorkshire moors with her sisters Charlotte and Anne and her brother Branwell. They wrote stories from childhood. // Wuthering Heights, her only novel, appeared in 1847 under the name "Ellis Bell". It baffled reviewers. She died a year later of tuberculosis, aged thirty.
+events: 1846 The sisters publish poems under male pen names | 1847 Wuthering Heights | 1848 Dies at Haworth
+works: Wuthering Heights (1847) :: A love and hatred that lasts generations | Poems (1846) :: Wild, mystical verse
+start: Wuthering Heights :: Unlike any other Victorian novel.
+themes: Passion, Revenge, Nature, Class
+style: Savage, poetic and strangely structured.
+world: The Yorkshire moors.
+legacy: Among the most loved and imitated novels in English.
+after: byron
+fact: The three sisters used the names Currer, Ellis and Acton Bell to hide that they were women.
+
+== dickens
+name: Charles Dickens
+native: Charles Dickens
+span: 1812 1870
+place: Portsmouth, England > Higham, England
+nation: English
+era: realism
+as: Novelist
+intro: The great novelist of Victorian London, of orphans, debtors and unforgettable characters.
+bio: When Dickens was twelve his father was jailed for debt and the boy was sent to work in a boot-blacking factory. He never forgot it. // He became a court reporter, then a serial novelist so popular that crowds waited at the docks for the next instalment. He also gave public readings that exhausted him.
+events: 1824 Works at Warren's Blacking | 1836 The Pickwick Papers | 1843 A Christmas Carol | 1870 Dies leaving Edwin Drood unfinished
+works: Great Expectations (1861) :: An orphan and his mysterious fortune | Oliver Twist (1838) :: A workhouse boy among thieves | A Tale of Two Cities (1859) :: London and Paris in revolution | Bleak House (1853) :: A lawsuit that devours lives | David Copperfield (1850) :: His favourite child
+start: Great Expectations :: His tightest and most haunting novel.
+themes: Poverty, Justice, Childhood, Ambition
+style: Exuberant comedy and Gothic gloom, with outsized characters.
+world: Industrial Britain.
+legacy: Among the best-known authors in English.
+after: defoe, shakespeare, cervantes
+before: dostoevsky, kafka
+fact: He wrote A Christmas Carol in six weeks.
+
+== eliot-g
+name: George Eliot
+native: Mary Ann Evans
+span: 1819 1880
+place: Warwickshire, England > London, England
+nation: English
+era: realism
+as: Novelist
+intro: The novelist who showed that ordinary lives are worth a masterpiece.
+bio: Mary Ann Evans translated German philosophy and edited a journal before turning to fiction at thirty-seven. She took a man's name to be taken seriously. // She lived openly with the critic G. H. Lewes, which cost her friends. Middlemarch, her masterpiece, tracks a whole provincial town.
+events: 1854 Begins to live with G. H. Lewes | 1859 Adam Bede | 1871 Middlemarch
+works: Middlemarch (1871) :: A town and its marriages and ambitions | The Mill on the Floss (1860) :: A brother and sister | Silas Marner (1861) :: A miser redeemed by a child | Daniel Deronda (1876) :: Identity and Jewish life
+start: Silas Marner :: Short and moving.
+themes: Moral choice, Sympathy, Provincial life, Ambition
+style: Wise, analytical and compassionate.
+world: Mid-Victorian England.
+legacy: Virginia Woolf called Middlemarch one of the few English novels written for grown-up people.
+after: austen
+before: woolf, tolstoy
+
+== hardy
+name: Thomas Hardy
+native: Thomas Hardy
+span: 1840 1928
+place: Dorset, England > Dorchester, England
+nation: English
+era: realism
+as: Novelist, poet
+intro: The novelist of cruel fate in rural Wessex, who spent his old age as a poet.
+bio: A stonemason's son and trained architect, Hardy wrote eleven novels set in a half-imaginary Wessex. The harsh reception of Jude the Obscure in 1895 made him give up fiction. // He then wrote nearly a thousand poems, many about his first wife Emma after her death.
+events: 1874 Far from the Madding Crowd | 1891 Tess of the d'Urbervilles | 1895 Jude the Obscure | 1898 First book of poems
+works: Tess of the d'Urbervilles (1891) :: A pure woman destroyed by society | Jude the Obscure (1895) :: A stonemason's dream of study | The Mayor of Casterbridge (1886) :: A man's rise and fall | Poems of 1912-13 (1914) :: Grief for his wife
+start: Tess of the d'Urbervilles :: A bleak and beautiful novel.
+themes: Fate, Class, Love, Time
+style: Plain, strong and ironic, with an architect's eye.
+world: The disappearing English countryside.
+legacy: A bridge from Victorian fiction to modern poetry.
+after: wordsworth, shakespeare
+before: Philip Larkin, lawrence
+
+== wilde
+name: Oscar Wilde
+native: Oscar Wilde
+span: 1854 1900
+place: Dublin, Ireland > Paris, France
+nation: Irish
+era: realism
+as: Playwright, poet, novelist
+school: Aestheticism
+intro: The wittiest man in England, brought down by the law.
+bio: Wilde studied at Dublin and Oxford, then conquered London with epigrams and flamboyance. In the early 1890s he wrote his novel and his comedies. // In 1895 he was convicted of "gross indecency" for his relationships with men and sentenced to two years of hard labour. He left prison broken and died in Paris at forty-six.
+events: 1890 The Picture of Dorian Gray | 1895 The Importance of Being Earnest; convicted | 1897 Released and goes to France
+works: The Importance of Being Earnest (1895) :: A perfect farce | The Picture of Dorian Gray (1890) :: A portrait that ages instead of its owner | De Profundis (1905) :: A letter from prison | The Ballad of Reading Gaol (1898) :: A poem on an execution
+start: The Importance of Being Earnest :: Dazzling, and quick.
+themes: Beauty, Hypocrisy, Freedom, Society
+style: Paradox and epigram.
+world: Victorian London and its double standards.
+legacy: A symbol of artistic freedom and of the cost of intolerance.
+after: shakespeare, moliere
+before: Noël Coward, Joe Orton
+quote: I can resist everything except temptation. :: Lady Windermere's Fan
+
+== yeats
+name: W. B. Yeats
+native: William Butler Yeats
+span: 1865 1939
+place: Dublin, Ireland > Roquebrune, France
+nation: Irish
+era: modernism
+as: Poet, playwright
+intro: Ireland's great poet, who kept remaking himself and his verse.
+bio: Yeats began as a dreamy poet of Irish myth and fairies. He co-founded the Abbey Theatre and sat in the Irish Senate. // After the 1916 Easter Rising and the civil war his poems grew hard, angry and tragic, and he is often called the greatest poet of the twentieth century in English.
+events: 1899 Helps found the Irish Literary Theatre | 1916 Easter Rising; writes the poem about it | 1923 Nobel Prize | 1928 The Tower
+works: The Tower (1928) :: Old age and the Irish crisis | "The Second Coming" (1919) :: The centre cannot hold | "Easter, 1916" (1916) :: A terrible beauty | "Sailing to Byzantium" (1928) :: Art against ageing
+start: "The Wild Swans at Coole" :: Gentle but haunting.
+themes: Ireland, Ageing, Myth, History
+style: From misty romance to hard, public speech.
+world: The Irish revolution.
+legacy: Heaney, Eliot and many others owed him much.
+after: blake, wordsworth
+before: Seamus Heaney, joyce, eliot
+prize: Nobel Prize in Literature, 1923
+
+== conrad
+name: Joseph Conrad
+native: Józef Teodor Konrad Korzeniowski
+span: 1857 1924
+place: Berdychiv, Ukraine > Bishopsbourne, England
+nation: Polish-British
+era: modernism
+as: Novelist
+intro: The Polish sailor who became a master of English fiction.
+bio: Conrad's parents died after being exiled by the Russians. At sixteen he went to sea in the French and then the British merchant navy and learned English at twenty-one. // His stories of the sea and colonies, told by unreliable narrators, anticipated modernism. Heart of Darkness comes from his 1890 journey up the Congo.
+events: 1874 Goes to sea | 1890 Travels to the Congo | 1899 Heart of Darkness | 1904 Nostromo
+works: Heart of Darkness (1899) :: A journey up the Congo to Kurtz | Lord Jim (1900) :: A man haunted by one act of cowardice | Nostromo (1904) :: A silver mine and a revolution | The Secret Agent (1907) :: A London anarchist plot
+start: Heart of Darkness :: Short and unforgettable.
+themes: Imperialism, Guilt, Isolation, Honour
+style: Layered narration and heavy atmosphere.
+world: The sea routes and colonies of European empires.
+legacy: His influence runs through Faulkner, Achebe and Coetzee.
+after: dostoevsky, flaubert
+before: faulkner, achebe, coetzee
+
+== joyce
+name: James Joyce
+native: James Joyce
+span: 1882 1941
+place: Dublin, Ireland > Zürich, Switzerland
+nation: Irish
+era: modernism
+as: Novelist
+school: Modernism
+intro: The writer who reinvented the novel in Ulysses, one day in Dublin.
+bio: Joyce left Ireland at twenty-two and lived in Trieste, Zürich and Paris, nearly blind and often poor, always writing about Dublin. // Ulysses (1922) follows an ordinary day, 16 June 1904, in parallel with Homer's Odyssey. Finnegans Wake, his last book, is written in a dream language of its own.
+events: 1904 Leaves Dublin with Nora Barnacle | 1914 Dubliners | 1922 Ulysses published in Paris | 1939 Finnegans Wake
+works: Ulysses (1922) :: One day in Dublin, one great epic | Dubliners (1914) :: Fifteen stories of paralysed lives | A Portrait of the Artist as a Young Man (1916) :: A writer's making | Finnegans Wake (1939) :: A book of the night
+start: Dubliners :: Finish with "The Dead".
+themes: Memory, Exile, The ordinary, Language
+style: Stream of consciousness and linguistic play.
+world: Dublin and the cities of exile.
+legacy: His pattern of mythic structure and inner monologue changed fiction.
+after: homer, dante, flaubert, shakespeare, Ibsen
+before: beckett, woolf, borges
+fact: Bloomsday, 16 June, is celebrated every year in Dublin.
+
+== woolf
+name: Virginia Woolf
+native: Virginia Woolf
+span: 1882 1941
+place: London, England > Rodmell, England
+nation: English
+era: modernism
+as: Novelist, essayist
+school: Modernism
+intro: The novelist who followed thought itself, and the essayist who asked for a room of one's own.
+bio: Woolf was at the heart of the Bloomsbury group. With her husband Leonard she founded the Hogarth Press, which published Eliot and Freud. // Her novels flow through the minds of characters in a single day or a long summer. She suffered from mental illness and drowned herself in 1941.
+events: 1917 Founds the Hogarth Press | 1925 Mrs Dalloway | 1927 To the Lighthouse | 1929 A Room of One's Own
+works: Mrs Dalloway (1925) :: One June day in London | To the Lighthouse (1927) :: A family, a summer house and time passing | Orlando (1928) :: A person who lives four centuries | A Room of One's Own (1929) :: Women need money and space to write
+start: Mrs Dalloway :: Short and shimmering.
+themes: Consciousness, Time, Gender, Death
+style: Flowing, poetic prose that follows the mind.
+world: Bloomsbury and the interwar years.
+legacy: A central modernist and a feminist classic.
+after: austen, proust, joyce, eliot-g
+before: Michael Cunningham, beauvoir
+
+== eliot
+name: T. S. Eliot
+native: Thomas Stearns Eliot
+span: 1888 1965
+place: St Louis, USA > London, England
+nation: American-British
+era: modernism
+as: Poet, critic, playwright
+school: Modernism
+intro: The poet of The Waste Land, who made modern poetry fragmentary and learned.
+bio: Eliot left Harvard for London. He worked in a bank and then a publishing house while he wrote. // The Waste Land (1922) mixes voices, languages and quotations into a portrait of a broken Europe. He turned to the Anglican church and wrote Four Quartets and verse plays.
+events: 1915 "The Love Song of J. Alfred Prufrock" | 1922 The Waste Land | 1943 Four Quartets | 1948 Nobel Prize
+works: The Waste Land (1922) :: A collage of a shattered civilisation | "The Love Song of J. Alfred Prufrock" (1915) :: An indecisive man | Four Quartets (1943) :: Time and eternity | Murder in the Cathedral (1935) :: Thomas Becket's martyrdom
+start: "The Love Song of J. Alfred Prufrock" :: A short, striking poem.
+themes: Fragmentation, Time, Faith, Tradition
+style: Allusion, collage and conversational verse.
+world: Post-war London.
+legacy: His poetry and criticism set the taste of an era.
+after: dante, baudelaire, shakespeare, Ezra Pound
+before: Seamus Heaney, Derek Walcott
+prize: Nobel Prize in Literature, 1948
+fact: Andrew Lloyd Webber's musical Cats is based on his children's poems.
+
+== lawrence
+name: D. H. Lawrence
+native: David Herbert Lawrence
+span: 1885 1930
+place: Eastwood, England > Vence, France
+nation: English
+era: modernism
+as: Novelist, poet
+intro: The miner's son who wrote about desire and nature, and was banned for it.
+bio: Lawrence was the son of a coal miner in Nottinghamshire. His books were suppressed for sexual frankness. During the war he and his German wife were suspected as spies. // He spent the rest of his life travelling, to Italy, Australia, New Mexico and Mexico, and died of tuberculosis in France at forty-four.
+events: 1913 Sons and Lovers | 1915 The Rainbow is banned | 1928 Lady Chatterley's Lover privately printed
+works: Sons and Lovers (1913) :: A boy and his mother | Women in Love (1920) :: Two couples and the modern age | Lady Chatterley's Lover (1928) :: A banned novel of class and love | Birds, Beasts and Flowers (1923) :: Poems of nature
+start: Sons and Lovers :: His most autobiographical novel.
+themes: Desire, Industrialism, Nature, Class
+style: Urgent, intense and rhythmic.
+world: Mining England and the places of his wandering.
+legacy: The 1960 trial over Lady Chatterley changed British censorship.
+after: whitman, hardy
+
+== orwell
+name: George Orwell
+native: Eric Arthur Blair
+span: 1903 1950
+place: Motihari, India > London, England
+nation: English
+era: postwar
+as: Novelist, essayist, journalist
+intro: The writer who warned the world about totalitarianism, in Animal Farm and Nineteen Eighty-Four.
+bio: Eric Blair served in the Burmese police, lived among the poor in Paris and London, and fought in the Spanish Civil War, where he was shot in the throat. // He wrote under a pen name, Orwell, and was also one of the best essayists in English, arguing for plain language. Nineteen Eighty-Four was finished as he was dying of tuberculosis.
+events: 1936 Fights in Spain | 1945 Animal Farm | 1949 Nineteen Eighty-Four
+works: Nineteen Eighty-Four (1949) :: Big Brother, thoughtcrime and Newspeak | Animal Farm (1945) :: A fable of revolution betrayed | Homage to Catalonia (1938) :: His war in Spain | Down and Out in Paris and London (1933) :: Poverty first-hand
+start: Animal Farm :: A short and sharp fable.
+themes: Totalitarianism, Truth, Language, Class
+style: Plain, direct and moral.
+world: The age of fascism and communism.
+legacy: Words like "Orwellian" and "Big Brother" are now common.
+after: swift, zamyatin, dickens
+before: Margaret Atwood, Ray Bradbury
+quote: In a time of universal deceit, telling the truth is a revolutionary act. :: Attributed, probably not his
+
+== tolkien
+name: J. R. R. Tolkien
+native: John Ronald Reuel Tolkien
+span: 1892 1973
+place: Bloemfontein, South Africa > Bournemouth, England
+nation: English
+era: postwar
+as: Novelist, philologist
+intro: The Oxford professor who built a whole world, Middle-earth, from languages up.
+bio: Tolkien lost his parents young, fought at the Somme and became a professor of Old English at Oxford. He first invented languages, then the history of the peoples who would speak them. // The Hobbit began as a bedtime story for his children. The Lord of the Rings took twelve years and became the foundation of modern fantasy.
+events: 1916 Fights at the Somme | 1937 The Hobbit | 1954 The Lord of the Rings begins to appear
+works: The Lord of the Rings (1954) :: The quest to destroy the Ring | The Hobbit (1937) :: Bilbo's unexpected adventure | The Silmarillion (1977) :: The myths of Middle-earth
+start: The Hobbit :: A light and welcoming entrance.
+themes: Courage, Loss, Power, Friendship
+style: Epic and mythic, rooted in Old English and Norse verse.
+world: Oxford and the world wars.
+legacy: Almost every fantasy epic since owes him.
+after: chretien
+before: Ursula K. Le Guin

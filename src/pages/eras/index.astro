@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import EraCard from '../../components/EraCard.astro';
+import { ERAS, writers } from '../../data/index.js';
+---
+<Base title="The nine eras" description="World literature in nine eras, from the ancient world to the present day.">
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <span class="ghost" aria-hidden="true">IX</span>
+    <div class="wrap hero-in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Eras</span></nav>
+      <p class="eyebrow"><b>Path one</b></p>
+      <h1 class="display h1">Nine eras</h1>
+      <p class="lead">From the first epics to the novels of this decade. The eras overlap at the edges, because history does not change on a single day.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap era-grid">
+      {ERAS.map((e) => <div class="reveal"><EraCard era={e} /></div>)}
+    </div>
+  </section>
+</Base>

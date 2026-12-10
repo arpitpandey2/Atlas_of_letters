@@ -1,0 +1,283 @@
+# German
+
+== goethe
+name: Johann Wolfgang von Goethe
+native: Johann Wolfgang von Goethe
+span: 1749 1832
+place: Frankfurt, Germany > Weimar, Germany
+nation: German
+era: romanticism
+as: Poet, playwright, novelist, scientist
+intro: Germany's greatest writer, who also found time to study plants, rocks and colour.
+bio: Goethe became famous at twenty-five with The Sorrows of Young Werther. He moved to Weimar as a court official and stayed for fifty years. // He worked on Faust for sixty years. He also made discoveries in botany and anatomy and wrote a theory of colours.
+events: 1774 The Sorrows of Young Werther | 1786 Travels to Italy | 1808 Faust, Part One | 1832 Faust, Part Two published after his death
+works: Faust (1808) :: A scholar sells his soul to the devil | The Sorrows of Young Werther (1774) :: A young man dies for love | Wilhelm Meister's Apprenticeship (1796) :: A young man's education | Italian Journey (1816) :: His travels
+start: Faust, Part One :: Written over decades, and worth the wait.
+themes: Striving, Nature, Love, Knowledge
+style: From storm and stress to serene classicism.
+world: Weimar and the German Enlightenment.
+legacy: The central figure of German literature.
+after: shakespeare, rousseau, dante
+before: nietzsche, thomas-mann, pushkin, schiller
+fact: Werther was so popular that it was blamed for a wave of copycat suicides.
+
+== schiller
+name: Friedrich Schiller
+native: Friedrich Schiller
+span: 1759 1805
+place: Marbach, Germany > Weimar, Germany
+nation: German
+era: romanticism
+as: Playwright, poet, historian
+intro: The poet of freedom, author of the "Ode to Joy".
+bio: Schiller trained as an army doctor and fled his duke to write The Robbers. He became a professor of history, then a playwright in Weimar, and Goethe's friend and rival. // His plays champion human freedom. His "Ode to Joy" is sung in Beethoven's Ninth Symphony.
+events: 1782 The Robbers | 1785 "Ode to Joy" | 1794 Begins friendship with Goethe | 1804 William Tell
+works: The Robbers (1781) :: A rebel son | William Tell (1804) :: A Swiss archer against a tyrant | Don Carlos (1787) :: Freedom against a king | "Ode to Joy" (1785) :: A hymn to brotherhood
+start: William Tell :: A fast and stirring play.
+themes: Freedom, Duty, Tyranny, Idealism
+style: Passionate and rhetorical.
+world: Weimar classicism.
+legacy: Beloved national poet; Beethoven set his ode.
+after: shakespeare, rousseau
+before: hugo, pushkin
+
+== hoffmann
+name: E. T. A. Hoffmann
+native: Ernst Theodor Amadeus Hoffmann
+span: 1776 1822
+place: Königsberg, Germany > Berlin, Germany
+nation: German
+era: romanticism
+as: Writer, composer, jurist
+intro: The master of the uncanny, whose tales gave us The Nutcracker.
+bio: Hoffmann was a Prussian judge by day and a writer, composer and caricaturist by night. His tales are full of automata, doubles and madness. // He is the author of "Nutcracker and Mouse King", the basis of Tchaikovsky's ballet.
+events: 1814 Fantasy Pieces | 1816 "The Sandman" | 1816 "The Nutcracker"
+works: "The Sandman" (1816) :: A man and a mechanical girl | The Devil's Elixirs (1815) :: A monk's double | Tomcat Murr (1819) :: A cat's autobiography | "Nutcracker and Mouse King" (1816) :: A child's dream
+start: "The Sandman" :: Short and chilling.
+themes: The uncanny, Madness, Art, Doubles
+style: Fantastic and ironic.
+world: Prussia.
+legacy: Inspired Freud's essay on the uncanny.
+before: gogol, poe, dostoevsky
+
+== heine
+name: Heinrich Heine
+native: Heinrich Heine
+span: 1797 1856
+place: Düsseldorf, Germany > Paris, France
+nation: German
+era: romanticism
+as: Poet, journalist
+intro: The ironic poet of love songs and political exile.
+bio: Heine was born Jewish and converted to Christianity for his career, a step he regretted. His poems were set by Schumann and Schubert. // His radical writings were banned in Germany and he moved to Paris in 1831. He spent his last eight years in what he called his "mattress grave".
+events: 1827 Book of Songs | 1831 Moves to Paris | 1844 Germany: A Winter's Tale
+works: Book of Songs (1827) :: Love lyrics | Germany: A Winter's Tale (1844) :: A satirical journey | The Romantic School (1836) :: A critical essay
+start: Book of Songs :: Simple lyrics with a sting.
+themes: Love, Irony, Exile, Politics
+style: Simple songs with an ironic twist.
+world: Restoration Germany and Paris.
+legacy: Loved and sung across Europe.
+after: goethe, byron
+before: nietzsche
+
+== kleist
+name: Heinrich von Kleist
+native: Heinrich von Kleist
+span: 1777 1811
+place: Frankfurt an der Oder, Germany > Berlin, Germany
+nation: German
+era: romanticism
+as: Playwright, storyteller
+intro: A wild, tormented writer of tight, shocking tales.
+bio: Kleist left the army to study, and found little peace. He wrote plays, stories and a famous essay on puppets. // Unrecognised and in despair, he killed himself on the shore of the Wannsee at thirty-four.
+events: 1808 Penthesilea | 1810 Michael Kohlhaas | 1811 Takes his own life
+works: Michael Kohlhaas (1810) :: A horse dealer seeks justice | The Marquise of O (1808) :: A mystery pregnancy | The Prince of Homburg (1811) :: Duty and fear | On the Marionette Theatre (1810) :: Grace and consciousness
+start: Michael Kohlhaas :: A gripping tale of justice gone wrong.
+themes: Justice, Violence, Fate, Grace
+style: Long, tense sentences.
+world: Prussia under Napoleon.
+legacy: Kafka loved him.
+before: kafka
+
+== buchner
+name: Georg Büchner
+native: Georg Büchner
+span: 1813 1837
+place: Goddelau, Germany > Zürich, Switzerland
+nation: German
+era: romanticism
+as: Playwright, revolutionary
+intro: A revolutionary dead at twenty-three, whose few works launched modern drama.
+bio: Büchner was a medical student who wrote a pamphlet urging peasants to revolt. He fled Germany, became a lecturer in Zürich and died of typhus. // His unfinished play Woyzeck, about a poor soldier driven to murder, was found among his papers and became one of the most influential plays in German.
+events: 1834 The Hessian Courier | 1835 Danton's Death | 1837 Dies of typhus
+works: Woyzeck (1837) :: A poor soldier is driven mad | Danton's Death (1835) :: Revolution devours its own | Lenz (1839) :: A poet's breakdown | Leonce and Lena (1836) :: A comedy
+start: Woyzeck :: Brief, fragmentary and powerful.
+themes: Poverty, Revolution, Madness, Fate
+style: Fragmentary and modern.
+world: Germany before 1848.
+legacy: A father of modern drama.
+after: shakespeare
+before: kafka, brecht
+
+== nietzsche
+name: Friedrich Nietzsche
+native: Friedrich Nietzsche
+span: 1844 1900
+place: Röcken, Germany > Weimar, Germany
+nation: German
+era: realism
+as: Philosopher
+intro: The philosopher who declared that God is dead and asked what we must make of ourselves.
+bio: Nietzsche became a professor of classics at twenty-four but resigned because of ill health. He wandered through Switzerland and Italy writing short, fierce books. // In 1889 he collapsed in Turin and never recovered his mind. His sister later distorted his work to suit the Nazis, a misuse he would have despised.
+events: 1872 The Birth of Tragedy | 1883 Thus Spoke Zarathustra | 1889 Mental collapse
+works: Thus Spoke Zarathustra (1883) :: A prophet comes down the mountain | Beyond Good and Evil (1886) :: A critique of moral certainty | On the Genealogy of Morals (1887) :: Where our values come from | The Birth of Tragedy (1872) :: Apollo and Dionysus
+start: Beyond Good and Evil :: Short sections that bite.
+themes: Will, Values, Self-overcoming, Art
+style: Aphorisms and fireworks.
+world: Bismarck's Germany.
+legacy: Shaped existentialism and modern thought.
+after: goethe, heine
+before: thomas-mann, rilke, kafka, camus, sartre, foucault
+quote: What does not kill me makes me stronger. :: Twilight of the Idols
+
+== rilke
+name: Rainer Maria Rilke
+native: Rainer Maria Rilke
+span: 1875 1926
+place: Prague, Czech Republic > Val-Mont, Switzerland
+nation: Austrian
+era: modernism
+as: Poet
+intro: The poet of solitude and angels, whose Letters to a Young Poet still guide writers.
+bio: Rilke grew up in Prague. He travelled across Europe, served for a time as Rodin's secretary and wrote about things, animals and angels. // After a decade of silence during and after the First World War, he completed the Duino Elegies and the Sonnets to Orpheus in a few weeks in 1922.
+events: 1902 Becomes Rodin's secretary | 1910 The Notebooks of Malte Laurids Brigge | 1922 Duino Elegies completed
+works: Duino Elegies (1923) :: Ten meditations on angels and loss | Sonnets to Orpheus (1923) :: Fifty-five sonnets | Letters to a Young Poet (1929) :: Ten letters | The Notebooks of Malte Laurids Brigge (1910) :: A poet in Paris
+start: Letters to a Young Poet :: Short, warm and wise.
+themes: Solitude, Death, Beauty, Transformation
+style: Intense, musical, precise.
+world: Prague, Paris, Switzerland.
+legacy: One of the most-read poets of the twentieth century.
+after: goethe, nietzsche, baudelaire
+before: celan, paz
+
+== kafka
+name: Franz Kafka
+native: Franz Kafka
+span: 1883 1924
+place: Prague, Czech Republic > Kierling, Austria
+nation: Czech-Jewish, German-language
+era: modernism
+as: Novelist, short story writer
+intro: The insurance clerk whose nightmares of bureaucracy gave us the word "Kafkaesque".
+bio: Kafka worked in an insurance office and wrote at night. He published little, burned some of his work, and asked his friend Max Brod to burn the rest. // Brod refused. The Trial, The Castle and Amerika were all published after his death from tuberculosis at forty.
+events: 1912 Writes "The Judgment" in one night | 1915 The Metamorphosis | 1924 Dies of tuberculosis
+works: The Metamorphosis (1915) :: A man wakes up as an insect | The Trial (1925) :: A man arrested for no reason | The Castle (1926) :: A surveyor can never reach the Castle | A Hunger Artist (1922) :: A performer starves
+start: The Metamorphosis :: Short and absolutely unforgettable.
+themes: Alienation, Authority, Guilt, Bureaucracy
+style: Plain, clear and calm in describing the absurd.
+world: Habsburg Prague.
+legacy: His influence is universal.
+after: kleist, dostoevsky, flaubert, nietzsche
+before: camus, borges, sartre, murakami, garcia-marquez
+fact: He instructed Max Brod to burn all his manuscripts after his death.
+
+== thomas-mann
+name: Thomas Mann
+native: Thomas Mann
+span: 1875 1955
+place: Lübeck, Germany > Zürich, Switzerland
+nation: German
+era: modernism
+as: Novelist
+intro: The novelist of bourgeois Europe in decline and the great ironist of German letters.
+bio: Mann was born into a family of merchants in Lübeck. Buddenbrooks, his first novel, made him famous at twenty-six. // He opposed the Nazis and went into exile in Switzerland and then California. His Doctor Faustus is a response to Germany's catastrophe.
+events: 1901 Buddenbrooks | 1924 The Magic Mountain | 1929 Nobel Prize | 1933 Goes into exile
+works: The Magic Mountain (1924) :: Seven years in a Swiss sanatorium | Buddenbrooks (1901) :: A merchant family declines | Death in Venice (1912) :: A writer's fatal obsession | Doctor Faustus (1947) :: A composer sells his soul
+start: Death in Venice :: A short, elegant novella.
+themes: Decay, Art, Illness, Time
+style: Ironic, formal, intellectual.
+world: Germany from empire to Nazism.
+legacy: A giant of twentieth-century fiction.
+after: goethe, nietzsche, tolstoy
+before: hesse, Günter Grass
+prize: Nobel Prize in Literature, 1929
+
+== hesse
+name: Hermann Hesse
+native: Hermann Hesse
+span: 1877 1962
+place: Calw, Germany > Montagnola, Switzerland
+nation: German-Swiss
+era: modernism
+as: Novelist, poet
+intro: The seeker's novelist, beloved by students around the world.
+bio: Hesse rejected school and a pious upbringing. He moved to Switzerland, studied Indian and Chinese thought and wrote of spiritual search. // He won the Nobel Prize in 1946. He became a counterculture hero in the 1960s.
+events: 1919 Demian | 1922 Siddhartha | 1927 Steppenwolf | 1946 Nobel Prize
+works: Siddhartha (1922) :: A young man seeks enlightenment in India | Steppenwolf (1927) :: A man split in two | The Glass Bead Game (1943) :: A future intellectual order | Demian (1919) :: A boy's growth
+start: Siddhartha :: Short and luminous.
+themes: Self-discovery, Spirit, Solitude, East and West
+style: Clear and lyrical.
+world: Germany and Switzerland.
+legacy: Widely read by young people worldwide.
+after: goethe, nietzsche
+before: Paulo Coelho
+prize: Nobel Prize in Literature, 1946
+
+== brecht
+name: Bertolt Brecht
+native: Bertolt Brecht
+span: 1898 1956
+place: Augsburg, Germany > East Berlin, Germany
+nation: German
+era: modernism
+as: Playwright, poet, director
+intro: The playwright who wanted audiences to think, not weep.
+bio: Brecht was a medical orderly in the First World War, a Marxist and a Berlin star in the 1920s. He fled the Nazis in 1933 and lived in Scandinavia and California. // In 1949 he founded the Berliner Ensemble in East Berlin. His "epic theatre" reminds the audience they are watching a play.
+events: 1928 The Threepenny Opera | 1933 Flees Germany | 1941 Mother Courage | 1949 Berliner Ensemble
+works: Mother Courage and Her Children (1939) :: A trader profits from war | The Threepenny Opera (1928) :: A beggar's opera | The Life of Galileo (1943) :: Truth and the Church | The Caucasian Chalk Circle (1944) :: A judge decides who is a mother
+start: Mother Courage and Her Children :: A great anti-war play.
+themes: Capitalism, War, Justice, Alienation
+style: Sharp, plain and ironic.
+world: Weimar Germany, exile and the divided Germany.
+legacy: He changed modern theatre.
+after: buchner, shakespeare
+before: Tony Kushner
+
+== celan
+name: Paul Celan
+native: Paul Antschel
+span: 1920 1970
+place: Czernowitz, Ukraine > Paris, France
+nation: Romanian-born, German-language
+era: postwar
+as: Poet
+intro: The poet of the Holocaust, who wrote in the language of his parents' murderers.
+bio: Celan's parents died in a Nazi labour camp. He survived forced labour, moved to Paris and wrote in German. // His poem "Death Fugue" is the best-known poem about the camps. He drowned himself in the Seine in 1970.
+events: 1945 Writes "Death Fugue" | 1948 Settles in Paris | 1970 Dies in the Seine
+works: "Death Fugue" (1948) :: A poem of the camps | Poppy and Memory (1952) :: Early poems | Breathturn (1967) :: Late, compressed poems
+start: "Death Fugue" :: Short and shattering.
+themes: Holocaust, Memory, Language, Loss
+style: Compressed, fragmentary, musical.
+world: Postwar Europe.
+legacy: A central poet of the century.
+after: rilke, kafka
+
+== grass
+name: Günter Grass
+native: Günter Grass
+span: 1927 2015
+place: Danzig, Poland > Lübeck, Germany
+nation: German
+era: postwar
+as: Novelist, sculptor
+intro: The novelist who made Germany face its Nazi past through a boy who refused to grow.
+bio: Grass was drafted into the Waffen-SS at seventeen, which he only revealed in 2006. He made his name with The Tin Drum (1959). // He won the Nobel Prize in 1999 and was a public voice in German politics.
+events: 1959 The Tin Drum | 1999 Nobel Prize | 2006 Reveals SS service
+works: The Tin Drum (1959) :: A boy who stops growing | Cat and Mouse (1961) :: A boyhood in Danzig | Crabwalk (2002) :: A ship sunk | Peeling the Onion (2006) :: His memoir
+start: The Tin Drum :: Wild and unforgettable.
+themes: Guilt, War, Memory, Politics
+style: Baroque, comic and grotesque.
+world: Danzig, the war and West Germany.
+legacy: Helped Germany face its past.
+after: thomas-mann
+prize: Nobel Prize in Literature, 1999

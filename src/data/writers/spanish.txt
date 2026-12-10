@@ -1,0 +1,365 @@
+# Spanish
+
+== cervantes
+name: Miguel de Cervantes
+native: Miguel de Cervantes
+span: 1547 1616
+place: Alcalá de Henares, Spain > Madrid, Spain
+nation: Spanish
+era: renaissance
+as: Novelist, playwright, poet
+intro: The author of Don Quixote, the first modern novel.
+bio: Cervantes was a soldier who lost the use of his left hand at the battle of Lepanto, was captured by pirates and spent five years as a slave in Algiers. // Back in Spain he failed as a playwright and was jailed over his accounts as a tax collector. He was nearly sixty when Don Quixote made him famous, though never rich.
+events: 1571 Wounded at the battle of Lepanto | 1575 Captured and enslaved in Algiers | 1580 Ransomed and freed | 1605 Publishes Don Quixote, part one | 1615 Publishes part two
+works: Don Quixote (1605) :: A gentleman goes mad from reading and rides out as a knight | Exemplary Novels (1613) :: Twelve short novels | The Trials of Persiles and Sigismunda (1617) :: His last romance
+start: Don Quixote :: Start with part one. Do not rush it.
+themes: Illusion and reality, Idealism, Friendship, Books
+style: Humane, ironic and endlessly inventive.
+world: Spain at the height of its empire and the start of its decline.
+legacy: Every novel since owes it something. Spanish is called "the language of Cervantes".
+after: boccaccio
+before: flaubert, dostoevsky, borges, twain, garcia-marquez
+fact: He died on 22 April 1616, a day before Shakespeare by the calendar date, though England was still on the Julian calendar, so the two deaths were really about ten days apart.
+quote: In a village of La Mancha, the name of which I have no desire to call to mind. :: Don Quixote, opening line
+
+== lope-de-vega
+name: Lope de Vega
+native: Lope de Vega
+span: 1562 1635
+place: Madrid, Spain > Madrid, Spain
+nation: Spanish
+era: renaissance
+as: Playwright, poet
+intro: The "Phoenix of Wits", who created Spain's national theatre almost alone.
+bio: Lope sailed with the Armada, was exiled for libelling a mistress's family, married twice, had many affairs and became a priest. Through it all he wrote. // He claimed 1,500 plays; about 400 survive. He threw out the classical rules and mixed comedy with tragedy, kings with peasants.
+events: 1588 Sails with the Spanish Armada | 1609 Publishes his New Art of Writing Plays | 1614 Is ordained a priest
+works: Fuenteovejuna (1619) :: A village rises together against a tyrant | The Dog in the Manger (1618) :: A countess in love with her secretary | The Knight from Olmedo (c. 1620) :: A love story with a dark ending
+start: Fuenteovejuna :: When asked who killed the commander, the whole village answers with its own name.
+themes: Honour, Love, The people, Justice
+style: Fast, lyrical and written to please a crowd.
+world: Spain's Golden Age, rich in art and tightly controlled.
+legacy: He set the pattern of Spanish drama for a century.
+before: calderon, moliere
+fact: Cervantes called him a "monster of nature" for the sheer amount he wrote.
+
+== calderon
+name: Pedro Calderón de la Barca
+native: Pedro Calderón de la Barca
+span: 1600 1681
+place: Madrid, Spain > Madrid, Spain
+nation: Spanish
+era: renaissance
+as: Playwright, poet
+intro: The philosophical dramatist of the Golden Age, author of Life Is a Dream.
+bio: Calderón was a soldier and courtier who became the favourite playwright of King Philip IV. Later he was ordained a priest. // Where Lope was quick and natural, Calderón was tight and intellectual. His plays turn on big questions: free will, honour, and whether life itself is real.
+events: 1623 His first play is staged at court | 1635 Life Is a Dream is performed | 1651 Becomes a priest
+works: Life Is a Dream (1635) :: A prince raised in a tower wakes as king for a day | The Mayor of Zalamea (c. 1640) :: A peasant defends his honour against a captain | The Great Theatre of the World (c. 1655) :: Life as a play staged by God
+start: Life Is a Dream :: Short, strange and deeply modern.
+themes: Free will, Illusion, Honour, Faith
+style: Formal, symbolic and rich in imagery.
+world: Baroque Spain, splendid at court and in decline abroad.
+legacy: The German Romantics rediscovered him as a great philosophical poet.
+after: lope-de-vega
+before: goethe, borges
+fact: He wrote more than seventy religious allegories for the feast of Corpus Christi.
+
+== sor-juana
+name: Sor Juana Inés de la Cruz
+native: Sor Juana Inés de la Cruz
+span: 1648 1695
+place: San Miguel Nepantla, Mexico > Mexico City, Mexico
+nation: Mexican (New Spain)
+era: enlightenment
+as: Poet, playwright, nun
+intro: The brilliant nun of colonial Mexico who defended a woman's right to study.
+bio: Juana was a child prodigy who learned to read at three. Barred from university, she chose a convent because it offered her a cell full of books and instruments. // She became the most famous poet in the Spanish world. When a bishop rebuked her, she answered with a superb defence of women's learning. Soon after, she fell silent.
+events: 1664 Becomes a lady-in-waiting at the viceroy's court | 1669 Enters the convent of San Jerónimo | 1691 Writes her Reply to Sor Filotea | 1694 Gives up her library
+works: First Dream (1692) :: The mind's night journey toward knowledge | Reply to Sor Filotea (1691) :: An autobiography and defence of women's education | Foolish Men (c. 1680) :: A poem on men's double standards
+start: Reply to Sor Filotea :: Witty, brave and personal.
+themes: Knowledge, Women, Faith, Love
+style: Baroque, witty and intellectually dazzling.
+world: Colonial Mexico City, under viceroy and Inquisition.
+legacy: Called the "Tenth Muse". Her face is on Mexican banknotes.
+after: calderon
+before: paz
+fact: Her library of about four thousand books was among the largest in the Americas.
+
+== galdos
+name: Benito Pérez Galdós
+native: Benito Pérez Galdós
+span: 1843 1920
+place: Las Palmas, Canary Islands > Madrid, Spain
+nation: Spanish
+era: realism
+as: Novelist, playwright
+intro: Spain's greatest novelist after Cervantes, the chronicler of Madrid.
+bio: Galdós came to Madrid from the Canary Islands to study law and spent his time in cafés and theatres. He never married and wrote almost every day for fifty years. // He produced nearly eighty novels, including forty-six that tell the history of nineteenth-century Spain. He died blind and poor.
+events: 1862 Arrives in Madrid | 1873 Begins the National Episodes | 1887 Publishes Fortunata and Jacinta | 1912 Loses his sight
+works: Fortunata and Jacinta (1887) :: Two women, one husband, all of Madrid | National Episodes (1873) :: Forty-six historical novels | Doña Perfecta (1876) :: Provincial bigotry destroys a young man | Misericordia (1897) :: A servant begs to feed her mistress
+start: Doña Perfecta :: Short and fierce.
+themes: Class, Religion, Madrid, Illusion
+style: Warm, talkative and precisely observed.
+world: Spain's turbulent nineteenth century.
+legacy: Spain's Dickens or Balzac.
+after: cervantes, balzac, dickens
+before: lorca
+fact: Conservative opposition helped block his Nobel Prize.
+
+== dario
+name: Rubén Darío
+native: Rubén Darío
+span: 1867 1916
+place: Metapa, Nicaragua > León, Nicaragua
+nation: Nicaraguan
+era: modernism
+as: Poet, journalist
+school: Modernismo
+intro: The Nicaraguan who renewed poetry in Spanish on both sides of the Atlantic.
+bio: Darío was a child prodigy, known in Central America as "the boy poet". He worked as a journalist and diplomat in Chile, Argentina, Paris and Madrid. // Drawing on French models, he brought new rhythms, colours and music into Spanish verse. For the first time, a literary movement travelled from the Americas to Spain.
+events: 1888 Publishes Azul in Chile | 1893 Moves to Buenos Aires | 1898 Goes to Spain as a correspondent
+works: Azul (1888) :: Poems and stories that launched a movement | Profane Hymns (1896) :: Swans, princesses and pure music | Songs of Life and Hope (1905) :: Deeper, more personal poems
+start: Songs of Life and Hope :: His most mature and moving book.
+themes: Beauty, Music, Time, Latin American identity
+style: Sensuous, musical and richly ornamented.
+world: Latin America finding its voice as Spain lost its last colonies.
+legacy: Borges said that everything in Spanish poetry was renewed by him.
+after: hugo, baudelaire, whitman, poe
+before: lorca, neruda, borges, mistral, paz
+fact: Nicaragua's home town of his childhood is now called Ciudad Darío.
+
+== lorca
+name: Federico García Lorca
+native: Federico García Lorca
+span: 1898 1936
+place: Fuente Vaqueros, Spain > Near Granada, Spain
+nation: Spanish
+era: modernism
+as: Poet, playwright
+school: Generation of '27
+intro: The poet of Andalusia, murdered at the start of the Spanish Civil War.
+bio: Lorca grew up near Granada, among Gypsy songs and flamenco. In Madrid he befriended Dalí and Buñuel. His Gypsy Ballads made him the most popular poet in Spain. // He led a travelling theatre that took the classics to villages, and wrote three great tragedies of rural women. He was shot by Nationalist forces at thirty-eight.
+events: 1919 Moves to the Residencia in Madrid | 1928 Publishes Gypsy Ballads | 1929 Spends a year in New York | 1936 Arrested and shot
+works: Gypsy Ballads (1928) :: Eighteen poems of moonlight, knives and horses | Blood Wedding (1933) :: A bride runs off with her lover | The House of Bernarda Alba (1945) :: Five daughters locked in mourning | Poet in New York (1940) :: A nightmare vision of the modern city
+start: The House of Bernarda Alba :: Tense, simple and devastating.
+themes: Desire, Death, Repression, Andalusia
+style: Folk song fused with surreal imagery.
+world: Spain's brief Republic, before the Civil War.
+legacy: The best-known Spanish writer of the twentieth century.
+after: dario, lope-de-vega, whitman
+before: neruda, darwish
+fact: His body has never been found.
+
+== mistral
+name: Gabriela Mistral
+native: Gabriela Mistral
+span: 1889 1957
+place: Vicuña, Chile > Hempstead, New York, USA
+nation: Chilean
+era: modernism
+as: Poet, educator, diplomat
+intro: The village schoolteacher who became the first Latin American Nobel laureate.
+bio: Born Lucila Godoy in the Andean valley of Elqui, Mistral began teaching at fifteen. Sonnets written after a lover's death made her name. // She helped reform schools in Mexico and spent the rest of her life as a consul, far from Chile. Her poems speak of children, mothers, grief and the land.
+events: 1914 Wins a national prize for her Sonnets of Death | 1922 Invited to Mexico to work on school reform | 1945 Awarded the Nobel Prize
+works: Desolation (1922) :: Poems of loss and longing | Tenderness (1924) :: Lullabies and children's songs | Tala (1938) :: Poems of America, written in exile
+start: Desolation :: Stark and deeply felt.
+themes: Motherhood, Grief, Childhood, The land
+style: Plain, intense and rooted in rural speech.
+world: Latin America between the wars.
+legacy: She encouraged the young Pablo Neruda when he was a schoolboy in her town.
+after: dario, tagore
+before: neruda
+fact: She took her pen name from two poets she admired, Gabriele D'Annunzio and Frédéric Mistral.
+prize: Nobel Prize in Literature, 1945
+
+== borges
+name: Jorge Luis Borges
+native: Jorge Luis Borges
+span: 1899 1986
+place: Buenos Aires, Argentina > Geneva, Switzerland
+nation: Argentine
+era: postwar
+as: Short story writer, poet, essayist
+intro: The blind librarian who put infinity, labyrinths and mirrors into stories ten pages long.
+bio: Borges grew up in his father's English library and was educated partly in Geneva. For years he was a minor poet and a cataloguer in a small Buenos Aires library. // In the 1940s he wrote the short fictions that changed literature. As he went blind, he was made director of the National Library.
+events: 1938 A head injury nearly kills him; he turns to fiction | 1944 Publishes Ficciones | 1955 Appointed director of the National Library, nearly blind | 1961 Shares the Formentor Prize with Beckett
+works: Ficciones (1944) :: Seventeen stories of invented worlds and books | The Aleph (1949) :: A point that contains all other points | Labyrinths (1962) :: The English selection that made him famous | The Book of Sand (1975) :: Late stories
+start: Ficciones :: Begin with The Library of Babel or The Garden of Forking Paths.
+themes: Infinity, Time, Identity, Books
+style: Dry, exact and scholarly, with invented footnotes.
+world: Buenos Aires under Perón and after.
+legacy: The father of postmodern fiction. He never won the Nobel Prize.
+after: cervantes, poe, kafka, dante, whitman
+before: garcia-marquez, calvino, eco, cortazar, bolano
+fact: He remarked on the irony of God granting him 800,000 books and darkness at the same time.
+
+== neruda
+name: Pablo Neruda
+native: Pablo Neruda
+span: 1904 1973
+place: Parral, Chile > Santiago, Chile
+nation: Chilean
+era: postwar
+as: Poet, diplomat
+intro: The poet of love, of the Americas and of ordinary things.
+bio: Neruda was famous at twenty for a small book of love poems. He served as consul in Asia and in Spain, where the Civil War turned him into a political poet. // A Communist senator, he fled Chile on horseback across the Andes. He died days after the coup that overthrew his friend Salvador Allende.
+events: 1924 Publishes Twenty Love Poems | 1936 The Spanish Civil War changes his writing | 1949 Escapes Chile over the Andes | 1971 Awarded the Nobel Prize
+works: Twenty Love Poems and a Song of Despair (1924) :: The best-selling book of poems in Spanish | Canto General (1950) :: An epic of the Americas | Residence on Earth (1935) :: Dark, surreal poems | Elemental Odes (1954) :: Praise for socks, onions and salt
+start: Elemental Odes :: Joyful, simple and easy to love.
+themes: Love, Nature, Politics, Everyday things
+style: Abundant, sensuous and direct.
+world: Chile and the Spanish-speaking left through the Cold War.
+legacy: One of the most widely read poets of the century.
+after: whitman, dario, lorca, mistral
+before: paz, darwish, faiz
+fact: His pen name honoured the Czech writer Jan Neruda.
+prize: Nobel Prize in Literature, 1971
+
+== paz
+name: Octavio Paz
+native: Octavio Paz
+span: 1914 1998
+place: Mexico City, Mexico > Mexico City, Mexico
+nation: Mexican
+era: postwar
+as: Poet, essayist, diplomat
+intro: Mexico's great poet and thinker, who tried to explain his country to itself.
+bio: Paz grew up in his grandfather's library and went to Spain during the Civil War. As a diplomat he lived in Paris, Japan and India. // He resigned as ambassador to India in 1968 after his government massacred student protesters. His essays range over Mexican identity, love, poetry and the East.
+events: 1937 Travels to Spain during the Civil War | 1950 Publishes The Labyrinth of Solitude | 1962 Becomes ambassador to India | 1968 Resigns in protest
+works: The Labyrinth of Solitude (1950) :: Essays on what it means to be Mexican | Sunstone (1957) :: One circular poem of 584 lines | The Bow and the Lyre (1956) :: What poetry is | In Light of India (1995) :: A memoir of his years there
+start: The Labyrinth of Solitude :: Clear, bold and still debated.
+themes: Solitude, Identity, Love, Time
+style: Lucid, elegant and wide-ranging.
+world: Mexico after its revolution, and the Cold War.
+legacy: The leading Latin American intellectual of his generation.
+after: sor-juana, dario, neruda, eliot
+fact: Sunstone has 584 lines, matching the days in the cycle of Venus in the Aztec calendar.
+prize: Nobel Prize in Literature, 1990
+
+== rulfo
+name: Juan Rulfo
+native: Juan Rulfo
+span: 1917 1986
+place: Sayula, Jalisco, Mexico > Mexico City, Mexico
+nation: Mexican
+era: postwar
+as: Novelist, short story writer, photographer
+intro: The author of two short books that changed Latin American fiction.
+bio: Rulfo's father and other relatives were killed in the violence that followed the Mexican Revolution, and he grew up partly in an orphanage. // He worked as a travelling salesman and published one book of stories and one very short novel. Then, for thirty years, almost nothing more.
+events: 1923 His father is murdered | 1953 Publishes The Burning Plain | 1955 Publishes Pedro Páramo
+works: Pedro Páramo (1955) :: A man seeks his father in a town of the dead | The Burning Plain (1953) :: Stories of the bare Mexican countryside
+start: Pedro Páramo :: A hundred pages. Read it twice.
+themes: Death, Memory, Violence, The land
+style: Bare, fragmentary and full of whispering voices.
+world: Rural Mexico after the Revolution and the Cristero War.
+legacy: García Márquez said he could recite the whole novel by heart, and that it showed him how to write.
+after: faulkner
+before: garcia-marquez, bolano
+fact: He was also a fine photographer and left about six thousand negatives.
+
+== cortazar
+name: Julio Cortázar
+native: Julio Cortázar
+span: 1914 1984
+place: Brussels, Belgium > Paris, France
+nation: Argentine
+era: postwar
+as: Novelist, short story writer
+school: Latin American Boom
+intro: The playful experimenter whose novel can be read in more than one order.
+bio: Cortázar was born in Brussels to Argentine parents and raised near Buenos Aires. He taught and translated before moving to Paris in 1951, where he stayed. // His stories let something impossible slip quietly into ordinary life. His novel Hopscotch invites the reader to jump between chapters.
+events: 1946 Borges publishes his story House Taken Over | 1951 Moves to Paris | 1963 Publishes Hopscotch
+works: Hopscotch (1963) :: A novel to read straight through or by jumping about | Bestiary (1951) :: Stories where the strange moves in | Blow-Up and Other Stories (1959) :: Includes the story behind Antonioni's film | Cronopios and Famas (1962) :: Comic miniatures
+start: Bestiary :: Begin with House Taken Over.
+themes: Chance, Play, Exile, The fantastic
+style: Jazzy, colloquial and inventive.
+world: Paris and Buenos Aires, and the Latin American left of the 1960s.
+legacy: A central figure of the Latin American Boom.
+after: borges, poe
+before: bolano
+fact: He was a devoted jazz fan and played the trumpet.
+
+== garcia-marquez
+name: Gabriel García Márquez
+native: Gabriel García Márquez
+span: 1927 2014
+place: Aracataca, Colombia > Mexico City, Mexico
+nation: Colombian
+era: postwar
+as: Novelist, journalist
+school: Magical realism
+intro: The master of magical realism, creator of the town of Macondo.
+bio: García Márquez was raised by his grandparents in a small Caribbean town, on his grandmother's ghost stories and his grandfather's war memories. // He worked for years as a journalist. Then, in eighteen months in Mexico City, he wrote the story of the Buendía family, told in his grandmother's unsurprised voice. It sold tens of millions.
+events: 1948 Begins work as a journalist | 1967 Publishes One Hundred Years of Solitude | 1982 Awarded the Nobel Prize
+works: One Hundred Years of Solitude (1967) :: Seven generations of the Buendías in Macondo | Love in the Time of Cholera (1985) :: A man waits fifty-one years for a woman | Chronicle of a Death Foretold (1981) :: Everyone knew, and nobody stopped it | The Autumn of the Patriarch (1975) :: A dictator who will not die
+start: Chronicle of a Death Foretold :: Short and gripping. Then Macondo.
+themes: Solitude, Memory, Love, Power
+style: Long, flowing sentences where marvels are stated as plain fact.
+world: Colombia's civil wars and the banana companies of the Caribbean coast.
+legacy: The most widely read Spanish-language novelist since Cervantes.
+after: faulkner, kafka, rulfo, borges, cervantes, woolf
+before: rushdie, morrison, mo-yan, allende
+fact: His wife pawned household appliances to post the manuscript to the publisher.
+prize: Nobel Prize in Literature, 1982
+
+== vargas-llosa
+name: Mario Vargas Llosa
+native: Mario Vargas Llosa
+span: 1936 2025
+place: Arequipa, Peru > Lima, Peru
+nation: Peruvian
+era: contemporary
+as: Novelist, essayist
+school: Latin American Boom
+intro: The Peruvian novelist of power, rebellion and the structures that crush individuals.
+bio: Vargas Llosa was sent to a military academy by a father who wanted to cure him of literature. It gave him the subject of his first novel. // He wrote ambitious, many-voiced novels about Peru and Latin America, moved politically from left to liberal right, and ran for president of Peru in 1990.
+events: 1963 Publishes The Time of the Hero | 1990 Runs for president of Peru and loses | 2010 Awarded the Nobel Prize
+works: The Time of the Hero (1963) :: Cadets and cruelty at a Lima military school | Conversation in the Cathedral (1969) :: How a dictatorship corrupts everyone | The Feast of the Goat (2000) :: The last days of the dictator Trujillo | Aunt Julia and the Scriptwriter (1977) :: A comic novel of first love
+start: Aunt Julia and the Scriptwriter :: His funniest and most inviting book.
+themes: Power, Rebellion, Corruption, Storytelling
+style: Complex structures with interwoven times and voices.
+world: Peru and Latin America under dictators and after.
+legacy: The last surviving giant of the Latin American Boom.
+after: faulkner, flaubert, sartre
+fact: A long friendship with García Márquez ended in 1976 when he punched him in a Mexico City cinema.
+prize: Nobel Prize in Literature, 2010
+
+== bolano
+name: Roberto Bolaño
+native: Roberto Bolaño
+span: 1953 2003
+place: Santiago, Chile > Barcelona, Spain
+nation: Chilean
+era: contemporary
+as: Novelist, poet
+intro: The wandering Chilean who wrote about poets as if they were detectives and outlaws.
+bio: Bolaño grew up in Chile and Mexico, where he co-founded a rebel poetry movement. He drifted to Spain and worked as a dishwasher, campsite guard and rubbish collector. // In his forties, ill and with a family to support, he turned to fiction and wrote at furious speed. He died at fifty, waiting for a liver transplant.
+events: 1968 His family moves to Mexico City | 1977 Leaves for Spain | 1998 The Savage Detectives wins major prizes | 2004 2666 is published after his death
+works: The Savage Detectives (1998) :: Two poets vanish, and fifty voices tell where they went | 2666 (2004) :: Five books circling the murders of women in a border city | By Night in Chile (2000) :: A dying priest's confession | Distant Star (1996) :: A poet who is also a killer
+start: By Night in Chile :: One breathless paragraph, 130 pages long.
+themes: Poetry, Violence, Exile, Evil
+style: Restless, digressive and darkly funny.
+world: Latin America after the coups, and its scattered exiles.
+legacy: The most influential Latin American novelist since the Boom.
+after: borges, cortazar, rulfo
+fact: He always said he considered himself a poet first.
+
+== allende
+name: Isabel Allende
+native: Isabel Allende
+span: 1942 -
+place: Lima, Peru >
+nation: Chilean-American
+era: contemporary
+as: Novelist
+school: Magical realism
+intro: The world's most widely read living writer in Spanish.
+bio: Allende was a journalist in Chile when the 1973 coup overthrew her father's cousin, President Salvador Allende. She went into exile in Venezuela. // A letter she began to her dying grandfather grew into The House of the Spirits. She has since written more than twenty books, many about strong women across generations.
+events: 1973 The coup in Chile | 1975 Goes into exile in Venezuela | 1982 Publishes The House of the Spirits | 1992 Her daughter Paula dies
+works: The House of the Spirits (1982) :: Four generations of a Chilean family | Paula (1994) :: A memoir written at her daughter's bedside | Eva Luna (1987) :: A storyteller's adventures | Daughter of Fortune (1999) :: A Chilean girl in the California gold rush
+start: The House of the Spirits :: Her first book and still her best known.
+themes: Family, Women, Memory, Exile
+style: Warm, flowing storytelling.
+world: Chile before and after the coup, and the Latin American diaspora.
+legacy: Her books have sold tens of millions of copies in more than forty languages.
+after: garcia-marquez, neruda
+fact: She begins every new book on 8 January, the date she started her first.

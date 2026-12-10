@@ -1,0 +1,205 @@
+---
+import Base from '../../layouts/Base.astro';
+import Plate from '../../components/Plate.astro';
+import WriterCard from '../../components/WriterCard.astro';
+import { ERAS, ERA, LANGUAGE, writers, byId, motif } from '../../data/index.js';
+import { pos } from '../../data/scale.js';
+
+export function getStaticPaths() {
+  return writers.map((w) => ({ params: { id: w.id }, props: { w } }));
+}
+const { w } = Astro.props;
+const era = ERA[w.era];
+const lang = LANGUAGE[w.lang];
+const pct = (y) => (pos(y) * 100).toFixed(2);
+const lifeLeft = pct(w.born);
+const lifeWidth = Math.max(0.6, pos(w.end) * 100 - pos(w.born) * 100).toFixed(2);
+
+const uniq = (ids) => ids.filter((id, i, a) => id && id !== w.id && a.indexOf(id) === i);
+const nextReads = uniq([...w.before.map((x) => x.id), ...w.peersSame, ...w.peersElse]).slice(0, 3).map((id) => byId[id]);
+const prev = byId[w.prev];
+const next = byId[w.next];
+
+const sections = [
+  ['identity', 'Identity'], ['life', 'Life'], ['works', 'Works'], ['reading', 'Reading guide'],
+  ['ideas', 'Ideas and style'], ['connections', 'Connections'], ['world', 'Their world'], ['legacy', 'Legacy'],
+];
+const num = (i) => String(i + 1).padStart(2, '0');
+const hasConnections = w.after.length || w.before.length || w.peersSame.length || w.peersElse.length;
+---
+<Base title={w.name} description={`${w.name} (${w.years}). ${w.intro}`} accent={era.color}>
+  <article>
+    <header class="hero w-hero">
+      <div class="hero-glow"></div>
+      <div class="hero-motif" style={`background-image:${motif(era.id)}`}></div>
+      <div class="wrap hero-in">
+        <div class="w-head">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a><span>/</span><a href={`/eras/${era.id}/`}>{era.name}</a><span>/</span><a href={`/languages/${lang.id}/`}>{lang.name}</a>
+          </nav>
+          {w.native && <p class="w-native" lang={lang.code} dir="auto">{w.native}</p>}
+          <h1 class="display h1">{w.name}</h1>
+          <p class="w-intro">{w.intro}</p>
+          <div class="chips">
+            <span class="chip">{w.years}</span>
+            <a class="chip chip--era" href={`/eras/${era.id}/`}><span class="dot"></span>{era.name}</a>
+            <a class="chip" href={`/languages/${lang.id}/`}>{lang.name}</a>
+            {w.roles.slice(0, 2).map((r) => <span class="chip">{r}</span>)}
+          </div>
+        </div>
+        <Plate w={w} />
+      </div>
+    </header>
+
+    {w.quote && (
+      <div class="w-quote">
+        <blockquote class="wrap">
+          <p>{w.quote.text}</p>
+          {w.quote.source && <cite>{w.quote.source}</cite>}
+        </blockquote>
+      </div>
+    )}
+
+    <div class="wrap strip" aria-hidden="true">
+      <div class="strip-bar">
+        {ERAS.map((e, i) => (
+          <span class:list={['strip-era', i % 2 && 'low']} style={`--era:${e.color};left:${pct(e.from)}%;width:${(pos(e.to) * 100 - pos(e.from) * 100).toFixed(2)}%`}></span>
+        ))}
+        <span class="strip-life" style={`left:${lifeLeft}%;width:${lifeWidth}%`}></span>
+      </div>
+      <div class="strip-ends"><span>800 BCE</span><span>{w.name.split(' ').slice(-1)[0]} in the story of literature</span><span>Today</span></div>
+    </div>
+
+    <div class="wrap w-body">
+      <nav class="toc" aria-label="On this page">
+        {sections.map(([id, label], i) => <a href={`#${id}`}><i>{num(i)}</i>{label}</a>)}
+      </nav>
+
+      <div class="blocks">
+        <section class="block" id="identity">
+          <div class="block-head"><i>01</i><h2>Identity</h2></div>
+          <dl class="facts">
+            <div><dt>Name</dt><dd>{w.name}</dd></div>
+            {w.native && <div><dt>In their own script</dt><dd lang={lang.code} dir="auto">{w.native}</dd></div>}
+            <div><dt>Lived</dt><dd>{w.years}</dd></div>
+            {w.bornPlace && <div><dt>Born in</dt><dd>{w.bornPlace}</dd></div>}
+            {w.diedPlace && <div><dt>Died in</dt><dd>{w.diedPlace}</dd></div>}
+            {w.nation && <div><dt>Nationality</dt><dd>{w.nation}</dd></div>}
+            <div><dt>Wrote in</dt><dd><a href={`/languages/${lang.id}/`}>{lang.name}</a></dd></div>
+            <div><dt>Era</dt><dd><a href={`/eras/${era.id}/`}>{era.name}</a></dd></div>
+            {w.roles.length > 0 && <div><dt>Known as</dt><dd>{w.roles.join(', ')}</dd></div>}
+            {w.school && <div><dt>Movement</dt><dd>{w.school}</dd></div>}
+            {w.prize && <div><dt>Honours</dt><dd>{w.prize}</dd></div>}
+          </dl>
+        </section>
+
+        <section class="block" id="life">
+          <div class="block-head"><i>02</i><h2>Life</h2></div>
+          <div class="prose">{w.bio.map((p) => <p>{p}</p>)}</div>
+          {w.events.length > 0 && (
+            <div>
+              <p class="sub">Turning points</p>
+              <ol class="tl">{w.events.map((e) => <li><b>{e.year}</b><span>{e.text}</span></li>)}</ol>
+            </div>
+          )}
+        </section>
+
+        <section class="block" id="works">
+          <div class="block-head"><i>03</i><h2>Works</h2></div>
+          <ul class="works">
+            {w.works.map((x) => (
+              <li><time>{x.year}</time><h3>{x.title}</h3>{x.note && <p>{x.note}</p>}</li>
+            ))}
+          </ul>
+        </section>
+
+        <section class="block" id="reading">
+          <div class="block-head"><i>04</i><h2>Reading guide</h2></div>
+          {w.start && (
+            <div class="callout">
+              <small>Start here</small>
+              <strong>{w.start.title}</strong>
+              {w.start.why && <p>{w.start.why}</p>}
+            </div>
+          )}
+          {nextReads.length > 0 && (
+            <div>
+              <p class="sub">Then read</p>
+              <div class="next-reads">{nextReads.map((n) => <WriterCard w={n} show="era" />)}</div>
+            </div>
+          )}
+        </section>
+
+        <section class="block" id="ideas">
+          <div class="block-head"><i>05</i><h2>Ideas and style</h2></div>
+          {w.themes.length > 0 && <div class="chips">{w.themes.map((t) => <a class="chip chip--era" href={`/writers/?q=${encodeURIComponent(t)}`}>{t}</a>)}</div>}
+          {w.style && <p class="note">{w.style}</p>}
+        </section>
+
+        {hasConnections && (
+          <section class="block" id="connections">
+            <div class="block-head"><i>06</i><h2>Connections</h2></div>
+            <div class="pairs">
+              {w.after.length > 0 && (
+                <div><p class="sub">Shaped by</p><div class="people">{w.after.map((p) => (p.id ? <a class="person" href={`/writers/${p.id}/`} style={`--era:${ERA[byId[p.id].era].color}`}><span class="dot"></span>{p.name}</a> : <span class="person">{p.name}</span>))}</div></div>
+              )}
+              {w.before.length > 0 && (
+                <div><p class="sub">Went on to shape</p><div class="people">{w.before.map((p) => (p.id ? <a class="person" href={`/writers/${p.id}/`} style={`--era:${ERA[byId[p.id].era].color}`}><span class="dot"></span>{p.name}</a> : <span class="person">{p.name}</span>))}</div></div>
+              )}
+              {w.peersSame.length > 0 && (
+                <div><p class="sub">Alive at the same time, in {lang.name}</p><div class="people">{w.peersSame.map((id) => <a class="person" href={`/writers/${id}/`} style={`--era:${ERA[byId[id].era].color}`}><span class="dot"></span>{byId[id].name}</a>)}</div></div>
+              )}
+              {w.peersElse.length > 0 && (
+                <div><p class="sub">Elsewhere in the world</p><div class="people">{w.peersElse.map((id) => <a class="person" href={`/writers/${id}/`} style={`--era:${ERA[byId[id].era].color}`}><span class="dot"></span>{byId[id].name}</a>)}</div></div>
+              )}
+            </div>
+          </section>
+        )}
+
+        <section class="block" id="world">
+          <div class="block-head"><i>07</i><h2>Their world</h2></div>
+          {w.world && <p class="note">{w.world}</p>}
+          <div>
+            <p class="sub">The {era.name}, {era.range}</p>
+            <ol class="tl">{era.events.map(([y, t]) => <li><b>{y}</b><span>{t}</span></li>)}</ol>
+          </div>
+          <a class="more" href={`/eras/${era.id}/`} style="align-self:flex-start">More on the {era.name}</a>
+        </section>
+
+        <section class="block" id="legacy">
+          <div class="block-head"><i>08</i><h2>Legacy</h2></div>
+          {w.legacy && <p class="note">{w.legacy}</p>}
+          {w.fact && (
+            <div class="callout">
+              <small>Worth knowing</small>
+              <p>{w.fact}</p>
+            </div>
+          )}
+        </section>
+      </div>
+    </div>
+  </article>
+
+  <section class="section">
+    <nav class="wrap pager" aria-label="Other writers">
+      {prev ? <a href={`/writers/${prev.id}/`} style={`--era:${ERA[prev.era].color}`}><small>Born before</small><span>{prev.name}</span></a> : <span></span>}
+      {next ? <a class="next" href={`/writers/${next.id}/`} style={`--era:${ERA[next.era].color}`}><small>Born after</small><span>{next.name}</span></a> : <span></span>}
+    </nav>
+  </section>
+</Base>
+
+<script>
+  // Highlight the current part in the side menu while reading.
+  const links = Array.from(document.querySelectorAll('.toc a'));
+  const map = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+  if (links.length && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        links.forEach((a) => a.classList.remove('on'));
+        map.get(e.target.id)?.classList.add('on');
+      }
+    }, { rootMargin: '-25% 0px -65% 0px' });
+    document.querySelectorAll('.block[id]').forEach((s) => io.observe(s));
+  }
+</script>

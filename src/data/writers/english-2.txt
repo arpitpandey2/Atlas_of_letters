@@ -1,0 +1,301 @@
+# English (continued)
+
+== poe
+name: Edgar Allan Poe
+native: Edgar Allan Poe
+span: 1809 1849
+place: Boston, USA > Baltimore, USA
+nation: American
+era: romanticism
+as: Poet, storyteller, critic
+intro: The inventor of the detective story and master of the horror tale.
+bio: Orphaned young, Poe lived in poverty and wrote for magazines. His early death in Baltimore, in mysterious circumstances, is still debated. // He invented the modern detective story and shaped the short story, arguing that every word should build a single effect. In France, Baudelaire translated him and made him a hero.
+events: 1827 First book of poems | 1841 "The Murders in the Rue Morgue" | 1845 "The Raven" | 1849 Dies in Baltimore
+works: "The Raven" (1845) :: A student and a talking bird | "The Tell-Tale Heart" (1843) :: A murderer betrayed by his conscience | "The Fall of the House of Usher" (1839) :: A house and a family fall together | "The Murders in the Rue Morgue" (1841) :: The first detective story
+start: "The Tell-Tale Heart" :: A few pages of pure dread.
+themes: Death, Guilt, Madness, Beauty
+style: Controlled, musical and gloomy.
+world: The young American republic and its magazine culture.
+legacy: Founder of detective fiction and of modern horror.
+before: baudelaire, borges, Arthur Conan Doyle
+
+== hawthorne
+name: Nathaniel Hawthorne
+native: Nathaniel Hawthorne
+span: 1804 1864
+place: Salem, USA > Plymouth, USA
+nation: American
+era: romanticism
+as: Novelist, short story writer
+intro: The dark romancer of Puritan New England.
+bio: Hawthorne's ancestor was a judge at the Salem witch trials, and he carried that guilt into his fiction. He worked in the customs house and, for a short while, lived at a utopian farm. // The Scarlet Letter is a study of sin, shame and public judgement. He became a close friend and a major influence on Melville.
+events: 1837 Twice-Told Tales | 1850 The Scarlet Letter | 1851 The House of the Seven Gables
+works: The Scarlet Letter (1850) :: A woman branded for adultery | The House of the Seven Gables (1851) :: A family curse | "Young Goodman Brown" (1835) :: A man goes into the forest | "The Birth-Mark" (1843) :: Perfection kills
+start: "Young Goodman Brown" :: Twelve pages that stay with you.
+themes: Sin, Guilt, Secrecy, Puritanism
+style: Allegorical and shadowed.
+world: Puritan history and nineteenth-century New England.
+legacy: He gave American fiction its dark, symbolic strain.
+before: melville, poe
+
+== melville
+name: Herman Melville
+native: Herman Melville
+span: 1819 1891
+place: New York, USA > New York, USA
+nation: American
+era: realism
+as: Novelist, poet
+intro: The sailor who wrote Moby-Dick, ignored in his lifetime and revered after.
+bio: Melville went to sea at twenty and sailed on whalers and a navy frigate. His early adventure books sold well. // Moby-Dick (1851), dedicated to Hawthorne, was a failure. Melville worked for nineteen years as a customs inspector and was nearly forgotten when he died. It was rediscovered in the 1920s.
+events: 1841 Sails on the whaler Acushnet | 1851 Moby-Dick | 1856 Last novel for decades | 1891 Dies, almost forgotten
+works: Moby-Dick (1851) :: Captain Ahab hunts the white whale | Bartleby, the Scrivener (1853) :: A clerk who prefers not to | Billy Budd (1924) :: Innocence and the law at sea | Typee (1846) :: Life among Pacific islanders
+start: Bartleby, the Scrivener :: Short, strange and funny.
+themes: Obsession, Fate, The sea, Isolation
+style: Encyclopedic, rhapsodic and dramatic.
+world: American whaling and the pre-Civil-War republic.
+legacy: Moby-Dick is often called the Great American Novel.
+after: shakespeare, hawthorne
+before: faulkner, borges
+
+== whitman
+name: Walt Whitman
+native: Walt Whitman
+span: 1819 1892
+place: West Hills, USA > Camden, USA
+nation: American
+era: realism
+as: Poet
+intro: The poet of the open road and the democratic self, who wrote long lines in a new voice.
+bio: Whitman was a printer, journalist and teacher. He spent his savings to print Leaves of Grass in 1855 and kept revising it for the rest of his life. // During the Civil War he nursed wounded soldiers in Washington. His poems celebrate the body, the crowd and ordinary Americans.
+events: 1855 Leaves of Grass | 1862 Goes to nurse the wounded | 1865 Drum-Taps
+works: Leaves of Grass (1855) :: One lifelong book of poems | "Song of Myself" (1855) :: "I celebrate myself" | "O Captain! My Captain!" (1865) :: A lament for Lincoln | "When Lilacs Last in the Dooryard Bloom'd" (1865) :: A great elegy
+start: "Song of Myself" :: Begin at section 1 and keep going.
+themes: Democracy, The body, Nature, Connection
+style: Free verse, long breathing lines and lists.
+world: Civil War America.
+legacy: Father of American free verse.
+after: wordsworth
+before: lorca, neruda, Allen Ginsberg, Borges
+
+== dickinson
+name: Emily Dickinson
+native: Emily Dickinson
+span: 1830 1886
+place: Amherst, USA > Amherst, USA
+nation: American
+era: realism
+as: Poet
+intro: The reclusive poet of Amherst whose nearly 1,800 poems were found after her death.
+bio: Dickinson rarely left her family home in Amherst. She wrote small, compressed poems, sewed them into little booklets and kept them in a drawer. // Fewer than a dozen appeared in her lifetime. After her death, her sister found the poems. They were first published in tidied-up form, and her true style was only restored in the 1950s.
+events: 1862 Writes hundreds of poems | 1886 Dies | 1890 First collection appears
+works: Collected Poems (1955) :: About 1,800 short poems | "Because I could not stop for Death" (1863) :: A carriage ride with Death | "I'm Nobody! Who are you?" (1861) :: Fame, mocked | "There's a certain Slant of light" (1862) :: A winter mood
+start: Any short poem, one at a time :: She is best read slowly.
+themes: Death, Nature, Mind, Faith
+style: Short lines, dashes, slant rhyme and surprise.
+world: A small New England town.
+legacy: One of the most original poets in English.
+after: blake, shakespeare
+before: Sylvia Plath
+
+== twain
+name: Mark Twain
+native: Samuel Clemens
+span: 1835 1910
+place: Florida, Missouri, USA > Redding, USA
+nation: American
+era: realism
+as: Novelist, humorist
+intro: The humorist who gave the American novel its voice in Huckleberry Finn.
+bio: Samuel Clemens was a printer, riverboat pilot, prospector and reporter before he took the name Mark Twain, a call from the river. // His books are comic, but beneath the humour they attack hypocrisy and racism. Hemingway said all modern American literature comes from Huckleberry Finn.
+events: 1857 Trains as a Mississippi pilot | 1876 Tom Sawyer | 1884 Huckleberry Finn | 1896 His daughter Susy dies
+works: Adventures of Huckleberry Finn (1884) :: A boy and an escaped slave on the river | The Adventures of Tom Sawyer (1876) :: A boyhood | Life on the Mississippi (1883) :: A pilot's memoir | A Connecticut Yankee in King Arthur's Court (1889) :: Time-travel satire
+start: Adventures of Huckleberry Finn :: Written in the speech of a boy.
+themes: Hypocrisy, Freedom, Childhood, Race
+style: Vernacular speech and deadpan humour.
+world: The Mississippi and the Gilded Age.
+legacy: Brought spoken American English into literature.
+before: hemingway, faulkner
+
+== james
+name: Henry James
+native: Henry James
+span: 1843 1916
+place: New York, USA > London, England
+nation: American-British
+era: realism
+as: Novelist
+intro: The subtle novelist of Americans in Europe and of the inner life.
+bio: James grew up between America and Europe, the brother of the philosopher William James. He settled in England and became a British citizen in 1915. // His novels explore the clash between innocent Americans and worldly Europeans, and increasingly the shifting inner life of his characters.
+events: 1881 The Portrait of a Lady | 1898 The Turn of the Screw | 1915 Becomes a British subject
+works: The Portrait of a Lady (1881) :: An American heiress is trapped | The Turn of the Screw (1898) :: A ghost story with no certain ghost | The Ambassadors (1903) :: A middle-aged man's late awakening | Daisy Miller (1878) :: A free-spirited girl in Europe
+start: Daisy Miller :: A short and elegant introduction.
+themes: Innocence, Experience, Consciousness, Society
+style: Intricate sentences and layered point of view.
+world: The transatlantic upper classes.
+legacy: A master of the psychological novel.
+after: hawthorne, turgenev, flaubert
+before: woolf, eliot
+
+== fitzgerald
+name: F. Scott Fitzgerald
+native: Francis Scott Fitzgerald
+span: 1896 1940
+place: St Paul, USA > Hollywood, USA
+nation: American
+era: modernism
+as: Novelist, short story writer
+intro: The chronicler of the Jazz Age, whose Gatsby is the American dream in a single book.
+bio: Fitzgerald became a celebrity at twenty-three with This Side of Paradise. He and his wife Zelda lived lavishly in New York and the French Riviera. // The Great Gatsby (1925) sold poorly. His later years were hit by debt, drink and Zelda's illness. He died at forty-four in Hollywood, thinking himself a failure.
+events: 1920 This Side of Paradise | 1925 The Great Gatsby | 1934 Tender Is the Night | 1940 Dies in Hollywood
+works: The Great Gatsby (1925) :: A millionaire and a green light | Tender Is the Night (1934) :: A psychiatrist and his rich wife | The Beautiful and Damned (1922) :: A marriage of waste | "Babylon Revisited" (1931) :: A father tries to regain his daughter
+start: The Great Gatsby :: Short and perfect.
+themes: Wealth, Longing, Illusion, Time
+style: Lyrical and exact.
+world: The 1920s, an era of money and jazz.
+legacy: Gatsby is the most-read American novel in schools.
+after: conrad, flaubert
+before: hemingway
+
+== hemingway
+name: Ernest Hemingway
+native: Ernest Hemingway
+span: 1899 1961
+place: Oak Park, USA > Ketchum, USA
+nation: American
+era: modernism
+as: Novelist, journalist
+intro: The writer who stripped prose down to short, plain sentences.
+bio: Hemingway was an ambulance driver in the First World War, a reporter in Paris and a correspondent in Spain. He lived in Paris, Key West and Cuba. // His style, he said, was like an iceberg: most of the meaning lies under the surface. He won the Nobel Prize in 1954 and took his own life in 1961.
+events: 1918 Wounded in Italy | 1926 The Sun Also Rises | 1929 A Farewell to Arms | 1952 The Old Man and the Sea | 1954 Nobel Prize
+works: The Old Man and the Sea (1952) :: An old fisherman and a great marlin | A Farewell to Arms (1929) :: A love story in the Great War | The Sun Also Rises (1926) :: Americans in Paris and Pamplona | For Whom the Bell Tolls (1940) :: The Spanish Civil War
+start: The Old Man and the Sea :: A hundred pages, a perfect fable.
+themes: War, Courage, Loss, Masculinity
+style: Short declarative sentences and understatement.
+world: Wars, Paris and Spain.
+legacy: Changed the sound of English prose.
+after: twain, tolstoy, Gertrude Stein
+before: Raymond Carver
+prize: Nobel Prize in Literature, 1954
+
+== faulkner
+name: William Faulkner
+native: William Faulkner
+span: 1897 1962
+place: New Albany, USA > Byhalia, USA
+nation: American
+era: modernism
+as: Novelist
+intro: The novelist of Mississippi who wrote the American South as myth and tragedy.
+bio: Faulkner spent most of his life in Oxford, Mississippi, and invented an entire county, Yoknapatawpha, for his novels. // He used stream of consciousness, many narrators and scrambled time. He was little read until the late 1940s, when he won the Nobel Prize.
+events: 1929 The Sound and the Fury | 1930 As I Lay Dying | 1936 Absalom, Absalom! | 1949 Nobel Prize
+works: The Sound and the Fury (1929) :: A fallen family told by four voices | As I Lay Dying (1930) :: A family carries a coffin | Absalom, Absalom! (1936) :: A Southern dynasty collapses | Light in August (1932) :: Race and identity
+start: As I Lay Dying :: Short, with fifteen narrators.
+themes: The past, Race, Decline, Guilt
+style: Long, winding sentences and shifting time.
+world: The American South after slavery.
+legacy: Hugely influential in Latin America and the South.
+after: joyce, conrad, melville
+before: garcia-marquez, morrison, rulfo
+prize: Nobel Prize in Literature, 1949
+quote: The past is never dead. It's not even past. :: Requiem for a Nun
+
+== baldwin
+name: James Baldwin
+native: James Baldwin
+span: 1924 1987
+place: New York, USA > Saint-Paul-de-Vence, France
+nation: American
+era: postwar
+as: Novelist, essayist
+intro: The great essayist of race and love in America.
+bio: Baldwin grew up in Harlem and was a teenage preacher. At twenty-four he left for Paris, partly to escape American racism. // His essays on race, sexuality and America made him a leading voice of the civil rights movement. He lived much of his later life in southern France.
+events: 1953 Go Tell It on the Mountain | 1955 Notes of a Native Son | 1963 The Fire Next Time | 1987 Dies in France
+works: Go Tell It on the Mountain (1953) :: A boy, a church and a father | The Fire Next Time (1963) :: Letters on race and faith | Giovanni's Room (1956) :: A love story in Paris | Notes of a Native Son (1955) :: Essays
+start: The Fire Next Time :: Short and fierce.
+themes: Race, Love, Faith, Identity
+style: Sermon-like cadences and moral clarity.
+world: Harlem, Paris and the civil rights movement.
+legacy: One of the great American prose stylists.
+after: dostoevsky, dickens
+before: morrison, Ta-Nehisi Coates
+
+== morrison
+name: Toni Morrison
+native: Chloe Wofford
+span: 1931 2019
+place: Lorain, USA > New York, USA
+nation: American
+era: contemporary
+as: Novelist, editor
+intro: The Nobel-winning novelist who gave Black American memory a mythic voice.
+bio: Morrison worked as an editor at Random House, where she helped publish many Black writers, and wrote at dawn while raising two sons. // Beloved, inspired by a true story, was a landmark. She won the Nobel Prize in 1993, the first Black woman to do so.
+events: 1970 The Bluest Eye | 1987 Beloved | 1993 Nobel Prize
+works: Beloved (1987) :: A mother haunted by the child she killed | Song of Solomon (1977) :: A man's search for his roots | The Bluest Eye (1970) :: A girl who wants blue eyes | Sula (1973) :: Two friends, one town
+start: Sula :: Short and strong.
+themes: Memory, Slavery, Motherhood, Community
+style: Lyrical, mythic and vivid.
+world: Black America from slavery to the present.
+legacy: Expanded American literature.
+after: faulkner, baldwin
+prize: Nobel Prize in Literature, 1993
+
+== achebe
+name: Chinua Achebe
+native: Chinua Achebe
+span: 1930 2013
+place: Ogidi, Nigeria > Boston, USA
+nation: Nigerian
+era: postwar
+as: Novelist
+intro: The father of the modern African novel.
+bio: Achebe was raised in a Christian home in an Igbo village. He read Conrad and decided to tell the African side. // Things Fall Apart (1958) is among the most-read African books. He later supported the Biafran cause during the Nigerian civil war and taught in the US.
+events: 1958 Things Fall Apart | 1967 Biafran war begins | 1987 Anthills of the Savannah
+works: Things Fall Apart (1958) :: An Igbo leader and the coming of the British | Arrow of God (1964) :: A priest and a colonial clash | A Man of the People (1966) :: Corruption after independence | Anthills of the Savannah (1987) :: A coup
+start: Things Fall Apart :: Short and unforgettable.
+themes: Colonialism, Tradition, Change, Pride
+style: Spare and proverb-rich.
+world: Igbo society and colonial Nigeria.
+legacy: Helped begin modern African literature.
+after: conrad, yeats
+before: Chimamanda Ngozi Adichie
+
+== coetzee
+name: J. M. Coetzee
+native: John Maxwell Coetzee
+span: 1940 -
+place: Cape Town, South Africa >
+nation: South African-Australian
+era: contemporary
+as: Novelist
+intro: A cool, exact novelist of conscience under apartheid.
+bio: Coetzee was a professor of literature in Cape Town and a programmer before writing. His novels are brief, bare and morally hard. // He won the Booker Prize twice and the Nobel in 2003. He emigrated to Australia in 2002.
+events: 1980 Waiting for the Barbarians | 1983 Life & Times of Michael K | 1999 Disgrace | 2003 Nobel Prize
+works: Disgrace (1999) :: A professor falls in post-apartheid South Africa | Waiting for the Barbarians (1980) :: An empire's magistrate | Life & Times of Michael K (1983) :: A man flees war | Foe (1986) :: A retelling of Robinson Crusoe
+start: Waiting for the Barbarians :: A parable.
+themes: Complicity, Power, Animals, Guilt
+style: Austere and precise.
+world: Apartheid and after.
+legacy: A Nobel laureate and Booker winner twice.
+after: beckett, kafka, defoe, dostoevsky
+prize: Nobel Prize in Literature, 2003
+
+== rushdie
+name: Salman Rushdie
+native: Salman Rushdie
+span: 1947 -
+place: Bombay, India >
+nation: British-American
+era: contemporary
+as: Novelist
+intro: The novelist who brought the Indian subcontinent into English with a rush of magic and jokes.
+bio: Rushdie was born in Bombay and educated at Cambridge. Midnight's Children (1981) won the Booker Prize. // The Satanic Verses (1988) led to a fatwa calling for his death, and he spent years in hiding. In 2022 he was stabbed on stage in New York and survived.
+events: 1981 Midnight's Children | 1989 Fatwa issued | 2022 Attacked | 2024 Knife
+works: Midnight's Children (1981) :: A boy born at India's independence | The Satanic Verses (1988) :: Two men fall from a plane | Shame (1983) :: Pakistan | Knife (2024) :: An account of the attack
+start: Midnight's Children :: Rich and exuberant.
+themes: Migration, History, Identity, Freedom of speech
+style: Magical realism and wordplay.
+world: India, Pakistan and Britain.
+legacy: Reshaped English fiction.
+after: garcia-marquez, joyce
+before: Arundhati Roy

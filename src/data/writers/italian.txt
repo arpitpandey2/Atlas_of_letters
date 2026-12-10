@@ -1,0 +1,277 @@
+# Italian
+
+== dante
+name: Dante Alighieri
+native: Dante Alighieri
+span: 1265 1321
+place: Florence, Italy > Ravenna, Italy
+nation: Florentine
+era: medieval
+as: Poet
+intro: The poet who walked through hell, purgatory and paradise, and made Italian a literary language.
+bio: Dante was a Florentine politician as well as a poet. In 1302 the rival faction took power and condemned him to death if he returned. He never saw his city again. // In exile he wrote the Divine Comedy, a journey through the afterlife guided first by Virgil and then by Beatrice, the woman he had loved since childhood.
+events: 1274 First sees Beatrice, by his own account | 1290 Beatrice dies | 1302 Exiled from Florence | 1321 Completes Paradiso and dies in Ravenna
+works: The Divine Comedy (1321) :: A journey through hell, purgatory and heaven | Inferno (c. 1314) :: The first part: nine circles of the damned | La Vita Nuova (1294) :: Poems and prose on his love for Beatrice
+start: Inferno :: The most dramatic part. Read it with notes.
+themes: Sin, Justice, Love, Exile
+style: Precise, visual and compressed, in interlocking three-line stanzas he invented.
+world: The warring city-states of Italy and the struggle between pope and emperor.
+legacy: With one poem he made the Tuscan dialect the basis of Italian.
+after: virgil, ovid, aristotle, augustine, boethius
+before: petrarch, boccaccio, chaucer, milton, eliot, akhmatova
+fact: He put several of his personal and political enemies in hell, by name.
+quote: All hope abandon, ye who enter here. :: Inferno, canto 3
+
+== petrarch
+name: Petrarch
+native: Francesco Petrarca
+span: 1304 1374
+place: Arezzo, Italy > Arquà, Italy
+nation: Italian
+era: medieval
+as: Poet, scholar
+school: Humanism
+intro: The inventor of the love sonnet as Europe came to know it, and the first humanist.
+bio: Petrarch grew up near the papal court at Avignon. There, he says, he saw a woman called Laura in church in 1327 and loved her hopelessly for the rest of his life. // He hunted for lost Latin manuscripts, wrote letters to dead Romans, and hoped to be remembered for his Latin works. Instead it was his Italian sonnets that conquered Europe.
+events: 1327 First sees Laura | 1341 Crowned poet laureate in Rome | 1345 Discovers Cicero's letters in Verona | 1348 Laura dies in the plague
+works: Canzoniere (1374) :: 366 poems to Laura, in life and after her death | Secretum (c. 1350) :: A dialogue with Saint Augustine about his own faults | Letters on Familiar Matters (1366) :: Letters to friends and to the ancients
+start: Canzoniere :: Start with the first sonnet, which looks back on it all.
+themes: Unrequited love, Time, Fame, The divided self
+style: Smooth, balanced and musical.
+world: Italy and Avignon in the century of the Black Death.
+legacy: The Petrarchan sonnet shaped love poetry from Spain to England for three centuries.
+after: dante, cicero, augustine, horace
+before: boccaccio, shakespeare, camoes, tasso
+fact: He climbed Mont Ventoux in 1336 just for the view, and is sometimes called the first modern tourist.
+
+== boccaccio
+name: Giovanni Boccaccio
+native: Giovanni Boccaccio
+span: 1313 1375
+place: Certaldo or Florence, Italy > Certaldo, Italy
+nation: Florentine
+era: medieval
+as: Prose writer, poet
+intro: The author of the Decameron, a hundred tales told while the plague raged outside.
+bio: A merchant's illegitimate son, Boccaccio was sent to Naples to learn banking and learned to write instead. He was in Florence when the Black Death killed perhaps half the city. // His Decameron imagines ten young people escaping to the hills and telling stories, funny, bawdy and tragic. It founded Italian prose.
+events: 1327 Sent to Naples | 1348 The Black Death strikes Florence | 1350 Meets Petrarch | 1373 Gives public lectures on Dante
+works: The Decameron (1353) :: A hundred tales told over ten days | Life of Dante (c. 1355) :: The first biography of the poet | On Famous Women (1374) :: 106 lives of women
+start: The Decameron :: Read the introduction on the plague, then any day's stories.
+themes: Wit, Love, Fortune, Trickery
+style: Lively, flexible prose that can be elegant or earthy.
+world: Florence during and after the Black Death.
+legacy: Chaucer and Shakespeare both took plots from him.
+after: dante, petrarch, ovid
+before: chaucer, shakespeare, cervantes, moliere
+fact: He added the word "Divine" to the title of Dante's Comedy.
+
+== machiavelli
+name: Niccolò Machiavelli
+native: Niccolò Machiavelli
+span: 1469 1527
+place: Florence, Italy > Florence, Italy
+nation: Florentine
+era: renaissance
+as: Political writer, playwright
+intro: The diplomat who described how power really works, and gave his name to cunning.
+bio: Machiavelli served the Florentine republic for fourteen years as a diplomat, meeting kings, popes and Cesare Borgia. When the Medici returned in 1512 he was sacked, tortured and sent to his farm. // There he wrote The Prince, a short handbook for rulers that separates politics from morality. It was published after his death.
+events: 1498 Becomes a secretary of the Florentine republic | 1512 Dismissed when the Medici return | 1513 Tortured, released, and writes The Prince
+works: The Prince (1532) :: How to win and keep power | Discourses on Livy (1531) :: In praise of republics | The Mandrake (1518) :: A wicked stage comedy
+start: The Prince :: Under a hundred pages, and still shocking.
+themes: Power, Fortune, Necessity, The state
+style: Cold, clear and direct.
+world: Italy invaded by France and Spain, its city-states collapsing.
+legacy: Often called the founder of modern political thought.
+after: cicero, dante
+before: shakespeare, marlowe, nietzsche
+fact: In exile he would change into his court clothes each evening to read the ancient authors.
+
+== tasso
+name: Torquato Tasso
+native: Torquato Tasso
+span: 1544 1595
+place: Sorrento, Italy > Rome, Italy
+nation: Italian
+era: renaissance
+as: Epic poet
+intro: The troubled poet of Jerusalem Delivered, the great epic of the late Renaissance.
+bio: Tasso was a court poet at Ferrara and finished his epic of the First Crusade at thirty-one. Terrified that it was heretical, he rewrote it again and again. // His fears grew into violent delusions, and the duke confined him in a hospital for seven years. He died days before he was to be crowned poet laureate.
+events: 1565 Joins the court at Ferrara | 1575 Completes Jerusalem Delivered | 1579 Confined in the hospital of Sant'Anna | 1586 Released
+works: Jerusalem Delivered (1581) :: Crusaders, sorceresses and doomed lovers at the siege of Jerusalem | Aminta (1573) :: A pastoral play of shepherds in love
+start: Jerusalem Delivered :: Try the episodes of Tancred and Clorinda, and Armida's garden.
+themes: Duty, Love, Faith, Enchantment
+style: Rich, melancholy and musical.
+world: Counter-Reformation Italy, under the eye of the Inquisition.
+legacy: A hero to the Romantics, who saw him as the misunderstood genius. Goethe wrote a play about him.
+after: virgil, dante, petrarch, homer
+before: milton, goethe, byron
+fact: Monteverdi and Handel both set scenes from his epic to music.
+
+== goldoni
+name: Carlo Goldoni
+native: Carlo Goldoni
+span: 1707 1793
+place: Venice, Italy > Paris, France
+nation: Venetian
+era: enlightenment
+as: Playwright
+intro: The Venetian who turned masked clowning into real comedy about real people.
+bio: Goldoni was a lawyer who could not stay away from the theatre. Italian comedy then meant improvised farce with stock masks. // He wrote out full scripts and put shopkeepers, servants and gondoliers on stage as they actually spoke. In one season he wrote sixteen plays. Hounded by rivals, he moved to Paris and died there in poverty.
+events: 1748 Becomes house playwright for a Venetian company | 1750 Writes sixteen comedies in one season | 1762 Leaves Venice for Paris
+works: The Servant of Two Masters (1746) :: A hungry servant takes two jobs at once | The Mistress of the Inn (1753) :: An innkeeper outwits a woman-hater | The Coffee House (1750) :: Gossip and gambling on a Venetian square
+start: The Servant of Two Masters :: Still one of the funniest plays in the repertoire.
+themes: Class, Common sense, Deception, City life
+style: Natural, quick dialogue, often in Venetian dialect.
+world: Venice in its last, pleasure-loving century as a republic.
+legacy: The father of modern Italian comedy.
+after: moliere
+before: pirandello
+fact: The hit play One Man, Two Guvnors is a modern version of his Servant of Two Masters.
+
+== leopardi
+name: Giacomo Leopardi
+native: Giacomo Leopardi
+span: 1798 1837
+place: Recanati, Italy > Naples, Italy
+nation: Italian
+era: romanticism
+as: Poet, philosopher
+intro: Italy's greatest modern poet, a lucid voice of sorrow and longing.
+bio: Leopardi grew up in a small hill town, in his father's huge library, where years of solitary study ruined his health and his eyesight. // He concluded that nature is indifferent and that happiness is an illusion, and wrote about it in poems of calm, unforgettable beauty. He died at thirty-eight.
+events: 1819 Writes The Infinite | 1822 Leaves Recanati for the first time | 1831 Publishes the Canti
+works: Canti (1831) :: His collected poems | The Infinite (1819) :: Fifteen lines on a hill, a hedge and endless space | Small Moral Works (1827) :: Ironic dialogues on human unhappiness | Zibaldone (1898) :: A 4,500-page notebook of thoughts
+start: The Infinite :: One of the most famous poems in Italian.
+themes: Longing, Illusion, Nature, Unhappiness
+style: Pure, simple and classical, with deep feeling held in check.
+world: Italy divided and occupied, after Napoleon.
+legacy: Schopenhauer and Nietzsche both admired him as a thinker.
+after: petrarch, dante, homer
+before: nietzsche, calvino, beckett
+fact: By his teens he had taught himself Greek, Hebrew and several modern languages.
+
+== manzoni
+name: Alessandro Manzoni
+native: Alessandro Manzoni
+span: 1785 1873
+place: Milan, Italy > Milan, Italy
+nation: Italian
+era: romanticism
+as: Novelist, poet
+intro: The author of The Betrothed, the novel that gave Italy a common language.
+bio: Manzoni was a Milanese aristocrat and a grandson of the reformer Beccaria. He wrote one novel and spent twenty years on it. // The Betrothed follows two peasants kept from marrying by a local tyrant, through famine, war and plague. He rewrote it in Tuscan Italian so the whole country could read it.
+events: 1810 Returns to the Catholic faith | 1827 Publishes The Betrothed | 1842 Publishes the final, revised edition | 1860 Becomes a senator of united Italy
+works: The Betrothed (1827) :: Two lovers kept apart in plague-struck Lombardy | The Fifth of May (1821) :: An ode on the death of Napoleon | The Column of Infamy (1840) :: A study of a plague-time injustice
+start: The Betrothed :: Every Italian reads it at school, for good reason.
+themes: Providence, Justice, The poor, Power
+style: Warm, ironic and humane.
+world: Italy under Austrian rule, moving toward unification.
+legacy: Verdi wrote his Requiem in his memory.
+after: Walter Scott, dante
+before: verga, eco
+fact: He said he went to Florence to "rinse his clothes in the Arno", meaning to fix his novel's language.
+
+== verga
+name: Giovanni Verga
+native: Giovanni Verga
+span: 1840 1922
+place: Catania, Sicily > Catania, Sicily
+nation: Italian
+era: realism
+as: Novelist, short story writer
+school: Verismo
+intro: The Sicilian realist who let fishermen and peasants tell their own stories.
+bio: Verga began with fashionable society novels in Florence and Milan. Then he turned back to the Sicily of his childhood and found his real subject. // He invented a style in which the author disappears and the village itself seems to speak. His people struggle against poverty and always lose.
+events: 1865 Leaves Sicily for Florence | 1880 Publishes Life in the Fields | 1881 Publishes The House by the Medlar Tree | 1893 Returns to Catania
+works: The House by the Medlar Tree (1881) :: A fishing family ruined by one bad venture | Mastro-don Gesualdo (1889) :: A self-made man despised by all | Cavalleria Rusticana (1880) :: Jealousy and a knife fight at Easter
+start: Cavalleria Rusticana :: A few pages of pure tension, later an opera.
+themes: Poverty, Family, Fate, Honour
+style: Impersonal and choral, full of local proverbs.
+world: Sicily after Italian unification, poor and neglected.
+legacy: The source of Italian neorealism in fiction and film.
+after: flaubert, zola, manzoni
+before: pirandello
+fact: Visconti's classic film La Terra Trema is based on his novel.
+
+== pirandello
+name: Luigi Pirandello
+native: Luigi Pirandello
+span: 1867 1936
+place: Agrigento, Sicily > Rome, Italy
+nation: Italian
+era: modernism
+as: Playwright, novelist
+intro: The playwright who asked whether anyone has a real self at all.
+bio: Pirandello's family was ruined when their sulphur mine flooded, and his wife's mind broke under the shock. He cared for her at home for years while teaching and writing. // His plays show characters trapped in the roles others give them. Six Characters caused a riot at its first night and then swept the world.
+events: 1903 The family mine floods | 1921 Six Characters in Search of an Author opens | 1934 Awarded the Nobel Prize
+works: Six Characters in Search of an Author (1921) :: Unfinished characters invade a rehearsal | Henry IV (1922) :: A man who may be only pretending to be mad | The Late Mattia Pascal (1904) :: A man declared dead tries a new life | One, No One and One Hundred Thousand (1926) :: A nose starts an identity crisis
+start: Six Characters in Search of an Author :: It broke the stage open.
+themes: Identity, Illusion, Madness, Theatre itself
+style: Argumentative, ironic and theatrical.
+world: Italy from unification to Fascism.
+legacy: The ancestor of Beckett, Ionesco and the theatre of the absurd.
+after: verga, goldoni
+before: beckett, sartre, borges
+fact: He asked to be buried with no ceremony, in a pauper's hearse.
+prize: Nobel Prize in Literature, 1934
+
+== primo-levi
+name: Primo Levi
+native: Primo Levi
+span: 1919 1987
+place: Turin, Italy > Turin, Italy
+nation: Italian
+era: postwar
+as: Memoirist, chemist
+intro: The chemist from Turin who survived Auschwitz and described it with a scientist's clarity.
+bio: Levi was a young Jewish chemist when he was captured as a partisan and deported to Auschwitz in 1944. His training got him work in a laboratory, which helped him live. // He came home, managed a paint factory for thirty years, and wrote. His books refuse both hatred and consolation.
+events: 1943 Captured with a partisan band | 1944 Deported to Auschwitz | 1945 Liberated by the Red Army | 1947 If This Is a Man is published
+works: If This Is a Man (1947) :: Eleven months in Auschwitz | The Truce (1963) :: The long journey home | The Periodic Table (1975) :: His life told through chemical elements | The Drowned and the Saved (1986) :: Last essays on memory and guilt
+start: If This Is a Man :: Calm, exact and essential.
+themes: Memory, Survival, Dignity, Witness
+style: Measured and precise.
+world: Fascist Italy, the Holocaust and post-war Europe.
+legacy: One of the most important witnesses of the twentieth century.
+after: dante
+fact: In the camp he recited Dante's canto of Ulysses from memory to a fellow prisoner.
+
+== calvino
+name: Italo Calvino
+native: Italo Calvino
+span: 1923 1985
+place: Santiago de las Vegas, Cuba > Siena, Italy
+nation: Italian
+era: postwar
+as: Novelist, short story writer
+school: Postmodernism
+intro: The playful inventor who made fiction out of fairy tales, tarot cards and invisible cities.
+bio: Calvino grew up on the Italian Riviera and fought as a partisan in the Second World War. He began as a realist and moved steadily toward fantasy and games. // Each of his books sets itself a different puzzle: a baron who lives in the trees, a traveller describing imaginary cities, a novel that keeps starting again.
+events: 1944 Joins the partisans | 1956 Publishes his collection of Italian Folktales | 1967 Moves to Paris | 1979 Publishes If on a Winter's Night a Traveller
+works: Invisible Cities (1972) :: Marco Polo describes fifty-five cities to Kublai Khan | If on a Winter's Night a Traveller (1979) :: You, the reader, chase a novel that keeps breaking off | The Baron in the Trees (1957) :: A boy climbs a tree and never comes down | Cosmicomics (1965) :: Love stories from the Big Bang onward
+start: Invisible Cities :: Short, strange and beautiful.
+themes: Imagination, Storytelling, Lightness, Order
+style: Clear, light and exact.
+world: Post-war Italy and the Paris of experimental writing.
+legacy: A central figure of postmodern fiction worldwide.
+after: borges, leopardi, boccaccio
+before: eco, rushdie
+fact: He died before he could deliver the lectures now published as Six Memos for the Next Millennium. He had written five.
+
+== eco
+name: Umberto Eco
+native: Umberto Eco
+span: 1932 2016
+place: Alessandria, Italy > Milan, Italy
+nation: Italian
+era: contemporary
+as: Novelist, scholar
+intro: The professor of signs who wrote a medieval murder mystery and sold fifty million copies.
+bio: Eco was an expert on medieval philosophy and on semiotics, the study of signs, and wrote witty newspaper columns on everything from comics to football. // At forty-eight he published his first novel, a detective story set in a monastery. It became a global bestseller and showed that a learned book could be a page-turner.
+events: 1954 Writes his thesis on Thomas Aquinas | 1975 Becomes professor of semiotics at Bologna | 1980 Publishes The Name of the Rose
+works: The Name of the Rose (1980) :: A friar investigates murders in an abbey library | Foucault's Pendulum (1988) :: Three editors invent a conspiracy that comes true | The Prague Cemetery (2010) :: The forging of a hateful lie | Baudolino (2000) :: A cheerful liar in the Middle Ages
+start: The Name of the Rose :: Skim the first hundred pages if you must. The rest flies.
+themes: Signs, Books, Truth, Conspiracy
+style: Learned, playful and packed with references.
+world: Italy in the age of mass media.
+legacy: He made the historical mystery intellectually respectable.
+after: borges, joyce, manzoni, calvino
+fact: His personal library held about thirty thousand books.

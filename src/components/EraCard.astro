@@ -1,0 +1,13 @@
+---
+import { byEra, motif } from '../data/index.js';
+const { era } = Astro.props;
+const list = byEra[era.id];
+const names = list.slice().sort((a, b) => b.works.length - a.works.length).slice(0, 3).map((w) => w.name.split(' ').slice(-1)[0]);
+---
+<a class="ecard" href={`/eras/${era.id}/`} style={`--era:${era.color}`}>
+  <span class="ecard-motif" style={`background-image:${motif(era.id)}`}></span>
+  <span class="ecard-top"><b>{String(era.n).padStart(2, '0')}</b><span>{era.range}</span></span>
+  <span class="ecard-name">{era.name}</span>
+  <span class="ecard-line">{era.line}</span>
+  <span class="ecard-foot"><span>{era.concerns.slice(0, 3).join(' · ')}</span><span class="ecard-count">{list.length} writers</span></span>
+</a>

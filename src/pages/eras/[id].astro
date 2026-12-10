@@ -1,0 +1,86 @@
+---
+import Base from '../../layouts/Base.astro';
+import River from '../../components/River.astro';
+import WriterCard from '../../components/WriterCard.astro';
+import { ERAS, LANGUAGES, byEra, motif } from '../../data/index.js';
+
+export function getStaticPaths() {
+  return ERAS.map((era) => ({ params: { id: era.id }, props: { era } }));
+}
+const { era } = Astro.props;
+const list = byEra[era.id];
+const groups = LANGUAGES.map((l) => ({ l, ws: list.filter((w) => w.lang === l.id) })).filter((g) => g.ws.length);
+const i = ERAS.indexOf(era);
+const prev = ERAS[i - 1];
+const next = ERAS[i + 1];
+---
+<Base title={era.name} description={`${era.name} (${era.range}): ${era.line} ${list.length} writers.`} accent={era.color}>
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-motif" style={`background-image:${motif(era.id)}`}></div>
+    <span class="ghost" aria-hidden="true">{String(era.n).padStart(2, '0')}</span>
+    <div class="wrap hero-in">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/eras/">Eras</a><span>/</span><span>{era.name}</span></nav>
+      <p class="eyebrow"><b>Era {String(era.n).padStart(2, '0')}</b> of {String(ERAS.length).padStart(2, '0')}</p>
+      <h1 class="display h1">{era.name}</h1>
+      <p class="lead">{era.line}</p>
+      <dl class="hero-meta">
+        <div><dt>Years</dt><dd>{era.range}</dd></div>
+        <div><dt>Writers</dt><dd>{list.length}</dd></div>
+        <div><dt>Languages</dt><dd>{groups.length}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="reveal">
+        <div class="prose prose--big"><p>{era.overview}</p></div>
+        <p class="side-title" style="margin-top:36px">What they wrote about</p>
+        <div class="chips">{era.concerns.map((c) => <span class="chip chip--era">{c}</span>)}</div>
+      </div>
+      <aside class="reveal">
+        <p class="side-title">Meanwhile, in the world</p>
+        <ol class="tl">{era.events.map(([y, t]) => <li><b>{y}</b><span>{t}</span></li>)}</ol>
+      </aside>
+    </div>
+  </section>
+
+  {list.length > 1 && (
+    <section class="section section--tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><b>Side by side</b></p>
+          <h2 class="display h2">The lives of this era</h2>
+        </div>
+        <div class="reveal"><River list={list} label={`Writers of the ${era.name} on a timeline`} /></div>
+      </div>
+    </section>
+  )}
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><b>{list.length} writers</b></p>
+        <h2 class="display h2">Writers of the {era.name}</h2>
+      </div>
+      {groups.map(({ l, ws }) => (
+        <>
+          <div class="group-title">
+            <h3><a href={`/languages/${l.id}/`}>{l.name}</a></h3>
+            <span lang={l.code}>{l.native}</span>
+            <span>· {ws.length}</span>
+          </div>
+          <div class="w-grid">{ws.map((w) => <WriterCard w={w} show="role" />)}</div>
+        </>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <nav class="wrap pager" aria-label="Other eras">
+      {prev ? <a href={`/eras/${prev.id}/`} style={`--era:${prev.color}`}><small>Earlier</small><span>{prev.name}</span></a> : <span></span>}
+      {next ? <a class="next" href={`/eras/${next.id}/`} style={`--era:${next.color}`}><small>Later</small><span>{next.name}</span></a> : <span></span>}
+    </nav>
+  </section>
+</Base>

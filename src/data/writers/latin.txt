@@ -1,0 +1,193 @@
+# Latin
+
+== cicero
+name: Cicero
+native: Marcus Tullius Cicero
+span: -106 -43
+place: Arpinum, Italy > Formiae, Italy
+nation: Roman
+era: ancient
+as: Orator, statesman, philosopher
+intro: Rome's greatest orator, whose prose became the model for Latin itself.
+bio: A provincial with no famous ancestors, Cicero talked his way to the top of Roman politics and became consul. He spent his life defending a republic that was collapsing around him. // His speeches, philosophical works and hundreds of private letters survive. He was killed on Mark Antony's orders.
+events: 63BCE As consul, exposes Catiline's conspiracy | 58BCE Exiled for a year | 44BCE Attacks Antony in the Philippics | 43BCE Murdered; his hands are displayed in the Forum
+works: Catilinarian Orations (63 BCE) :: Four speeches against a plot | On Duties (44 BCE) :: A guide to living honourably | Letters to Atticus (68 BCE) :: The fall of the Republic, day by day | On the Republic (51 BCE) :: The ideal state
+start: Letters to Atticus :: The private man, anxious and witty.
+themes: Duty, The republic, Friendship, Eloquence
+style: Long, balanced, rhythmical sentences that became the standard of good Latin.
+world: The last violent decades of the Roman Republic.
+legacy: Renaissance humanism began with the rediscovery of his letters.
+after: plato, aristotle
+before: augustine, petrarch, montaigne
+fact: Petrarch found his lost letters in 1345 and was so moved that he wrote Cicero a reply.
+
+== lucretius
+name: Lucretius
+native: Titus Lucretius Carus
+span: ~-99 ~-55
+place: Italy >
+nation: Roman
+era: ancient
+as: Poet, philosopher
+school: Epicureanism
+intro: The poet who explained the universe as atoms and empty space, in order to free people from fear.
+bio: Almost nothing is known of Lucretius. He left one long poem that sets out the teaching of the Greek philosopher Epicurus: the world is made of atoms, the gods do not interfere, and death is nothing to fear. // It is science written as great poetry, and it vanished for a thousand years.
+events: c.55BCE Dies with the poem unrevised | 1417 A manuscript is found in a German monastery
+works: On the Nature of Things (c. 55 BCE) :: The universe explained in six books of verse
+start: On the Nature of Things, Book 3 :: The famous argument against fearing death.
+themes: Nature, Death, Fear, Reason
+style: Urgent and vivid, sweetening hard ideas, as he says, like honey on the rim of a cup of medicine.
+world: Rome in the violent last years of the Republic.
+legacy: Its rediscovery in 1417 fed the Renaissance and modern science.
+before: virgil, montaigne
+fact: The poem survived the Middle Ages in a single line of copies.
+
+== catullus
+name: Catullus
+native: Gaius Valerius Catullus
+span: ~-84 ~-54
+place: Verona, Italy > Rome, Italy
+nation: Roman
+era: ancient
+as: Lyric poet
+intro: The young poet of love and hate, whose short poems still sound like someone speaking today.
+bio: Catullus came from Verona to Rome and joined a circle of fashionable new poets. He died at about thirty. // His 116 poems include tender love lyrics to a woman he calls Lesbia, an elegy for his brother, and insults too obscene to be printed in English for centuries.
+events: c.62BCE Arrives in Rome | 57BCE Serves on a governor's staff in Bithynia and visits his brother's grave
+works: Poems (c. 55 BCE) :: 116 poems of love, friendship, grief and abuse
+start: Poem 5 :: "Let us live, my Lesbia, and love." Then Poem 85.
+themes: Love, Jealousy, Friendship, Grief
+style: Colloquial, quick and intense, moving from tenderness to fury in a line.
+world: Fashionable Rome in the last years of the Republic.
+legacy: The founder of the personal love lyric in Latin.
+after: sappho
+before: ovid, horace
+fact: His two-line poem "I hate and I love" is one of the shortest famous poems in any language.
+
+== virgil
+name: Virgil
+native: Publius Vergilius Maro
+span: -70 -19
+place: Near Mantua, Italy > Brundisium, Italy
+nation: Roman
+era: ancient
+as: Epic poet
+intro: Rome's national poet, author of the Aeneid, and Dante's guide through hell.
+bio: A farmer's son from northern Italy, Virgil was shy, sickly and a perfectionist. He wrote poems of shepherds, then of farming, and finally the epic of Rome's founding, at the request of the emperor Augustus. // He died before finishing it and asked for it to be burned. Augustus refused.
+events: c.38BCE Publishes the Eclogues | 29BCE Completes the Georgics | 19BCE Dies with the Aeneid unfinished
+works: The Aeneid (19 BCE) :: A Trojan refugee founds the line of Rome | The Georgics (29 BCE) :: A poem on farming, and on work and loss | The Eclogues (c. 38 BCE) :: Ten pastoral poems
+start: The Aeneid, Books 2 and 4 :: The fall of Troy, and the tragedy of Dido.
+themes: Duty, Empire, Exile, Loss
+style: Musical, melancholy and polished line by line.
+world: The end of the civil wars and the start of the Roman Empire under Augustus.
+legacy: The central poet of European education for 1,500 years.
+after: homer, lucretius
+before: dante, milton, ovid, camoes
+fact: He is said to have written only a few finished lines a day.
+quote: I sing of arms and the man. :: The Aeneid, opening line
+
+== horace
+name: Horace
+native: Quintus Horatius Flaccus
+span: -65 -8
+place: Venusia, Italy > Rome, Italy
+nation: Roman
+era: ancient
+as: Lyric poet, satirist
+intro: The poet of the good life, moderation and the passing day.
+bio: The son of a freed slave, Horace fought on the losing side at Philippi and returned to Rome with nothing. His poems won him a patron, Maecenas, and a small farm in the Sabine hills. // His Odes brought the metres of Greek lyric into Latin. They praise friendship, wine and contentment, knowing time is short.
+events: 42BCE Fights for Brutus at Philippi | c.33BCE Is given the Sabine farm | 23BCE Publishes three books of Odes
+works: Odes (23 BCE) :: Lyric poems on love, wine, friendship and time | Satires (c. 35 BCE) :: Conversational poems on Roman life | The Art of Poetry (c. 19 BCE) :: Advice to writers, in verse
+start: Odes, Book 1 :: Includes the poem with "carpe diem".
+themes: Moderation, Time, Friendship, Contentment
+style: Compact, perfectly placed words, with a gentle irony about himself.
+world: Rome settling into peace under Augustus.
+legacy: The most quoted Latin poet. English verse from Marvell to Auden learned from him.
+after: sappho, catullus
+before: Pope, petrarch
+fact: "Carpe diem", seize the day, is his phrase.
+quote: Seize the day, and trust as little as you can in tomorrow. :: Odes 1.11
+
+== ovid
+name: Ovid
+native: Publius Ovidius Naso
+span: -43 17
+place: Sulmo, Italy > Tomis, on the Black Sea
+nation: Roman
+era: ancient
+as: Poet
+intro: The witty storyteller of the Metamorphoses, exiled to the edge of the empire.
+bio: Ovid was the most popular poet in Rome, famous for clever poems about love and seduction. In 8 CE the emperor Augustus suddenly banished him to a frontier town on the Black Sea. // He never returned. His great poem of myths, in which everything changes shape, became Europe's main source for classical legend.
+events: c.16BCE Publishes the Amores | 2BCE The Art of Love appears | 8 Completes the Metamorphoses and is exiled | 17 Dies in Tomis
+works: Metamorphoses (8) :: 250 myths of transformation in one flowing poem | The Art of Love (c. 2 BCE) :: A mock handbook of seduction | Tristia (c. 12) :: Poems of sorrow from exile | Heroides (c. 15 BCE) :: Letters from mythical heroines
+start: Metamorphoses :: Dip in anywhere. Try Daphne, Narcissus or Pyramus and Thisbe.
+themes: Change, Desire, Exile, Storytelling
+style: Fast, graceful and sly, with a storyteller's delight in surprise.
+world: The Rome of Augustus, peaceful and increasingly controlled.
+legacy: The mythology handbook of painters and poets, from Chaucer and Shakespeare onward.
+after: virgil, catullus
+before: chaucer, shakespeare, dante, mandelstam
+fact: He blamed his exile on "a poem and a mistake", and never said what the mistake was.
+
+== seneca
+name: Seneca
+native: Lucius Annaeus Seneca
+span: ~-4 65
+place: Córdoba, Spain > Rome, Italy
+nation: Roman
+era: ancient
+as: Philosopher, playwright, statesman
+school: Stoicism
+intro: The Stoic who taught calm and self-control while serving as adviser to Nero.
+bio: Born in Spain and raised in Rome, Seneca was exiled, recalled to tutor the young Nero, and for some years effectively ran the empire. // He grew enormously rich while praising poverty, a contradiction he admitted. When Nero turned on him, he was ordered to die and did so calmly.
+events: 41 Exiled to Corsica | 49 Recalled as tutor to Nero | 62 Retires from court | 65 Ordered to take his own life
+works: Letters to Lucilius (c. 65) :: 124 letters on how to live | On the Shortness of Life (c. 49) :: We have enough time, but waste it | Medea (c. 50) :: A tragedy of fury | Thyestes (c. 62) :: The darkest of his revenge plays
+start: On the Shortness of Life :: A short essay that reads like it was written this year.
+themes: Time, Self-control, Death, Anger
+style: Short, pointed sentences made to be remembered.
+world: The court of the early emperors, where favour could mean death.
+legacy: His plays shaped Elizabethan tragedy, and his letters shaped the essay.
+after: euripides
+before: montaigne, shakespeare, marlowe
+fact: Early Christians admired him so much that they forged a correspondence between him and Saint Paul.
+
+== augustine
+name: Augustine of Hippo
+native: Aurelius Augustinus
+span: 354 430
+place: Thagaste, North Africa > Hippo, North Africa
+nation: Roman African
+era: ancient
+as: Theologian, philosopher, bishop
+intro: The writer of the first true autobiography, the story of a restless heart.
+bio: Born in what is now Algeria, Augustine was a brilliant teacher of rhetoric who tried one philosophy after another. He converted to Christianity at thirty-one and became a bishop. // His Confessions examine his own memory, desire and will with a frankness nobody had attempted before.
+events: 371 Goes to study in Carthage | 386 Converts in a garden in Milan | 395 Becomes bishop of Hippo | 410 Rome is sacked; he begins The City of God
+works: Confessions (c. 400) :: His life told as a prayer | The City of God (426) :: History, the fall of Rome and two kinds of love
+start: Confessions :: Begin with Book 2, the stolen pears.
+themes: Memory, Desire, Grace, Time
+style: Passionate and searching, addressed directly to God.
+world: The Roman Empire as it became Christian and began to break apart.
+legacy: He shaped Western Christianity and invented the literature of the inner self.
+after: cicero, plato, virgil
+before: petrarch, dante, rousseau
+fact: As a young man he prayed, in his own words, "Give me chastity, but not yet."
+
+== boethius
+name: Boethius
+native: Anicius Manlius Severinus Boethius
+span: ~480 524
+place: Rome, Italy > Pavia, Italy
+nation: Roman
+era: medieval
+as: Philosopher, statesman
+intro: The last Roman philosopher, who wrote his masterpiece in a prison cell.
+bio: Boethius was a Roman aristocrat who rose to high office under the Gothic king Theodoric and planned to translate all of Plato and Aristotle into Latin. // Accused of treason, he was imprisoned and executed. While waiting, he wrote a dialogue in which Lady Philosophy visits his cell and teaches him why fortune does not matter.
+events: 510 Serves as consul | 522 His two sons are made consuls together | 523 Arrested for treason | 524 Executed
+works: The Consolation of Philosophy (524) :: A prisoner is consoled by Lady Philosophy
+start: The Consolation of Philosophy :: Short, moving, and half of it in verse.
+themes: Fortune, Happiness, Fate, Free will
+style: Calm prose alternating with poems.
+world: Italy under Gothic kings, after the end of the Western Roman Empire.
+legacy: One of the most read books of the Middle Ages, translated by King Alfred, Chaucer and Elizabeth I.
+after: plato, cicero, aristotle
+before: dante, chaucer
+fact: The image of the Wheel of Fortune comes largely from this book.

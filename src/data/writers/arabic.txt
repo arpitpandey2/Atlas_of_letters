@@ -1,0 +1,247 @@
+# Arabic
+
+== imru-al-qais
+name: Imru' al-Qais
+native: امرؤ القيس
+span: ~501 ~544
+place: Najd, Arabia > Ankara, Anatolia, by tradition
+nation: Arab
+era: medieval
+as: Poet
+intro: The wandering prince of pre-Islamic Arabia, often called the father of Arabic poetry.
+bio: Imru' al-Qais was the son of a tribal king, banished by his father for his love of wine, women and verse. // When his father was murdered he spent his life seeking revenge and allies. His great ode set the pattern for the classical Arabic poem.
+events: c.525 His father, king of Kinda, is killed | c.540 Seeks help at the Byzantine court
+works: The Mu'allaqa (c. 530) :: His "Hanging Ode": lost love, a night ride and a storm
+start: The Mu'allaqa :: It opens by asking friends to stop and weep at an abandoned camp.
+themes: Love, Loss, The desert, Revenge
+style: Vivid, sensual description of horses, storms and lovers.
+world: The tribal Arabia of the century before Islam.
+legacy: His opening scene at the deserted campsite was imitated for a thousand years.
+before: al-mutanabbi, abu-nuwas
+fact: Legend says the best pre-Islamic odes were written in gold and hung on the Kaaba in Mecca.
+
+== al-khansa
+name: Al-Khansa
+native: الخنساء
+span: ~575 ~646
+place: Najd, Arabia >
+nation: Arab
+era: medieval
+as: Poet
+intro: The greatest elegist in Arabic, who mourned her brothers for the rest of her life.
+bio: Tumadir bint Amr, known as al-Khansa, belonged to a tribe of central Arabia. Her two brothers were killed in tribal fighting before the coming of Islam. // She poured her grief into laments recited at fairs across Arabia. She later accepted Islam and met the Prophet, who is said to have admired her verse.
+events: c.612 Her brother Mu'awiya is killed | c.615 Her brother Sakhr dies of his wounds | c.629 Converts to Islam
+works: Diwan (c. 630) :: Her collected poems, almost all elegies | Elegies for Sakhr (c. 615) :: Laments for her beloved brother
+start: Elegies for Sakhr :: Short, direct and overwhelming.
+themes: Grief, Family, Honour, Memory
+style: Simple, intense and repetitive, like a cry.
+world: Arabia at the moment Islam appeared.
+legacy: The first major woman poet in Arabic, and the standard for the elegy.
+fact: Her nickname means "gazelle" or "snub-nosed".
+
+== abu-nuwas
+name: Abu Nuwas
+native: أبو نواس
+span: ~756 ~814
+place: Ahvaz, Persia > Baghdad, Iraq
+nation: Arab-Persian
+era: medieval
+as: Poet
+intro: The brilliant, scandalous poet of Baghdad's golden age, who preferred wine to the desert.
+bio: Born to an Arab father and a Persian mother, Abu Nuwas became the favourite poet of the court of Harun al-Rashid and his son. // He mocked the old poems about camels and campsites, and wrote instead about taverns, hunting and love for both boys and women. He was jailed more than once.
+events: c.786 Arrives in Baghdad | c.809 Becomes companion to the caliph al-Amin
+works: Wine Poems (c. 800) :: Songs in praise of the tavern | Diwan (c. 810) :: Collected poems of love, hunting, satire and repentance
+start: Wine Poems :: Witty, musical and frankly joyful.
+themes: Wine, Desire, Rebellion, Repentance
+style: Urbane, playful and technically dazzling.
+world: Abbasid Baghdad at its peak, the richest city on earth.
+legacy: He appears as a comic character in the Thousand and One Nights.
+after: imru-al-qais
+before: al-mutanabbi, hafez, khayyam
+fact: A crater on the planet Mercury is named after him.
+
+== al-jahiz
+name: Al-Jahiz
+native: الجاحظ
+span: ~776 ~868
+place: Basra, Iraq > Basra, Iraq
+nation: Arab, of East African descent
+era: medieval
+as: Prose writer, essayist
+intro: The first master of Arabic prose, endlessly curious and very funny.
+bio: Al-Jahiz grew up poor in Basra, selling fish and listening to scholars in the mosque. He read everything. // He wrote some two hundred books on animals, eloquence, misers, singing girls and much else, wandering from topic to topic with jokes and stories.
+events: c.816 Moves to Baghdad | c.847 Completes the Book of Animals
+works: The Book of Misers (c. 850) :: Comic portraits of the stingy | The Book of Animals (c. 847) :: Seven volumes of natural history and anecdote | The Book of Eloquence and Exposition (c. 850) :: On language and style
+start: The Book of Misers :: Sharp comedy about human meanness.
+themes: Curiosity, Language, Human folly, Nature
+style: Digressive, witty and conversational.
+world: The Abbasid age of translation and debate.
+legacy: He made prose an art in Arabic.
+before: ibn-khaldun
+fact: Tradition says he died when a pile of his own books fell on him.
+
+== al-mutanabbi
+name: Al-Mutanabbi
+native: المتنبي
+span: 915 965
+place: Kufa, Iraq > Near Baghdad, Iraq
+nation: Arab
+era: medieval
+as: Poet
+intro: The proudest and most quoted poet in Arabic.
+bio: Al-Mutanabbi spent his youth among the Bedouin and led a brief revolt, which earned him his name, "the would-be prophet". // He became the star poet of the prince of Aleppo, quarrelled with him, went to Egypt, and wrote brilliant insults when its ruler disappointed him. He was killed by bandits on the road.
+events: c.933 Jailed after leading a revolt | 948 Joins the court of Sayf al-Dawla in Aleppo | 957 Leaves for Egypt | 965 Killed near Baghdad
+works: Diwan (c. 965) :: Odes of praise, battle, pride and satire | Odes to Sayf al-Dawla (c. 950) :: His finest praise poems | Satires on Kafur (c. 960) :: Furious attacks on the ruler of Egypt
+start: Odes to Sayf al-Dawla :: The peak of the Arabic praise poem.
+themes: Pride, Ambition, Courage, Fate
+style: Grand, sonorous and packed with lines that became proverbs.
+world: The Abbasid caliphate breaking up into rival courts.
+legacy: Arabic speakers still quote him daily, often without knowing it.
+after: imru-al-qais, abu-nuwas
+before: al-maarri, darwish
+fact: The story goes that he could have fled his killers but turned back when reminded of his own line boasting of courage.
+
+== al-maarri
+name: Al-Ma'arri
+native: أبو العلاء المعري
+span: 973 1057
+place: Ma'arrat al-Nu'man, Syria > Ma'arrat al-Nu'man, Syria
+nation: Arab
+era: medieval
+as: Poet, philosopher
+intro: The blind sceptic of Syria, who doubted religion and refused to harm any living thing.
+bio: Blinded by smallpox at four, al-Ma'arri had a phenomenal memory and became a famous scholar. After a visit to Baghdad he returned home and rarely left his house again. // He lived as a strict vegan, questioned every faith, and wrote poems of bleak, dry wisdom.
+events: 977 Loses his sight | 1008 Travels to Baghdad | 1010 Returns home to a life of seclusion | c.1033 Writes The Epistle of Forgiveness
+works: The Epistle of Forgiveness (c. 1033) :: A comic tour of heaven and hell to visit dead poets | Unnecessary Necessity (c. 1040) :: Poems of doubt under self-imposed rules | The Tinder Spark (c. 1000) :: His early collection
+start: The Epistle of Forgiveness :: A journey through the afterlife, three centuries before Dante.
+themes: Doubt, Reason, Mortality, Compassion
+style: Learned, ironic and severe.
+world: Syria caught between rival Muslim dynasties and Byzantium.
+legacy: A hero of Arab freethinkers.
+after: al-mutanabbi
+before: dante, khayyam
+fact: He called himself "the double prisoner", of his blindness and his house.
+
+== ibn-khaldun
+name: Ibn Khaldun
+native: ابن خلدون
+span: 1332 1406
+place: Tunis, Tunisia > Cairo, Egypt
+nation: Arab, North African
+era: medieval
+as: Historian, philosopher
+intro: The thinker who asked why civilisations rise and fall, five centuries before sociology.
+bio: Ibn Khaldun served and was jailed by half the rulers of North Africa and Spain. In 1375 he withdrew to a desert fort and wrote the introduction to his world history. // That introduction, the Muqaddimah, explains history through economics, climate and group loyalty. He ended his life as a judge in Cairo.
+events: 1349 Loses his parents to the Black Death | 1377 Completes the Muqaddimah | 1382 Settles in Cairo | 1401 Meets the conqueror Tamerlane outside Damascus
+works: The Muqaddimah (1377) :: An introduction to history, and a theory of how societies work
+start: The Muqaddimah :: Read an abridged edition first.
+themes: Power, Society, Decline, Solidarity
+style: Clear, systematic and argumentative.
+world: North Africa and Spain after the plague, as Muslim rule there fragmented.
+legacy: Often called a founder of sociology, economics and the philosophy of history.
+after: al-jahiz, aristotle
+fact: He was lowered over the walls of besieged Damascus by rope to negotiate with Tamerlane.
+
+== gibran
+name: Kahlil Gibran
+native: جبران خليل جبران
+span: 1883 1931
+place: Bsharri, Lebanon > New York City, USA
+nation: Lebanese-American
+era: modernism
+as: Poet, painter
+school: Mahjar movement
+intro: The author of The Prophet, one of the best-selling books of all time.
+bio: Gibran emigrated from a mountain village in Lebanon to Boston as a boy. He studied art in Paris and wrote in Arabic before turning to English. // The Prophet, twenty-six short sermons on love, work and death, sold slowly at first and then never stopped. In Arabic he was a rebel who helped free the language from old forms.
+events: 1895 Emigrates to Boston | 1912 Settles in New York | 1920 Leads the Pen League of émigré Arab writers | 1923 The Prophet is published
+works: The Prophet (1923) :: A sage answers a city's questions before he sails | Broken Wings (1912) :: A doomed first love in Beirut | The Madman (1918) :: Parables and poems | Sand and Foam (1926) :: A book of aphorisms
+start: The Prophet :: Ninety pages, read at weddings and funerals everywhere.
+themes: Love, Freedom, The spirit, Exile
+style: Biblical, simple and rhythmic.
+world: The Arab emigration to America, and Lebanon under Ottoman rule.
+legacy: The Prophet has been translated into more than a hundred languages.
+after: blake, nietzsche
+fact: He drew the illustrations for The Prophet himself.
+
+== taha-hussein
+name: Taha Hussein
+native: طه حسين
+span: 1889 1973
+place: Maghagha, Egypt > Cairo, Egypt
+nation: Egyptian
+era: modernism
+as: Novelist, critic, educator
+intro: The blind village boy who became the "Dean of Arabic Literature".
+bio: Blinded in early childhood by a botched treatment, Taha Hussein studied at the ancient mosque-university of al-Azhar, rebelled against it, and earned doctorates in Cairo and Paris. // His memoir The Days is a classic of modern Arabic. As minister of education he made schooling free, saying education is like air and water.
+events: 1914 Earns the first doctorate from the new Cairo University | 1926 His book on pre-Islamic poetry causes a scandal | 1950 Becomes minister of education
+works: The Days (1929) :: A blind boy's childhood and schooling | On Pre-Islamic Poetry (1926) :: A sceptical study that enraged the clergy | The Call of the Curlew (1934) :: A peasant girl seeks revenge
+start: The Days :: Told in the third person, with great restraint.
+themes: Education, Tradition, Reason, Blindness
+style: Clear, musical and gently ironic.
+world: Egypt under British influence, arguing about its own modernity.
+legacy: He opened the door for the modern Arabic novel and for Mahfouz.
+after: al-maarri
+before: mahfouz
+fact: He was nominated for the Nobel Prize more than twenty times.
+
+== mahfouz
+name: Naguib Mahfouz
+native: نجيب محفوظ
+span: 1911 2006
+place: Cairo, Egypt > Cairo, Egypt
+nation: Egyptian
+era: postwar
+as: Novelist
+school: Realism
+intro: The novelist of Cairo, and the first Arabic writer to win the Nobel Prize.
+bio: Mahfouz was a civil servant for thirty-five years and wrote in the early mornings and at café tables. He almost never left Egypt. // His Cairo Trilogy follows one family from 1917 to 1944 and did for his city what Dickens did for London. Later books turned to allegory and experiment.
+events: 1956 The Cairo Trilogy begins to appear | 1959 Children of the Alley is banned in Egypt | 1988 Awarded the Nobel Prize | 1994 Survives a stabbing by an extremist
+works: The Cairo Trilogy (1957) :: Three generations of a Cairo family | Midaq Alley (1947) :: The lives of one back street | Children of the Alley (1959) :: Religious history retold as a neighbourhood feud | The Thief and the Dogs (1961) :: A released convict seeks revenge
+start: Midaq Alley :: Short, crowded and full of character.
+themes: Family, Change, Faith, The city
+style: Patient, detailed realism that later grew spare and symbolic.
+world: Cairo from the British occupation through Nasser and after.
+legacy: He made the novel a central form in Arabic.
+after: taha-hussein, tolstoy, balzac, dickens
+fact: He held a weekly gathering in the same Cairo café for decades.
+prize: Nobel Prize in Literature, 1988
+
+== darwish
+name: Mahmoud Darwish
+native: محمود درويش
+span: 1941 2008
+place: Al-Birwa, Palestine > Houston, USA
+nation: Palestinian
+era: contemporary
+as: Poet
+intro: The national poet of Palestine, who turned exile into a universal subject.
+bio: Darwish's village was destroyed in 1948 when he was six. He grew up as an "internal refugee" in Israel, was jailed for reciting his poems, and left in 1970. // He lived in Beirut, Paris and Ramallah. His poems filled stadiums, and his later work became increasingly personal and meditative.
+events: 1948 His family flees and his village is razed | 1964 Writes Identity Card | 1970 Leaves for exile | 1996 Returns to live in Ramallah
+works: Identity Card (1964) :: A defiant answer to an official | Memory for Forgetfulness (1986) :: One day under siege in Beirut | Mural (2000) :: A long poem written after nearly dying | Unfortunately, It Was Paradise (2003) :: Selected poems in English
+start: Memory for Forgetfulness :: Prose poetry about coffee, bombs and memory.
+themes: Exile, Homeland, Memory, Identity
+style: Lyrical and layered, mixing the everyday with myth.
+world: The Palestinian dispossession and the wars that followed.
+legacy: The most widely read Arabic poet of his time.
+after: al-mutanabbi, lorca, neruda
+fact: He wrote the text of the 1988 Palestinian declaration of independence.
+
+== adonis
+name: Adonis
+native: أدونيس
+span: 1930 -
+place: Qassabin, Syria >
+nation: Syrian
+era: contemporary
+as: Poet, critic
+intro: The radical moderniser of Arabic poetry.
+bio: Ali Ahmad Said was a farmer's son who, at fourteen, recited a poem to the visiting president of Syria and won a scholarship. He took the name Adonis when editors rejected his work. // Jailed for his politics, he moved to Beirut and later Paris. He broke the old metres and argued that Arab culture must question its own foundations.
+events: 1944 Recites for the Syrian president | 1956 Moves to Beirut after a year in prison | 1957 Helps found the magazine Shi'r | 1985 Settles in Paris
+works: Songs of Mihyar the Damascene (1961) :: A mythic wanderer remakes the world | A Time Between Ashes and Roses (1970) :: Long poems after the 1967 defeat | The Book (1995) :: An epic journey through Arab history | An Introduction to Arab Poetics (1985) :: Lectures on tradition and change
+start: Songs of Mihyar the Damascene :: The book that changed modern Arabic verse.
+themes: Renewal, Exile, Myth, Tradition
+style: Visionary, abstract and experimental.
+world: The Arab world after independence, through wars and failed hopes.
+legacy: Often compared to T. S. Eliot for his effect on poetry in his language.
+after: al-mutanabbi, al-maarri, baudelaire, rimbaud
+fact: He is a perennial favourite in predictions for the Nobel Prize.

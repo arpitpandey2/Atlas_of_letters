@@ -1,0 +1,156 @@
+---
+import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+import River from '../components/River.astro';
+import EraCard from '../components/EraCard.astro';
+import LangCard from '../components/LangCard.astro';
+import Plate from '../components/Plate.astro';
+import { SITE } from '../site.js';
+import { THIS_YEAR } from '../data/atlas.js';
+import { ERAS, ERA, LANGUAGES, LANGUAGE, writers, byId } from '../data/index.js';
+
+const earliest = writers[0];
+const latest = writers[writers.length - 1];
+const years = (Math.round((THIS_YEAR - earliest.born) / 100) * 100).toLocaleString('en-US');
+
+// One of these is shown each day as "Writer of the day".
+const featured = writers;
+
+const depth = [
+  ['Identity', 'Names, scripts, dates and places'],
+  ['Life', 'A biography and the turning points'],
+  ['Works', 'The books that matter, and why'],
+  ['Reading guide', 'Where to start, who to read next'],
+  ['Ideas and style', 'Themes, beliefs and voice'],
+  ['Connections', 'Who shaped them, who they shaped'],
+  ['Their world', 'The history happening around them'],
+  ['Legacy', 'What they left behind'],
+];
+---
+<Base>
+  <section class="hero home-hero">
+    <div class="hero-glow"></div>
+    <div class="wrap hero-in">
+      <div class="home-copy">
+        <p class="eyebrow">{SITE.tagline}</p>
+        <h1 class="display h1">World literature, <span class="serif-i accent">on one map.</span></h1>
+        <p class="lead">Walk through nine eras or travel across sixteen languages. {writers.length} writers, from {earliest.name} to {latest.name}, each on a page of their own.</p>
+        <div class="home-cta">
+          <a class="btn btn--solid" href="/eras/">Explore by era <Arrow /></a>
+          <a class="btn btn--ghost" href="/languages/">Explore by language</a>
+        </div>
+      </div>
+      <nav class="wall" aria-label="Languages">
+        {LANGUAGES.map((l, i) => (
+          <a href={`/languages/${l.id}/`} style={`--era:${ERAS[i % ERAS.length].color}`}>
+            <span class="wall-glyph" lang={l.code} aria-hidden="true">{l.glyph}</span>
+            <span class="wall-name">{l.name}</span>
+          </a>
+        ))}
+      </nav>
+    </div>
+    <div class="stats">
+      <div class="wrap stats-in">
+        <div class="stat"><b>{ERAS.length}</b><span>eras</span></div>
+        <div class="stat"><b>{LANGUAGES.length}</b><span>languages</span></div>
+        <div class="stat"><b>{writers.length}</b><span>writers</span></div>
+        <div class="stat"><b>{years}</b><span>years of writing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><b>The river of time</b></p>
+        <h2 class="display h2">Every life, on one line</h2>
+        <p class="lead">Each line is a writer, drawn from birth to death and coloured by era. See who shared the world with whom, then open anyone's page.</p>
+      </div>
+      <div class="reveal"><River list={writers} full label="All writers on a timeline" /></div>
+      <div class="legend" style="margin-top:18px">
+        {ERAS.map((e) => <span style={`--era:${e.color}`}><i></i>{e.name}</span>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="eras">
+    <div class="wrap">
+      <div class="section-head section-head--row reveal">
+        <div class="section-head" style="margin:0">
+          <p class="eyebrow"><b>Path one</b></p>
+          <h2 class="display h2">Travel through time</h2>
+          <p class="lead">Nine eras, each with its own colour. Pick one and meet the writers who lived in it.</p>
+        </div>
+        <a class="more" href="/eras/">All nine eras <Arrow /></a>
+      </div>
+      <div class="era-grid">
+        {ERAS.map((e) => <div class="reveal"><EraCard era={e} /></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="languages">
+    <div class="wrap">
+      <div class="section-head section-head--row reveal">
+        <div class="section-head" style="margin:0">
+          <p class="eyebrow"><b>Path two</b></p>
+          <h2 class="display h2">Or travel by language</h2>
+          <p class="lead">Sixteen traditions, each shown in its own script.</p>
+        </div>
+        <a class="more" href="/languages/">All sixteen languages <Arrow /></a>
+      </div>
+      <div class="lang-grid reveal">
+        {LANGUAGES.map((l) => <LangCard lang={l} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="today">
+    <div class="wrap">
+      {featured.map((w, i) => (
+        <div class="feature" data-feature hidden={i !== 0} style={`--era:${ERA[w.era].color}`}>
+          <Plate w={w} />
+          <div class="feature-copy">
+            <p class="eyebrow"><b>Writer of the day</b></p>
+            <p class="w-native" lang={LANGUAGE[w.lang].code} dir="auto">{w.native}</p>
+            <h2 class="display h1" style="font-size:clamp(40px,5.6vw,80px)">{w.name}</h2>
+            <div class="chips">
+              <span class="chip">{w.years}</span>
+              <a class="chip" href={`/languages/${w.lang}/`}>{LANGUAGE[w.lang].name}</a>
+              <a class="chip chip--era" href={`/eras/${w.era}/`}>{ERA[w.era].name}</a>
+            </div>
+            <p class="w-intro">{w.intro}</p>
+            <div class="home-cta">
+              <a class="btn btn--era" href={`/writers/${w.id}/`}>Open the page <Arrow /></a>
+              {w.start && <span class="chip">Start with: {w.start.title}</span>}
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><b>On every page</b></p>
+        <h2 class="display h2">Every writer, in eight parts</h2>
+      </div>
+      <ol class="depth reveal">
+        {depth.map(([t, d], i) => <li><i>{String(i + 1).padStart(2, '0')}</i><b>{t}</b><span>{d}</span></li>)}
+      </ol>
+      <div class="home-cta" style="margin-top:36px">
+        <a class="btn btn--ghost" href="/writers/">Browse all {writers.length} writers <Arrow /></a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  // Show a different writer each day.
+  const cards = document.querySelectorAll('[data-feature]');
+  if (cards.length > 1) {
+    const day = Math.floor(Date.now() / 86400000);
+    cards.forEach((c, i) => { c.hidden = i !== day % cards.length; });
+  }
+</script>
